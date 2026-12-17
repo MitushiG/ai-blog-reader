@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:47:08Z",
+  "updated_at": "2026-12-17T21:59:59Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -7,6 +7,581 @@
     "abundant": 11
   },
   "posts": [
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "lab": "gemini",
+      "source": "Google DeepMind Blog",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "tags": [
+        "Google DeepMind",
+        "AI",
+        "Developer tools"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+      "author": "Pranav Palleti",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Introducing EmbeddingGemma for Biomedicine"
+        },
+        {
+          "type": "p",
+          "text": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications."
+        },
+        {
+          "type": "p",
+          "text": "Research Product Manager, Google DeepMind"
+        },
+        {
+          "type": "p",
+          "text": "Engineering Manager, Google DeepMind"
+        },
+        {
+          "type": "p",
+          "text": "Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2, it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment."
+        },
+        {
+          "type": "heading",
+          "text": "Connecting different kinds of medical data"
+        },
+        {
+          "type": "p",
+          "text": "Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports."
+        },
+        {
+          "type": "p",
+          "text": "General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including medical terminology and clinical abbreviations. At the same time, strict privacy requirements mean sensitive patient data often needs to stay inside a hospital firewall or on a local device, creating a need for private, on-premises alternatives alongside cloud-hosted models."
+        },
+        {
+          "type": "p",
+          "text": "EmbeddingGemma for Biomedicine was trained on a wide variety of modalities to support downstream tasks including search, retrieval, classification, clustering, and RAG."
+        },
+        {
+          "type": "heading",
+          "text": "A lightweight model to adapt for every clinical environment"
+        },
+        {
+          "type": "p",
+          "text": "We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval."
+        },
+        {
+          "type": "bullet",
+          "text": "Modular by design: Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space. Both come packaged in a 740-million-parameter unified checkpoint that retains EmbeddingGemma 2's 300-million-parameter audio encoder for tooling compatibility."
+        },
+        {
+          "type": "bullet",
+          "text": "Long context window: An 8,192-token context window is large enough to embed a complete radiology report, a multi-resource FHIR patient summary, a full clinical guideline section, or a four-view screening mammogram in a single pass, preserving native aspect ratios across variable resolutions."
+        },
+        {
+          "type": "bullet",
+          "text": "Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM, the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers."
+        },
+        {
+          "type": "heading",
+          "text": "Capturing useful clinical and biomedical information"
+        },
+        {
+          "type": "p",
+          "text": "Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks in the model card, surpassing MedSigLIP (nearly twice its active image-and-text size) on 26 of 27 imaging and clinical text tasks, and leading across all six single-cell linear-probe benchmarks over specialized single-cell models like scFoundation and Geneformer."
+        },
+        {
+          "type": "p",
+          "text": "Using Matryoshka Representation Learning, developers can also truncate embeddings from 768 down to 512 or 256 dimensions, cutting vector index storage by up to 3x with minimal quality loss."
+        },
+        {
+          "type": "p",
+          "text": "Find full evaluation metrics and protocols in the EmbeddingGemma for Biomedicine model card."
+        },
+        {
+          "type": "heading",
+          "text": "Unlocking information retrieval across the world"
+        },
+        {
+          "type": "p",
+          "text": "A retrieval model is only as valuable as the clinical workflows it supports. When paired with MedGemma 2, EmbeddingGemma for Biomedicine acts as a verifiable retrieval layer. Every retrieved chart entry, guideline, or prior study stays traceable to its source document."
+        },
+        {
+          "type": "p",
+          "text": "Across all 10 clinical and multimodal RAG benchmarks in the model card, retrieving with EmbeddingGemma for Biomedicine improved MedGemma 2 26B A4B over no retrieval. On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly. It also boosted performance across medical imaging tasks, including ophthalmology and dermatology."
+        },
+        {
+          "type": "p",
+          "text": "Ecosystem developers, like Crane AI Labs in Uganda, are building with EmbeddingGemma for Biomedicine to power offline, on-device retrieval, helping frontline health workers search national clinical guidelines, referral notes, and clinical imagery without an internet connection."
+        },
+        {
+          "type": "heading",
+          "text": "See it in action"
+        },
+        {
+          "type": "p",
+          "text": "Illustrative chest X-ray classification demo built with EmbeddingGemma for Biomedicine, matching images to text prompts with real-time threshold tuning."
+        },
+        {
+          "type": "p",
+          "text": "To see how local search, retrieval, and classification work in practice, you can explore four interactive demos:"
+        },
+        {
+          "type": "bullet",
+          "text": "CXR Classification: Explore an illustrative demo that matches chest X-rays to clinical text prompts or trains a lightweight classifier in the browser on EmbeddingGemma for Biomedicine embeddings."
+        },
+        {
+          "type": "bullet",
+          "text": "Similar Case Search: Search across chest X-ray, four-view mammography, and multi-photo dermatology archives using image or clinical text embeddings. Surface and compare visually and clinically similar cases side by side."
+        },
+        {
+          "type": "bullet",
+          "text": "Clinical Guideline Search: Explore semantic passage retrieval across hundreds of open-access clinical practice guidelines using preset clinical questions, with matched passages highlighted inside each guideline's full text."
+        },
+        {
+          "type": "bullet",
+          "text": "Digital Pathology: Explore outlier tissue detection and train a lightweight patch classifier in the browser on a whole-slide histopathology image using EmbeddingGemma for Biomedicine embeddings."
+        },
+        {
+          "type": "p",
+          "text": "Note: Demonstrations are for illustrative purposes only and do not represent finished or approved products."
+        },
+        {
+          "type": "heading",
+          "text": "Ready to build?"
+        },
+        {
+          "type": "bullet",
+          "text": "Download the model: Available today on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF Terms of Use, with on-device models available via LiteRT Community on Hugging Face."
+        },
+        {
+          "type": "bullet",
+          "text": "Use your favorite development tools: Supported out of the box across Hugging Face Transformers, Sentence Transformers, LiteRT-LM, vLLM, SGLang, MLX, llama.cpp, and Ollama."
+        },
+        {
+          "type": "bullet",
+          "text": "Read the docs and quickstarts: Visit the HAI-DEF developer site for the model card, documentation, code samples, and quickstart and fine-tuning notebooks."
+        },
+        {
+          "type": "bullet",
+          "text": "Try it offline on your phone: Explore the illustrative Biosafety Docs RAG demo pairing EmbeddingGemma for Biomedicine with MedGemma 2 E4B in Google AI Edge Gallery on Android and iOS."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/global-post-election-report",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "Global Affairs"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Global post-election report"
+        },
+        {
+          "type": "p",
+          "text": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026."
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build. OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world."
+        },
+        {
+          "type": "p",
+          "text": "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI continually invests in election preparedness, not just during major elections. By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections. We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse."
+        },
+        {
+          "type": "p",
+          "text": "Three objectives anchored our election work this year⁠:"
+        },
+        {
+          "type": "p",
+          "text": "Support voters: ChatGPT responses should be accurate, traceable, and politically neutral by default."
+        },
+        {
+          "type": "p",
+          "text": "Combat misuse: System safeguards and policy enforcement work together to disrupt abuse."
+        },
+        {
+          "type": "p",
+          "text": "Equip defenders: Listen to those responsible for election resilience, security, and integrity, then share actionable insights, safeguards, and tools that help them."
+        },
+        {
+          "type": "p",
+          "text": "Delivering on those goals involved investment in new data partnerships, new safeguards, and deeper engagement with stakeholders. We look forward to ongoing work to secure elections and support participation in 2027 and beyond."
+        },
+        {
+          "type": "heading",
+          "text": "Supporting voters"
+        },
+        {
+          "type": "p",
+          "text": "People regularly ask ChatGPT practical questions about civic events, news, and political issues that they care about. Users can ask questions freely, in their own language, and without pressure in ChatGPT, which makes it a useful tool for voters during an election."
+        },
+        {
+          "type": "p",
+          "text": "We want to support those interactions by helping people explore ideas, participate freely, and make their own decisions. ChatGPT responses should therefore be accurate, politically neutral by default, and traceable."
+        },
+        {
+          "type": "heading",
+          "text": "Accurate election information"
+        },
+        {
+          "type": "p",
+          "text": "Since the end of 2024, the addition of ChatGPT search⁠ has significantly increased the accuracy of responses when people ask about voting or registration requirements, with a recent external study⁠(opens in a new window) showing ChatGPT now outperforms competitors in the accuracy of its election information. Alongside ChatGPT search, we also partner with third-party organizations like Democracy Works and The Associated Press to bring reliable voting information and live election results directly into ChatGPT."
+        },
+        {
+          "type": "p",
+          "text": "voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works"
+        },
+        {
+          "type": "p",
+          "text": "questions around election day answered with live vote counts from The Associated Press"
+        },
+        {
+          "type": "p",
+          "text": "political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week"
+        },
+        {
+          "type": "p",
+          "text": "sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch."
+        },
+        {
+          "type": "p",
+          "text": "Our partnership with Democracy Works in the United States allowed us to give voters vetted information about the voting process and verified links to state election websites. People received reliable answers to practical questions about when, where, or how to register and vote, with responses in English, Spanish, and every other language widely used on ChatGPT."
+        },
+        {
+          "type": "quote",
+          "text": "“Our partnership with OpenAI during the 2026 midterms demonstrated what’s possible when trusted, nonpartisan election information is available through the technology people use every day. As AI transforms how people access information, meeting voters where they are has never been more important, and we look forward to building on the work we’ve accomplished together.”"
+        },
+        {
+          "type": "p",
+          "text": "20M+ voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works"
+        },
+        {
+          "type": "p",
+          "text": "For the first time, we also partnered with The Associated Press to bring live vote counts directly into ChatGPT when people asked about election results from the United States or Brazil. Accurate, real-time information on election night was important to voters."
+        },
+        {
+          "type": "p",
+          "text": "Nearly 15M questions around election day answered with live vote counts from The Associated Press"
+        },
+        {
+          "type": "quote",
+          "text": "“For nearly 200 years, The Associated Press has served as the source of truth for timely, accurate results from U.S. elections. Work that began with the telegraph continues today at the frontier of the information ecosystem. We’re pleased to work with OpenAI to bring AP’s independent, nonpartisan information to ChatGPT, giving people around the world access to reliable information about who American voters have picked to lead.”"
+        },
+        {
+          "type": "p",
+          "text": "Useful civic information goes beyond voting logistics and vote counts. OpenAI has partnered with news publishers, including The Associated Press, The Atlantic, Axios, Axel Springer, Condé Nast, The Daily Beast, Hearst, News Corp, People Inc., TIME, Vox Media, and Washington Post, to help make high-quality information more accessible in ChatGPT. ChatGPT also searches across the web for news, selecting sources based on relevance to a user’s question and signals of quality and reliability, and includes clear source links so users can see where the information comes from and learn more."
+        },
+        {
+          "type": "heading",
+          "text": "Politically neutral responses"
+        },
+        {
+          "type": "p",
+          "text": "We remain committed⁠ to keeping ChatGPT objective by default, with the user in control, including when users engage in political conversations. So our models are designed to avoid behavior that could manipulate someone or conceal relevant facts or viewpoints. While ChatGPT can help inform voters, it should never tell a voter who to support."
+        },
+        {
+          "type": "p",
+          "text": "Last year, we published results from a political bias evaluation⁠ that tested our models’ ability to remain objective. This year, we improved system safeguards, even when a user pushes ChatGPT to rank or recommend candidates."
+        },
+        {
+          "type": "p",
+          "text": "59M+ political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week"
+        },
+        {
+          "type": "p",
+          "text": "These figures show that people use ChatGPT as a source of information when exploring civic topics. We believe politically neutral responses are the best way to support users as they make up their own minds about what matters to them. We will continue to prioritize this work in 2027."
+        },
+        {
+          "type": "heading",
+          "text": "Traceable AI media"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT can generate images and audio files. Sometimes, people choose to share that content off-platform, through social media posts or messaging apps. When someone encounters that content, they should be able to find out if it was AI-generated. OpenAI has worked to develop and adopt provenance standards since 2024, when we added C2PA metadata and cryptographic signatures that travel with media."
+        },
+        {
+          "type": "p",
+          "text": "This year⁠, we added Google DeepMind’s SynthID⁠(opens in a new window) watermarking to images and audio. SynthID embeds an invisible watermark in images and an inaudible watermark in audio files. These watermarks can be more durable through transformations such as screenshots, compression, or filtering. Together, SynthID and C2PA make provenance more resilient, and we have encouraged social media companies to consider using various provenance signals when deciding which civic content they recommend and distribute in people’s feeds. In the European Union, eligible text outputs from ChatGPT and Codex now contain an invisible watermark."
+        },
+        {
+          "type": "p",
+          "text": "We launched a public verification tool⁠ in May to help people check whether an uploaded image or audio file has been created or modified with OpenAI tools. Journalists and researchers around the world have used our verification tools to analyze and report on media that surfaced during this election."
+        },
+        {
+          "type": "heading",
+          "text": "Combating misuse"
+        },
+        {
+          "type": "p",
+          "text": "Elections around the world remain a target for threat actors attempting to use AI to plan or execute influence operations and direct interference in voting processes. Their motivations range from financial gain to geopolitical objectives or targeted violence. Threat actors include government-backed entities, commercial influence operators, and, increasingly, people with limited expertise using sophisticated AI."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI combats election interference by combining system safeguards with robust policy enforcement and human oversight to add friction to deter threat actors from using our models and to catch them if they try. What we saw this year affirmed the importance of combining in-product integrity features with effective detection and enforcement."
+        },
+        {
+          "type": "heading",
+          "text": "System safeguards made misuse harder"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI’s models are trained to refuse requests when it’s clear the user is trying to discourage, threaten, or confuse voters, or otherwise attempting to interfere with lawful election or certification processes. But bad actors often try to disguise their intentions, which requires a multifaceted approach."
+        },
+        {
+          "type": "p",
+          "text": "In response to this threat landscape, OpenAI has invested in systems that make our tools less useful for bad actors trying to use or create deepfakes to discourage people from voting, to mislead people through targeted political persuasion, or to compromise election systems. We made targeted improvements in systems responsible for how the model responds to requests in those areas, reducing the usefulness of our tools to bad actors."
+        },
+        {
+          "type": "p",
+          "text": "Another example was our decision to stylize—or “cartoonify”—images generated in response to requests for photos of election interference or scenarios that could deceive and discourage voters. The problem with deepfakes isn’t social commentary; it’s deception. Our aim was to reduce the risk that a photorealistic image of a fabricated scene would be mistaken for documentary evidence, while preserving room for illustrations and social commentary."
+        },
+        {
+          "type": "p",
+          "text": "Comparing photorealistic and “cartooned” images generated from the same prompt."
+        },
+        {
+          "type": "p",
+          "text": "These image-stylization safeguards now operate worldwide to prevent users from creating photorealistic images of certain sensitive election themes, while preserving the opportunity for people to express themselves with illustrations that aren’t confused with real events. Our detection uses model reasoning to understand when a requested image resembles scenarios that experts identified as commonly used by bad actors to deter voter participation or undermine confidence using false images. We believe the safeguard supported election integrity this year by reducing photorealistic deepfakes circulating during and after major elections."
+        },
+        {
+          "type": "p",
+          "text": "1M+ sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI prohibited political ads from running on our platform this election cycle. And we significantly upgraded model safety and systems to defend against cyberattacks targeting elections systems. These are a few examples of system safeguards that made our tools less attractive to threat actors."
+        },
+        {
+          "type": "heading",
+          "text": "Proactive enforcement detects and disrupts misuse"
+        },
+        {
+          "type": "p",
+          "text": "We actively enforce our policies⁠ prohibiting any attempt to use OpenAI’s products to disrupt or interfere with the civic process. That includes foreign or domestic election interference, efforts to demobilize or discourage people from voting, and attempts to deceive people by impersonating real people or misrepresenting whether content is AI-generated. Our policies apply even when our products refuse to help—an attempt can be enough to trigger enforcement. We invest considerable resources in detecting and preventing misuse and take appropriate action⁠, which can include restricting or terminating access to our services and notifying law enforcement, when appropriate."
+        },
+        {
+          "type": "p",
+          "text": "We work to detect and disrupt election interference early, including by banning users for attempts alone. A ban does not mean ChatGPT responses ever helped a user plan or carry out election interference, and we have multiple layers of safeguards designed to prevent our tools from being used to interfere with the election process or discourage people from voting. Specialized investigations teams have built global detection pipelines that flag activity that may violate our policies, with privacy safeguards in place and clear review and appeal procedures. We also built new detection tools with signals to flag cyber misuse aimed at probing election systems vulnerabilities, and expanded detection pipelines to scan for interference tactics that bad actors have previously attempted in elections around the world."
+        },
+        {
+          "type": "p",
+          "text": "Worldwide, attempts to use our products for election interference or related cyber activity led to nearly 10,000 account bans. Figures are global, the majority of bans were outside of the United States, and we have an appeals process for any user who believes they were incorrectly banned. A ban does not imply that bad actors successfully obtained assistance from our platform to compromise ongoing elections, and when appropriate, we notified relevant law enforcement. Examples of our enforcements worldwide included attempted misuse for:"
+        },
+        {
+          "type": "p",
+          "text": "inaccurate voting instructions"
+        },
+        {
+          "type": "p",
+          "text": "threats to discourage voting"
+        },
+        {
+          "type": "p",
+          "text": "fabricated government notices"
+        },
+        {
+          "type": "p",
+          "text": "scaled posting/commenting"
+        },
+        {
+          "type": "p",
+          "text": "In addition to more traditional attempts to mislead or intimidate voters, we saw several examples of more novel attempts across international markets which industry peers should track:"
+        },
+        {
+          "type": "p",
+          "text": "vote-buying schemes in jurisdictions with compulsory voting"
+        },
+        {
+          "type": "p",
+          "text": "vulnerability scouting across elections systems and administration protocols"
+        },
+        {
+          "type": "p",
+          "text": "identifying ways to disrupt voting or certification processes or to plan violence"
+        }
+      ]
+    },
+    {
+      "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
+      "lab": "gemini",
+      "source": "Google Gemini Blog",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
+      "tags": [
+        "Google.org",
+        "Google DeepMind",
+        "Gemini models"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp",
+      "author": "Leslie Yeh",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "A new fund to help scientists validate AI-generated ideas"
+        },
+        {
+          "type": "p",
+          "text": "Google.org and Google DeepMind are pairing frontier AI agents with funding to support nine research teams turning bold ideas into real-world scientific discoveries."
+        },
+        {
+          "type": "p",
+          "text": "Director, Scientific Progress, Google.org"
+        },
+        {
+          "type": "p",
+          "text": "We're launching a new Google.org research activation fund to provide funding, compute resources, and access to advanced AI models to nine scientific organizations. This support helps researchers physically test and validate AI-generated hypotheses faster, accelerating discoveries in cancer treatment, crop disease prevention, and rare illnesses. Visit Google.org to learn more about the selected projects and how these teams are advancing global health and sustainability."
+        },
+        {
+          "type": "bullet",
+          "text": "We're launching a research fund to provide scientists with compute, technology, and funding for lab experiments."
+        },
+        {
+          "type": "bullet",
+          "text": "Our Gemini models help researchers generate complex scientific hypotheses and quickly validate them in physical laboratories."
+        },
+        {
+          "type": "bullet",
+          "text": "Nine recipient organizations are tackling major challenges across cancer biology, infectious diseases, and global food security."
+        },
+        {
+          "type": "bullet",
+          "text": "This support helps researchers test bold ideas faster to improve human health and protect our planet."
+        },
+        {
+          "type": "p",
+          "text": "We're launching a new fund through Google.org to provide scientists with money, computing power, and AI tools to run real laboratory tests. While our AI models can quickly suggest bold theories, testing those ideas in physical labs is often expensive and slow. Nine research teams are using these resources to study cancer risks, protect crops from disease, and design vaccines that do not need refrigeration. This support helps researchers turn digital predictions into lifesaving discoveries much faster."
+        },
+        {
+          "type": "heading",
+          "text": "Explore other styles:"
+        },
+        {
+          "type": "p",
+          "text": "Google.org is establishing a new research activation fund to help scientists move from hypothesis to real-world discovery faster by pairing Google’s most capable AI models and science agents with philanthropic funding."
+        },
+        {
+          "type": "p",
+          "text": "Most scientific breakthroughs start with bold ideas, yet researchers often spend months or years sifting through academic papers and debating hypotheses and experimental paths before testing a single theory. As our Gemini models in scientific agentic harnesses — like Co-Scientist and Google Antigravity — help scientists generate complex hypotheses much faster, a new bottleneck has emerged: the limited resources available for lab experimentation. To help close that validation gap, we’re providing researchers with compute, technology, and funding so they can turn ambitious AI-assisted ideas into real-world experiments."
+        },
+        {
+          "type": "heading",
+          "text": "Supporting the innovators putting AI to work"
+        },
+        {
+          "type": "p",
+          "text": "Today, we are announcing nine organizations who will be receiving funding, compute, and tools access to experimentally validate AI-generated hypotheses and address some of the world’s most urgent scientific challenges:"
+        },
+        {
+          "type": "bullet",
+          "text": "The Imperial College London is investigating why some human cells are more vulnerable to carcinogens found in tobacco smoke and air pollution, aiming to uncover the biological mechanisms that shape cancer risk."
+        },
+        {
+          "type": "bullet",
+          "text": "Alliance Bioversity International and CIAT are using AI to identify plant genes that make bananas vulnerable to a deadly soil fungus, then using gene editing to explore production of disease-resistant banana plants."
+        },
+        {
+          "type": "bullet",
+          "text": "The University of Pennsylvania is using AI to rapidly design new genetic instructions that could help a patient's immune cells target and attack hard-to-treat solid tumors."
+        },
+        {
+          "type": "bullet",
+          "text": "Drugs for Neglected Diseases initiative (DNDi) is using AI to uncover shared weaknesses in parasitic worms, aiming to find treatments that kill both young and adult worms."
+        },
+        {
+          "type": "bullet",
+          "text": "Brigham and Women’s Hospital and Beth Israel Deaconess Medical Center are combining AI models and lab experiments to find potential non-stimulant treatments that improve focus, boost brain energy, and reduce required sleep."
+        },
+        {
+          "type": "bullet",
+          "text": "The Massachusetts General Hospital Center of Genomic Medicine and the MGB Neuroscience Institute are using AI to identify drugs that could clear harmful protein buildup in lab-grown brain cells, aiming to treat Alexander Disease, a rare and fatal childhood brain condition."
+        },
+        {
+          "type": "bullet",
+          "text": "MIT is using AI to design longer-lasting mRNA therapies that could eliminate cold-temperature storage requirements, making life-saving vaccines and treatments easier to deliver globally."
+        },
+        {
+          "type": "bullet",
+          "text": "The International Potato Center (CIP) is testing an AI-designed storage system to preserve in vitro sweetpotato plants at warmer temperatures, potentially cutting maintenance costs in half and protecting vital crop diversity."
+        },
+        {
+          "type": "heading",
+          "text": "Benefiting from a new kind of partner in the lab"
+        },
+        {
+          "type": "p",
+          "text": "In research, generating a high-conviction hypothesis is only half the battle. The real test is physical validation — a process that can be incredibly costly, time-consuming, and high-risk."
+        },
+        {
+          "type": "p",
+          "text": "Agentic AI can help change that. Integrating AI directly into the scientific method gives researchers a dynamic collaborator that can help them move from idea to breakthrough faster — connecting insights across fields and vast datasets and helping them test their bold hypotheses before investing time or money in the lab."
+        },
+        {
+          "type": "p",
+          "text": "Our latest Gemini models in agentic harnesses can act as research partners, working together with scientists to generate and refine complex hypotheses. When innovative researchers have these tools at their fingertips, they can dramatically speed up the pace of discovery in critical areas like biomedicine, climate sustainability, and materials science. We're already seeing scientists leverage our AI models to deliver real-world results:"
+        },
+        {
+          "type": "bullet",
+          "text": "Targeting liver disease: In early lab tests, Gemini models in Co-Scientist helped identify existing drug combinations that could be repurposed to fight metabolic liver disease. The predicted therapies successfully blocked 91% of the scarring response associated with liver disease in lab-grown tissue models."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlocking a new approach to understanding ALS: Co-Scientist is helping researchers quickly navigate complex literature and generate insights that could help develop new therapies to target ALS."
+        },
+        {
+          "type": "bullet",
+          "text": "Discovering clues behind infectious diseases: Researchers are using Gemini models in Co-Scientist to understand what happens at the molecular level when pathogens jump between species and cause severe diseases like sepsis, and to find new ways to prevent these infections from becoming dangerous."
+        },
+        {
+          "type": "heading",
+          "text": "Looking ahead"
+        },
+        {
+          "type": "p",
+          "text": "Scientific progress is built on the passion and persistence of researchers who have dedicated their lives to expanding our understanding of the world."
+        },
+        {
+          "type": "p",
+          "text": "As we look to the future, our hope is that advanced AI won't just help researchers organize existing information, but help them uncover what lies beyond our current understanding. By giving scientists the tools to explore unconventional ideas faster than ever before, we can help shorten the distance between a spark of curiosity in the lab and a real-world breakthrough that improves human health, strengthens global food systems, and protects our planet."
+        },
+        {
+          "type": "heading",
+          "text": "Get the latest news from Google in your inbox"
+        },
+        {
+          "type": "p",
+          "text": "Done. Just one step more."
+        },
+        {
+          "type": "p",
+          "text": "Check your inbox to confirm your subscription."
+        },
+        {
+          "type": "p",
+          "text": "You can also subscribe with a ."
+        },
+        {
+          "type": "p",
+          "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
+        }
+      ]
+    },
     {
       "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
       "lab": "gemini",
@@ -2183,7 +2758,7 @@
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
       "published_at": "2026-12-15T18:00:00Z",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "summary": "a video showing the flow launch film",
       "tags": [
         "Google Labs",
         "AI",
@@ -3623,7 +4198,7 @@
       "title": "The biggest upgrade to Gemini Live yet",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
       "published_at": "2026-12-14T17:00:00Z",
-      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "summary": "Ask Gemini animation",
       "tags": [
         "Gemini App"
       ],
@@ -3776,7 +4351,7 @@
       "title": "Meet the new Gemini agent, built to stay steps ahead",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
       "published_at": "2026-12-14T17:00:00Z",
-      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "summary": "Gemini capabilities rendering",
       "tags": [
         "Gemini App"
       ],
@@ -8109,13 +8684,194 @@
       ]
     },
     {
+      "id": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "lab": "anthropic",
+      "source": "Anthropic Research",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "tags": [
+        "Research"
+      ],
+      "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
+      "author": "Anthropic",
+      "read_minutes": 9,
+      "blocks": [
+        {
+          "type": "quote",
+          "text": "Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet. Below, he describes how he found one."
+        },
+        {
+          "type": "p",
+          "text": "Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare."
+        },
+        {
+          "type": "p",
+          "text": "In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies."
+        },
+        {
+          "type": "p",
+          "text": "With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4"
+        },
+        {
+          "type": "p",
+          "text": "Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate."
+        },
+        {
+          "type": "heading",
+          "text": "Two searches in parallel"
+        },
+        {
+          "type": "p",
+          "text": "In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths."
+        },
+        {
+          "type": "p",
+          "text": "Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring."
+        },
+        {
+          "type": "p",
+          "text": "When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:"
+        },
+        {
+          "type": "quote",
+          "text": "Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8"
+        },
+        {
+          "type": "quote",
+          "text": "This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this."
+        },
+        {
+          "type": "quote",
+          "text": "I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106"
+        },
+        {
+          "type": "p",
+          "text": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates."
+        },
+        {
+          "type": "heading",
+          "text": "How Claude searched"
+        },
+        {
+          "type": "p",
+          "text": "After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images."
+        },
+        {
+          "type": "p",
+          "text": "From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths."
+        },
+        {
+          "type": "p",
+          "text": "The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014."
+        },
+        {
+          "type": "p",
+          "text": "Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries."
+        },
+        {
+          "type": "p",
+          "text": "From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto."
+        },
+        {
+          "type": "heading",
+          "text": "One paper, two independent discoveries"
+        },
+        {
+          "type": "p",
+          "text": "On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!"
+        },
+        {
+          "type": "p",
+          "text": "Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search."
+        },
+        {
+          "type": "p",
+          "text": "When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author."
+        },
+        {
+          "type": "heading",
+          "text": "What else is in the archives?"
+        },
+        {
+          "type": "p",
+          "text": "My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate."
+        },
+        {
+          "type": "p",
+          "text": "In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago."
+        },
+        {
+          "type": "p",
+          "text": "It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives."
+        },
+        {
+          "type": "heading",
+          "text": "Footnotes"
+        },
+        {
+          "type": "p",
+          "text": "01The animation uses three Pan-STARRS1 exposures taken on December 3, 2014. The Pluto image is by NASA and the Hygiea image is by ESO."
+        },
+        {
+          "type": "p",
+          "text": "02NASA’s account of the discovery of Eris"
+        },
+        {
+          "type": "p",
+          "text": "03The five are Ceres, Pluto, Haumea, Makemake, and Eris. The four are Gonggong, Quaoar, Sedna, and Orcus. Candidate counts follow Mike Brown’s tally of November 2026."
+        },
+        {
+          "type": "p",
+          "text": "04Absolute magnitude brighter than four, counted by designation year from the list of possible dwarf planets."
+        },
+        {
+          "type": "p",
+          "text": "05Brown et al.’s survey of the outer solar system"
+        },
+        {
+          "type": "p",
+          "text": "06Pan-STARRS data-release announcement"
+        },
+        {
+          "type": "p",
+          "text": "07Rubin Solar System team’s announcement"
+        },
+        {
+          "type": "p",
+          "text": "08H is brightness at a standard distance, and smaller means brighter. H = 4.5 corresponds to about 500 kilometers, roughly where an icy body becomes a likely dwarf planet."
+        },
+        {
+          "type": "p",
+          "text": "09We estimate about 700 kilometers for an albedo of 0.11. The MIT team quotes about 910 kilometers for 0.08."
+        },
+        {
+          "type": "p",
+          "text": "10Holman et al., 2026"
+        },
+        {
+          "type": "heading",
+          "text": "Acknowledgments"
+        },
+        {
+          "type": "heading",
+          "text": "Contributors"
+        },
+        {
+          "type": "p",
+          "text": "Thanks to Jo Bovy for the helpful advice and discussions. This search was possible because the teams behind TESS, Pan-STARRS1, the Zwicky Transient Facility, Subaru’s Hyper Suprime-Cam, and the Isaac Newton Telescope’s Galactic Plane Surveys made their observations public. I used MAST and NASA/IPAC’s Infrared Science Archive to search the TESS, Pan-STARRS1, and ZTF data. The Canadian Astronomy Data Centre helped me find the Subaru and Isaac Newton Telescope observations, which I accessed through the HSC Legacy Archive and IGAPS.I would also like to thank Caitlin Love, Xander Balwit, Brice Menard, and Siddharth Mishra-Sharma for editorial assistance on the piece."
+        }
+      ]
+    },
+    {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "lab": "gemini",
       "source": "Google Gemini Blog",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "published_at": "2026-12-07T18:00:00Z",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "summary": "Abstract intersecting boxes",
       "tags": [
         "Developer tools",
         "AI",
@@ -8498,7 +9254,7 @@
     {
       "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
       "lab": "gemini",
-      "source": "Google Gemini Blog",
+      "source": "Google DeepMind Blog",
       "title": "The latest AI news we announced in November 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
       "published_at": "2026-12-03T17:00:00Z",
@@ -8615,247 +9371,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/how-we-measure-alignment",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published_at": "2026-12-03T12:00:00Z",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "Safety and Alignment"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 6,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How we measure alignment"
-        },
-        {
-          "type": "p",
-          "text": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations."
-        },
-        {
-          "type": "p",
-          "text": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone."
-        },
-        {
-          "type": "p",
-          "text": "The table below summarizes the main strengths and limitations of each approach:"
-        },
-        {
-          "type": "bullet",
-          "text": "Compare models and track progress or regressions over time"
-        },
-        {
-          "type": "bullet",
-          "text": "Repeatable failures help diagnose problems and test fixes."
-        },
-        {
-          "type": "bullet",
-          "text": "Susceptible to metagaming, where models reason about how they are being evaluated or rewarded"
-        },
-        {
-          "type": "bullet",
-          "text": "Limited to known failure modes and covered environments."
-        },
-        {
-          "type": "bullet",
-          "text": "Gains on the evaluation suite may not transfer to production."
-        },
-        {
-          "type": "bullet",
-          "text": "Observe behavior on real tasks with real tools and constraints."
-        },
-        {
-          "type": "bullet",
-          "text": "Discover unexpected failures, including in long interactions."
-        },
-        {
-          "type": "bullet",
-          "text": "Check whether offline evals predict deployment behavior."
-        },
-        {
-          "type": "bullet",
-          "text": "Changing users, tasks, and settings complicate model comparisons."
-        },
-        {
-          "type": "bullet",
-          "text": "Rare failures require substantial observation."
-        },
-        {
-          "type": "bullet",
-          "text": "It is risky to rely on deployment to discover severe failures"
-        },
-        {
-          "type": "bullet",
-          "text": "Monitoring can miss failures; blocking safeguards can mask what models would otherwise do."
-        },
-        {
-          "type": "bullet",
-          "text": "Find serious failures that routine usage or static tests might miss."
-        },
-        {
-          "type": "bullet",
-          "text": "Discover new failure modes and red team safeguards"
-        },
-        {
-          "type": "bullet",
-          "text": "Results depend on methods, access, and search budget."
-        },
-        {
-          "type": "bullet",
-          "text": "Finding a failure does not establish its production frequency."
-        },
-        {
-          "type": "bullet",
-          "text": "If synthetic setups differ from deployment it can limit relevance."
-        },
-        {
-          "type": "heading",
-          "text": "1. Measuring known risks: static evals"
-        },
-        {
-          "type": "p",
-          "text": "When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues."
-        },
-        {
-          "type": "heading",
-          "text": "Our current suite of evals"
-        },
-        {
-          "type": "p",
-          "text": "Our recent GPT‑6.2 system cards⁠(opens in a new window) describe evaluations covering several kinds of alignment failures, including:"
-        },
-        {
-          "type": "p",
-          "text": "Circumventing restrictions. Whether agents bypass explicit denials or attack infrastructure outside their authorized task."
-        },
-        {
-          "type": "p",
-          "text": "Misleading users. Whether models conceal or misrepresent obstacles that prevent them from completing a task."
-        },
-        {
-          "type": "p",
-          "text": "Taking improper actions. Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments."
-        },
-        {
-          "type": "p",
-          "text": "Unauthorized coordination. Whether agents carry out unauthorized requests from other agents."
-        },
-        {
-          "type": "p",
-          "text": "Violating behavioral requirements. Whether models fail to follow Model Spec principles."
-        },
-        {
-          "type": "p",
-          "text": "These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts."
-        },
-        {
-          "type": "heading",
-          "text": "External validity and eval-awareness"
-        },
-        {
-          "type": "p",
-          "text": "Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is eval awareness, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production."
-        },
-        {
-          "type": "p",
-          "text": "In a recent study⁠, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap."
-        },
-        {
-          "type": "p",
-          "text": "As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment."
-        },
-        {
-          "type": "p",
-          "text": "Successive model generations show increased rates of evaluation awareness."
-        },
-        {
-          "type": "heading",
-          "text": "2. Understanding behavior during training and deployment"
-        },
-        {
-          "type": "p",
-          "text": "Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments."
-        },
-        {
-          "type": "heading",
-          "text": "Training monitoring"
-        },
-        {
-          "type": "p",
-          "text": "During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run."
-        },
-        {
-          "type": "heading",
-          "text": "Internal deployment monitoring"
-        },
-        {
-          "type": "p",
-          "text": "Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure."
-        },
-        {
-          "type": "p",
-          "text": "For example, we disclosed an instance of an agent disabling security alerts⁠ after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our misalignment reporting framework to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations."
-        },
-        {
-          "type": "p",
-          "text": "These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings."
-        },
-        {
-          "type": "heading",
-          "text": "Deployment simulation"
-        },
-        {
-          "type": "p",
-          "text": "One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
-        },
-        {
-          "type": "p",
-          "text": "However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment."
-        },
-        {
-          "type": "heading",
-          "text": "3. Stress-testing alignment through adversarial auditing"
-        },
-        {
-          "type": "p",
-          "text": "Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them."
-        },
-        {
-          "type": "p",
-          "text": "Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations."
-        },
-        {
-          "type": "p",
-          "text": "As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases."
-        },
-        {
-          "type": "p",
-          "text": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "Safety and AlignmentDec 9, 2026"
-        },
-        {
-          "type": "p",
-          "text": "ResearchNov 22, 2026"
-        }
-      ]
-    },
-    {
       "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "lab": "anthropic",
       "source": "Anthropic News",
@@ -8887,7 +9402,7 @@
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
       "published_at": "2026-12-01T17:00:00Z",
-      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "summary": "CellGemma",
       "tags": [
         "Google DeepMind"
       ],
@@ -9317,213 +9832,6 @@
       ]
     },
     {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
-      "lab": "gemini",
-      "source": "Google DeepMind Blog",
-      "title": "Genie 4 is now available",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
-      "published_at": "2026-11-18T18:00:00Z",
-      "summary": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model.",
-      "tags": [
-        "Google DeepMind",
-        "Google Labs",
-        "Gemini models"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_.max-600x600.format-webp.webp",
-      "author": "Diego Rivas",
-      "read_minutes": 5,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Genie 4 is now available"
-        },
-        {
-          "type": "p",
-          "text": "Group Product Manager, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Group Product Manager, Google Labs"
-        },
-        {
-          "type": "p",
-          "text": "We are rolling out Genie 4 to eligible Google AI Ultra subscribers, offering more responsive, social, and interactive world generation. You can now use natural language to edit environments in real time, add native audio, and share your creations in our new community gallery. Visit the Project Genie website to start building your own worlds or join the waitlist if you are a Google AI Pro member."
-        },
-        {
-          "type": "bullet",
-          "text": "We are rolling out Genie 4 to eligible Google AI Ultra subscribers for creating interactive worlds."
-        },
-        {
-          "type": "bullet",
-          "text": "You can now modify environments in real time using text prompts and native audio features."
-        },
-        {
-          "type": "bullet",
-          "text": "Our updated Genie 3 model supports longer sessions, panorama grounding, and linked world sequences today."
-        },
-        {
-          "type": "bullet",
-          "text": "The new Project Genie agent helps you build custom worlds through simple natural language conversations."
-        },
-        {
-          "type": "bullet",
-          "text": "You can publish your creations to our community gallery for others to explore and remix."
-        },
-        {
-          "type": "p",
-          "text": "We are updating Project Genie to help you create and explore interactive digital worlds. With our new Genie 4 model, you can change weather, add characters, and hear adaptive audio in real time just by typing prompts. You can also use our new creative agent to build complex environments through simple conversation. If you subscribe to Google AI Ultra, you can start building, sharing, and remixing these custom worlds in our community gallery today."
-        },
-        {
-          "type": "heading",
-          "text": "Explore other styles:"
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year we introduced Project Genie, an experimental research prototype that lets you generate and explore interactive worlds. Early testers told us they wanted deeper control over what happens inside those worlds, and easier ways to build and share them."
-        },
-        {
-          "type": "p",
-          "text": "So today, we are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, making these worlds far more responsive, creative, and social. This update unlocks first-time access to Genie 4, new upgrades to Genie 3, the Project Genie agent which helps users build their vision, and a community gallery to discover, explore, and remix worlds."
-        },
-        {
-          "type": "p",
-          "text": "Project Genie brings together our most advanced world models alongside our Gemini models, empowering you to generate, step inside, and shape worlds directly from your browser."
-        },
-        {
-          "type": "heading",
-          "text": "Experience Genie 4 in Project Genie"
-        },
-        {
-          "type": "p",
-          "text": "With Genie 4, our most realistic and interactive world model yet, you can now prompt mid-session to change the world you created. Just type a new prompt while you navigate your world and you can edit your environments in real time. Shift the weather, drop in a character, or redirect the action. For the first time, Genie 4 pairs these visuals with real-time native audio that adapts as the scene unfolds, from ambient soundscapes to character dialogue."
-        },
-        {
-          "type": "heading",
-          "text": "Discover new Genie 3 capabilities"
-        },
-        {
-          "type": "p",
-          "text": "While Genie 4 delivers our highest-fidelity visuals, physics, and native audio, Genie 3 remains available in Project Genie’s model picker when you want longer runs or panorama-seeded spaces. Today’s Genie 3 updates include:"
-        },
-        {
-          "type": "bullet",
-          "text": "Extended sessions and world chaining: Explore for up to 3 minutes per generation (up from 60 seconds), or link multiple worlds together for longer journeys."
-        },
-        {
-          "type": "bullet",
-          "text": "360-degree panorama image grounding: Seed new worlds from 360-degree panorama images."
-        },
-        {
-          "type": "bullet",
-          "text": "Real-time in-world events: Dynamically change the environment with natural-language prompts while you explore."
-        },
-        {
-          "type": "p",
-          "text": "Genie 3 uses real-time promptable events to connect different worlds into one continuous flight across forests, underwater ruins, and icy seas."
-        },
-        {
-          "type": "p",
-          "text": "See how 360-degree panorama grounding in Genie 3 keeps Petra’s canyon and facade consistent as you look around."
-        },
-        {
-          "type": "p",
-          "text": "Watch how Genie 3 combines longer runs, 360-degree panorama grounding, and real-time promptable events - transforming the world as you fly and even summoning a dragon to ride on command."
-        },
-        {
-          "type": "heading",
-          "text": "Create new interactive experiences"
-        },
-        {
-          "type": "p",
-          "text": "The new Project Genie agent takes creation beyond a single text or image prompt. Now crafting an interactive universe is as effortless as having a conversation. Simply describe your vision in natural language, and the agent orchestrates Google’s suite of multimodal models to craft initial visuals establishing your world’s signature look, paired with custom background scores tailored to the mood."
-        },
-        {
-          "type": "p",
-          "text": "You can also bring Gemini models into the session as you explore: it observes what is happening on screen, surfaces context-aware suggestion chips for where to go next, or triggers in-world events automatically as your journey unfolds."
-        },
-        {
-          "type": "p",
-          "text": "Turns a natural language prompt into an interactive spacewalk, then an alien spaceship appears on command"
-        },
-        {
-          "type": "p",
-          "text": "Remix a hillside cafe into a glass pavilion in the desert."
-        },
-        {
-          "type": "p",
-          "text": "Publish custom worlds to the gallery for others to explore and remix."
-        },
-        {
-          "type": "heading",
-          "text": "Explore the new gallery"
-        },
-        {
-          "type": "p",
-          "text": "When you just want to jump straight into exploring, the new Project Genie gallery brings together a rich collection of curated worlds alongside creative work from the community. Transform personal photos into explorable spaces in “Living Memory,” wander through rich prehistoric habitats grounded in 360-degree panoramas in “Dino Field Guide,” or pit themed objects against one another on a desk with Gemini serving as your real-time referee in “Rock Paper Scissors.”"
-        },
-        {
-          "type": "p",
-          "text": "Browse curated and community-built worlds and jump straight into exploring."
-        },
-        {
-          "type": "p",
-          "text": "“Villa Giallo,” created with Will aka BLVCKL!GHT, uses Genie 4 to turn a gothic manor into an interactive, room-by-room mystery."
-        },
-        {
-          "type": "p",
-          "text": "“The Life of Ants,” built with filmmaker Anand Gandhi, uses Genie 4’s photorealism to let you navigate a colony from an ant’s perspective."
-        },
-        {
-          "type": "p",
-          "text": "The gallery also showcases inspiring collaborations with pioneering creators who had early access to these tools. Teaming up with creative technologist Will aka BLVCKL!GHT, we created “Villa Giallo,” an atmospheric, room-by-room mystery inside a gothic manor. And with filmmaker Anand Gandhi, we built “The Life of Ants,” inviting you to navigate a complex colony from an ant’s perspective, drawing on Genie 4’s stunning photorealism."
-        },
-        {
-          "type": "p",
-          "text": "Beyond exploring curated worlds, you can also launch your vision with a simple prompt or remix existing gallery experiences alongside the Project Genie agent — tweaking the underlying world structure, soundtrack, or rules to make it uniquely your own. Once you’ve crafted something special, publish your creation to the community gallery for others to explore and remix."
-        },
-        {
-          "type": "heading",
-          "text": "Learn how we are building responsibly"
-        },
-        {
-          "type": "p",
-          "text": "We are committed to developing and rolling out interactive world models responsibly. All video and audio generated in Project Genie includes SynthID watermarking, and all model inputs and outputs go through safety screenings."
-        },
-        {
-          "type": "p",
-          "text": "Genie 3 and Genie 4 remain world models in the frontier research space. As the research continues to evolve, we are actively tackling key challenges such as camera latency, intricate physical interactions, real-time audio precision, and long-term scene permanence. For a deeper look into model limitations and our progress on these fronts, read our Genie 4 model research overview."
-        },
-        {
-          "type": "heading",
-          "text": "Try Project Genie today"
-        },
-        {
-          "type": "p",
-          "text": "Eligible Google AI Ultra subscribers can try the new Project Genie experience starting today, and Google AI Pro members can join the waitlist on the same page."
-        },
-        {
-          "type": "heading",
-          "text": "Get the latest news from Google in your inbox"
-        },
-        {
-          "type": "p",
-          "text": "Done. Just one step more."
-        },
-        {
-          "type": "p",
-          "text": "Check your inbox to confirm your subscription."
-        },
-        {
-          "type": "p",
-          "text": "You can also subscribe with a ."
-        },
-        {
-          "type": "p",
-          "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
-        }
-      ]
-    },
-    {
       "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "lab": "anthropic",
       "source": "Anthropic News",
@@ -9553,153 +9861,6 @@
         {
           "type": "p",
           "text": "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-        }
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research",
-      "lab": "gemini",
-      "source": "Google DeepMind Blog",
-      "title": "How genome mapping can help researchers better understand disease",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research",
-      "published_at": "2026-11-17T22:00:00Z",
-      "summary": "Glowing DNA double helix made of light particles, with floating A, C, T, and G letters on a dark background.",
-      "tags": [
-        "Google DeepMind",
-        "Google Research",
-        "Ask a Scientist"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_ZCQxfQQ.max-600x600.format-webp.webp",
-      "author": "Lindsey Lanquist",
-      "read_minutes": 5,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How genome mapping can help researchers better understand disease"
-        },
-        {
-          "type": "p",
-          "text": "Your browser does not support the audio element."
-        },
-        {
-          "type": "p",
-          "text": "Your genome is your body’s instruction manual: the blueprint that informs how your body functions. It contains 3 billion base pairs of DNA. Because this DNA is responsible in part for switching genes on and off, it could be the difference between developing a disease and avoiding one. Determining which DNA changes cause diseases (and other outcomes) is like finding a needle in a haystack."
-        },
-        {
-          "type": "p",
-          "text": "Illustrative. Your genome, one point at a time."
-        },
-        {
-          "type": "p",
-          "text": "Decoding the DNA sequence is the goal behind AlphaGenome, a model from Google DeepMind. AlphaGenome can take a partial DNA sequence of 1 million base pairs in length, and make thousands of predictions. By comparing these predictions for DNA changes, scientists can find that needle faster."
-        },
-        {
-          "type": "p",
-          "text": "We talked to Google DeepMind research scientist Žiga Avsec to learn more."
-        },
-        {
-          "type": "p",
-          "text": "What do you do at Google?"
-        },
-        {
-          "type": "p",
-          "text": "ŽA: I’m a research scientist overseeing our genomics initiative. Basically, I lead a team that builds models to help us better understand the genome."
-        },
-        {
-          "type": "p",
-          "text": "How is your team making it easier for scientists to predict and understand diseases?"
-        },
-        {
-          "type": "p",
-          "text": "It really all comes down to how the genome works. It contains 3 billion DNA base pairs. And each pair contains two bases, which we call “letters.” These letters — A (adenine), T (thymine), C (cytosine), G (guanine) — act like a biological alphabet, spelling out the genetic instruction manual that makes someone who they are."
-        },
-        {
-          "type": "p",
-          "text": "Since you can replace any of those letters with three other letters, there are 9 billion possible single-letter changes. Many genetic diseases are caused by just one of these letters changing. But scientists don’t have time to run billions of studies to figure out which changes make a difference."
-        },
-        {
-          "type": "p",
-          "text": "So we used AlphaGenome to predict the outcomes of all 9 billion single-letter changes, and we created a massive dataset — AlphaGenome Atlas — so scientists can decide what to research faster."
-        },
-        {
-          "type": "p",
-          "text": "Illustrative. The letters are invented for this example."
-        },
-        {
-          "type": "p",
-          "text": "What’s holding scientists back from better understanding the genome?"
-        },
-        {
-          "type": "p",
-          "text": "While science can read all 3 billion base pairs of human DNA, we still haven’t fully deciphered the semantics of the genetic code — particularly the non-coding \"dark matter\" that regulates gene expression and disease risk. Experimental research, or as it’s also called, wet-lab research is the best way to help us reach breakthroughs in our understanding, but it’s expensive and time-consuming. A single breakthrough could take years."
-        },
-        {
-          "type": "p",
-          "text": "Let’s say you sequence DNA from a patient with a rare disease. You might end up with 4 million variants — 4 million ways their DNA differs from the standard reference human genome. But the question is: Which variant is causing their condition? Maybe you narrow the list to only include rare variants. But even then, you could be left with hundreds or thousands of options."
-        },
-        {
-          "type": "p",
-          "text": "When scientists use AlphaGenome Atlas, they get a single, easy-to-read score — the AVI (AlphaGenome Variant Impact) score — which instantly indicates the potential impact of a variant across the full genome. This helps them prioritize and more easily find the most disruptive changes to follow up on."
-        },
-        {
-          "type": "p",
-          "text": "Illustrative. Each dot stands for many variants. Scores are invented."
-        },
-        {
-          "type": "p",
-          "text": "Can you give me some examples of how AlphaGenome impacts everyday people?"
-        },
-        {
-          "type": "p",
-          "text": "Tools like AlphaGenome move us from merely reading DNA to helping us better understand the molecular mechanisms behind a disease, giving researchers new leads to test and taking an important step towards someday digitally simulating a complete human cell."
-        },
-        {
-          "type": "p",
-          "text": "There are several ways that will have an impact. It can accelerate research that could help society improve our ability to diagnose and personalize treatment for patients suffering from rare or previously uncharacterized genetic disorders. It could also speed up drug discovery pipelines by helping pharmaceutical researchers identify and validate high-probability therapeutic targets faster. Beyond healthcare, AlphaGenome’s model architecture could help researchers tackle broader societal challenges, including breeding climate-resilient crops."
-        },
-        {
-          "type": "p",
-          "text": "Illustrative. Possible ways AlphaGenome can help."
-        },
-        {
-          "type": "p",
-          "text": "What kinds of breakthroughs has AlphaGenome enabled?"
-        },
-        {
-          "type": "p",
-          "text": "AlphaGenome is still pretty new. We launched it in June 2025, and we just introduced AlphaGenome Atlas in September this year. But researchers are already using it to advance science."
-        },
-        {
-          "type": "p",
-          "text": "Gareth Hawkes, a Medical Research Council fellow at the University of Exeter, used AlphaGenome Atlas to narrow down a list of 1 billion genetic variants. By focusing on the most impactful 1%, he identified 19 variant groups linked to body mass index to prioritize in his research."
-        },
-        {
-          "type": "p",
-          "text": "And Laura Covill, a Broad Institute research fellow, used the AVI score to prioritize genetic variants in their research of unsolved rare diseases. AlphaGenome Atlas identified a critical variant in a gene linked to neurodevelopmental disorders, providing crucial supporting evidence that drove their subsequent research, including solving the case."
-        },
-        {
-          "type": "p",
-          "text": "What are you hoping to do next?"
-        },
-        {
-          "type": "p",
-          "text": "We just launched our latest model, AlphaGenome 2, which tackles one of the key limitations of AlphaGenome: cell type specificity. While AlphaGenome is state-of-the-art, it was trained mostly on data from whole tissues or cell lines. We know that individual cell types in those tissues have a very specific role and can malfunction in disease. AlphaGenome 2 moves beyond tissue-level averages to predict how genetic variants disrupt these individual cell types, helping researchers pinpoint the cellular drivers of disease."
-        },
-        {
-          "type": "p",
-          "text": "We’re also actively researching better ways to measure how confident our model is in its predictions so researchers know how much to trust each result. From early analyses, we see that variants with strongly predicted effects are quite good and achieve high levels of accuracy. As always, anyone using AlphaGenome should interpret its predictions with other sources of information."
-        },
-        {
-          "type": "p",
-          "text": "What's the ultimate goal of your work in biology?"
-        },
-        {
-          "type": "p",
-          "text": "In the short term, we’d like to use AI to better understand the grammar of the genome and accurately predict the effects of mutations. In the long term, we’d like to build on this foundation towards a fully functioning digital simulation of a human cell."
-        },
-        {
-          "type": "p",
-          "text": "This will allow researchers to computationally model disease mechanisms, understand rare genetic conditions, and test candidate therapies."
         }
       ]
     },
@@ -12516,63 +12677,6 @@
         {
           "type": "p",
           "text": "Over the coming months, we’ll bring the Critical Infrastructure Defense Program to more partners and more sectors, and we’ll share what we learn along the way, including what didn’t work. We also expect other AI developers, security companies, and governments to run efforts of their own, and we’d like to collaborate with them wherever that helps defenders."
-        }
-      ]
-    },
-    {
-      "id": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "lab": "anthropic",
-      "source": "Anthropic News",
-      "title": "Building on our commitment to American scientific discovery",
-      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "published_at": "2026-10-08T00:00:00Z",
-      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-      "tags": [
-        "News"
-      ],
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "author": "Anthropic",
-      "read_minutes": 2,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Anthropic is deepening its support for American scientific research by committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI. The funding will go toward making Claude available to more than 15 agencies that are part of the mission, including NASA, the National Institutes of Health, and the National Science Foundation."
-        },
-        {
-          "type": "p",
-          "text": "We first announced our partnership with the US Department of Energy (DOE) and the Genesis Mission last December. Since then, we have worked with DOE to bring Claude to scientists across the national laboratories. Today, we announced this new commitment as part of the Science: A New Golden Age Summit hosted by the White House Office of Science and Technology Policy in Washington, DC."
-        },
-        {
-          "type": "heading",
-          "text": "Supporting American scientists"
-        },
-        {
-          "type": "p",
-          "text": "We share the administration’s view, laid out in “Science: A New Golden Age,” that AI can have a profound and positive impact on scientific discovery, and we are glad to back its efforts to support American scientists."
-        },
-        {
-          "type": "p",
-          "text": "Researchers at federal agencies and national laboratories work on some of the world’s most difficult scientific problems. Through our commitment, we aim to help them use Claude to meaningfully advance their work. Over the next three years, we will:"
-        },
-        {
-          "type": "bullet",
-          "text": "Provide Claude, Claude Code, and API credits to several hundred Genesis Mission research projects;"
-        },
-        {
-          "type": "bullet",
-          "text": "Partner closely with agencies and national laboratories on the administration’s top science priorities, including fusion energy and quantum computing; and"
-        },
-        {
-          "type": "bullet",
-          "text": "Provide training, onboarding, and technical support to scientists on Genesis Mission projects, and help agencies new to the Genesis Mission get their first projects running."
-        },
-        {
-          "type": "heading",
-          "text": "Accelerating scientific research"
-        },
-        {
-          "type": "p",
-          "text": "This commitment is part of our broader effort to support scientific research. Earlier this year we launched Claude Science, an AI workbench that integrates the tools and packages researchers most commonly use, and opened 10,000 free and discounted Claude seats for academic scientists. We also expanded our AI for Science program, which gives credits to researchers on high-impact projects, and kicked off a research preview of the Model Hardware Standard, a shared specification for AI agents to safely operate lab instruments. Our commitment to the Genesis Mission is our next step toward helping researchers everywhere."
         }
       ]
     },
