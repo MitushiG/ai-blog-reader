@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117" id="metaThemeColor">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Frontier Reader — AI Lab Blogs</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <h1>Frontier Reader</h1>
+            <p class="updated-label" id="updatedLabel">Loading feeds...</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn install-btn hidden" id="installBtn" type="button" title="Install App">
+            Install
+          </button>
+          <button class="icon-btn" id="unreadOnlyBtn" type="button" title="Show unread only" aria-pressed="false">
+            Unread
+          </button>
+          <button class="icon-btn" id="refreshBtn" type="button" title="Refresh feed" aria-label="Refresh feed">
+            ↻
+          </button>
+          <button class="icon-btn" id="themeBtn" type="button" title="Toggle light/dark mode" aria-label="Toggle theme">
+            ☀
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search posts, models, benchmarks..."
+          autocomplete="off"
+          aria-label="Search posts"
+        >
+        <button class="clear-search hidden" id="clearSearchBtn" type="button" aria-label="Clear search">✕</button>
+      </div>
+
+      <!-- Lab Filter Tabs -->
+      <nav class="filter-bar" id="filterBar" aria-label="Filter by lab">
+        <button class="pill active" data-filter="all" type="button">All <span class="pill-count" id="count-all">0</span></button>
+        <button class="pill" data-filter="gemini" type="button"><span class="lab-dot gemini"></span>Gemini <span class="pill-count" id="count-gemini">0</span></button>
+        <button class="pill" data-filter="openai" type="button"><span class="lab-dot openai"></span>OpenAI <span class="pill-count" id="count-openai">0</span></button>
+        <button class="pill" data-filter="anthropic" type="button"><span class="lab-dot anthropic"></span>Anthropic <span class="pill-count" id="count-anthropic">0</span></button>
+        <button class="pill" data-filter="abundant" type="button"><span class="lab-dot abundant"></span>Abundant <span class="pill-count" id="count-abundant">0</span></button>
+        <button class="pill" data-filter="saved" type="button">★ Saved <span class="pill-count" id="count-saved">0</span></button>
+      </nav>
+    </header>
+
+    <!-- Feed List -->
+    <main class="feed-container" id="feedContainer">
+      <div class="status-banner hidden" id="statusBanner"></div>
+      <div class="feed-list" id="feedList"></div>
+      <div class="empty-state hidden" id="emptyState">
+        <p class="empty-title">No matching posts</p>
+        <p class="empty-sub">Try clearing your search or switching labs.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Full-Screen Mobile Article Reader Overlay -->
+  <div class="reader-overlay hidden" id="readerOverlay" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-topbar">
+      <button class="reader-back" id="readerCloseBtn" type="button">← Back</button>
+      <div class="reader-controls">
+        <button class="icon-btn" id="fontDownBtn" type="button" title="Smaller text" aria-label="Smaller text">A-</button>
+        <button class="icon-btn" id="fontUpBtn" type="button" title="Larger text" aria-label="Larger text">A+</button>
+        <button class="icon-btn" id="readerSaveBtn" type="button" title="Save post" aria-label="Bookmark">☆</button>
+        <a class="open-orig-btn" id="readerOrigLink" href="#" target="_blank" rel="noopener noreferrer">Original ↗</a>
+      </div>
+    </div>
+    <article class="reader-body" id="readerBody">
+      <div class="reader-meta" id="readerMeta"></div>
+      <h2 class="reader-title" id="readerTitle"></h2>
+      <p class="reader-summary" id="readerSummary"></p>
+      <div class="reader-content" id="readerContent"></div>
+      <div class="reader-footer">
+        <a class="cta-original" id="readerFooterLink" href="#" target="_blank" rel="noopener noreferrer">
+          Read full post on official site ↗
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
