@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:04Z",
+  "updated_at": "2026-12-18T19:44:27Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -7,6 +7,946 @@
     "abundant": 11
   },
   "posts": [
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "lab": "gemini",
+      "source": "Google Gemini Blog",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "tags": [
+        "Gemini models"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+      "author": "Koray Kavukcuoglu",
+      "read_minutes": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Introducing Gemini Helium"
+        },
+        {
+          "type": "p",
+          "text": "Bringing best-in-class intelligence with speed and efficiency for high volume workflows"
+        },
+        {
+          "type": "p",
+          "text": "SVP, Google DeepMind and Chief AI Architect, Google"
+        },
+        {
+          "type": "p",
+          "text": "We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search."
+        },
+        {
+          "type": "bullet",
+          "text": "We're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks."
+        },
+        {
+          "type": "bullet",
+          "text": "It delivers top-tier intelligence while using over 40% fewer output tokens than Gemini Hydrogen."
+        },
+        {
+          "type": "bullet",
+          "text": "Helium cuts live coding costs by up to 30% and helps developers build secure code."
+        },
+        {
+          "type": "bullet",
+          "text": "You can start building with Helium today in the Gemini API, Google AI Studio, and Gemini."
+        },
+        {
+          "type": "p",
+          "text": "We're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search."
+        },
+        {
+          "type": "heading",
+          "text": "Explore other styles:"
+        },
+        {
+          "type": "p",
+          "text": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+        },
+        {
+          "type": "p",
+          "text": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh."
+        },
+        {
+          "type": "p",
+          "text": "These gains carry straight into real-world work. It leads its class for multi-step business workflows, as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%, even ahead of some larger frontier models. It is also built to run reliably at production scale, making faster, more targeted code edits, with 40% fewer developer cancellations or reverts in our live internal coding tests."
+        },
+        {
+          "type": "p",
+          "text": "Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models."
+        },
+        {
+          "type": "p",
+          "text": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and for Google AI Pro and Ultra subscribers in AI Mode in Google Search."
+        },
+        {
+          "type": "heading",
+          "text": "Fast, disciplined coding and subagent execution"
+        },
+        {
+          "type": "p",
+          "text": "Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution:"
+        },
+        {
+          "type": "bullet",
+          "text": "Everyday development and subagent tasks: Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end. On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10. It also excels as a parallel subagent — running research, file lookups, and implementation tasks while a larger model like Gemini Neon plans and coordinates harder, open-ended work."
+        },
+        {
+          "type": "bullet",
+          "text": "Disciplined execution: In existing codebases, Helium helps make targeted changes instead of rewriting surrounding code. Compared to Hydrogen in our internal evaluations, it cuts unrequested actions by more than half and fabricated claims nearly in half — flagging unverified details and risky assumptions before editing. In live internal coding tests, it also reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often."
+        },
+        {
+          "type": "bullet",
+          "text": "Agentic coding: Beyond single-file edits, Helium supports multi-step engineering workflows like debugging, root-cause investigation, SQL and API tasks, and multi-tool deliverables, batching tool calls in parallel with structured tool and schema outputs. On SWE-sweep, which measures repository-wide bug discovery and fixing, Helium improves on Hydrogen at xhigh — scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task, and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents. On TrustyWebBench v1.8, a challenging internal evaluation measuring whether a model generates secure code from the start, Helium generates significantly more secure code than Hydrogen (1.5%) by scoring 7.5%."
+        },
+        {
+          "type": "p",
+          "text": "With the speed and efficiency to code and iterate on real-time feedback, Gemini Helium designs SolidCraft CAD, plans Raspberry Pi wiring, and trains a MuJoCo walking policy in Google Antigravity to deploy a physical walking Chrome Dino robot in one weekend."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Neon dispatches a swarm of 25 parallel Gemini Helium testers across a live 3D WebGL2 game to hunt for bugs. Neon then triages their reports, fixes four real bugs, and replays browser checks to verify every fix."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium acts as a live AI Game Director in Balloon Arcade, streaming custom 2D SVG traps and chasers with their own speed, sound, and movement straight into gameplay from any prompt."
+        },
+        {
+          "type": "p",
+          "text": "One prompt, three playable 3D sky-island arenas. In Google Playground — our experimental AI platform for building, playing, and sharing interactive games from prompts — Gemini Helium generated Brasswork Bastion in 36.1% less total time, using 56.7% fewer input tokens than Gemini Hydrogen."
+        },
+        {
+          "type": "p",
+          "text": "Generate up to 16 SVG logos, HTML5 designs, or UI components in parallel side by side showing the speed of iteration when coding with Gemini Helium."
+        },
+        {
+          "type": "p",
+          "text": "Built with Gemini Neon, Parking Bench pits Gemini Helium against Gemini Hydrogen across five 3D sliding-car puzzles, playing strictly from live top-down board snapshots. In this run, Gemini Helium finished in 15.9% faster with 30.2% fewer total tokens than Gemini Hydrogen."
+        },
+        {
+          "type": "heading",
+          "text": "Sharper knowledge work and more reliable workflow automation"
+        },
+        {
+          "type": "p",
+          "text": "Outside of coding, Helium delivers strong results across enterprise work, turning complex material into clearer deliverables and following through on multi-step workflows:"
+        },
+        {
+          "type": "bullet",
+          "text": "Enterprise deliverables and complex reasoning: On AA-Briefcase, Helium ranks #4 overall at xhigh (1,753 Elo, +190 over Hydrogen) — outperforming even larger models; it leads with presentation (+262) and analytical (+239) tasks. On HLE-Diamond, which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%) and ahead of competing models in its class."
+        },
+        {
+          "type": "bullet",
+          "text": "Reliable multi-step execution: Helium stays on track across longer, tool-heavy tasks without compromising quality. It reaches 74.3% on Agents’ Last Exam (up from 67.3% for Hydrogen), matching or beating larger frontier models at a lower cost."
+        },
+        {
+          "type": "bullet",
+          "text": "Long-context accuracy across documents and media: On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen (86.8% vs. 58.5%). In early-access testing, enterprise partners found Helium especially strong on high-volume knowledge work and large, complex documents — highlighting its attention to detail, thorough cross-checking, and consistent execution on multi-step tasks."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium classifies 10,000 public-domain library images by color, visual content, source, and type to build a structured, explorable visual archive."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium analyzes over 10,000 public-domain National Parks archive images spanning 100 years to track when Americans stopped wearing hats in an interactive visualization."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium logs every play and timestamp from a five-minute basketball clip into an interactive 3D shot chart with clickable video loops and player filters."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium builds a 34-slide animated short film from native vector shapes in Google Slides from one prompt, playing layered parallax motion without video embeds."
+        },
+        {
+          "type": "heading",
+          "text": "Faster, everyday help in the Gemini app"
+        },
+        {
+          "type": "p",
+          "text": "Built to run agentic experiences at scale, Helium’s capabilities extend beyond developer and enterprise workflows into the Gemini app to make it a faster, more capable personal assistant — delivering quicker help on multi-step to-dos, more reliable replies and stronger reasoning."
+        },
+        {
+          "type": "bullet",
+          "text": "Improved agentic experiences: Helium helps save time on multi-step tasks, working faster and more reliably across tools to get the job done from start to finish, from transforming an old portfolio into a refreshed presentation to gathering and comparing pet insurance quotes. That’s why we’re also making Helium the default model for the new Gemini agent, which launched earlier this week, to make it even easier to stay on top of timely to-dos and get things done all in one continuous conversation."
+        },
+        {
+          "type": "bullet",
+          "text": "More reliable responses: From turning messy notes into talking points before a call to finding a last-minute gift for the holidays, Helium replies faster with fresher, better-grounded responses."
+        },
+        {
+          "type": "bullet",
+          "text": "Stronger, more thorough reasoning: On harder, more complex questions, like untangling competing arguments for a research paper or thinking through trade-offs for a career decision, Helium breaks down dense information into key details and reasons through the pros and cons to give more complete, nuanced analysis."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium converts a PDF portfolio into an editable Google Slides deck and then updates the layout from reference designs, while keeping the original artwork intact."
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium finds a cat’s vet records in Gmail, compares pet insurance plans, and, with the user’s permission, fills in enrollment details in the browser before handing off to complete the task."
+        },
+        {
+          "type": "p",
+          "text": "Using Gemini Canvas, Helium builds an interactive 3D holiday tree customizer with adjustable tree height, shape, and lighting, along with 3D-printable ornaments ready to download as STL files."
+        },
+        {
+          "type": "heading",
+          "text": "Better cost and performance across thinking levels"
+        },
+        {
+          "type": "p",
+          "text": "To scale agentic experiences, teams need flexibility over intelligence, speed, and cost. Informed by feedback, we’re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium. Across thinking levels, Helium also scores higher than Hydrogen on the Artificial Analysis Intelligence Index."
+        },
+        {
+          "type": "p",
+          "text": "This translates directly into real improvements in speed and cost. While Helium lowers estimated costs at medium as seen in internal live coding tests, it also outperforms Hydrogen at xhigh on Arena’s Agent Arena Index (1,284 vs. 1,265), finishing tasks in 43% less median time and at a 17% lower median cost per task. It’s the second-fastest model on the index, matching the performance of larger competing models for roughly half the median cost ($1.25 vs. $2.42 per task)."
+        },
+        {
+          "type": "heading",
+          "text": "Designed for safe, dependable execution at scale"
+        },
+        {
+          "type": "p",
+          "text": "Helium delivers meaningful advances in cybersecurity, biology, and science, delivering performance similar to larger models like Gemini Argon. While these stronger capabilities unlock exciting opportunities for innovation, defense, and scientific research, they can also create risks if misused. To match these new capabilities, Helium builds on improvements from our Gemini model safety and security stack, combining safety & alignment training with real-time out-of-model safeguards to help mitigate both misalignment and misuse risks."
+        },
+        {
+          "type": "bullet",
+          "text": "Preventing misuse: We've further strengthened safeguards against severe misuse, including cyber and biological risks. On Gray Swan’s biological red-teaming evaluation, Helium cut successful biological red-teaming attacks by ~3x compared with Hydrogen, while reducing refusals more often on benign graduate-level science queries (3.9% vs. 6.3% for Hydrogen)."
+        },
+        {
+          "type": "bullet",
+          "text": "Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. 3.2% for Hydrogen), and took a misaligned action in fewer than 1 in 1,000 multi-step agent runs."
+        },
+        {
+          "type": "bullet",
+          "text": "Monitoring for misaligned actions: Live monitoring adds an extra layer of oversight across agent runs, helping us measure real-world misbehavior and step in when needed. In our internal coding deployments, Helium’s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon. In all reviewed cases where the monitor blocked an action before execution, Helium appropriately stopped instead of retrying."
+        },
+        {
+          "type": "bullet",
+          "text": "Protecting against prompt injection: On Gray Swan's updated Indirect Prompt Injection Benchmark 2.0, which uses stronger, more varied attacks than the previous version of this evaluation, Helium is the most secure in its class. Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen and 3.1%-9.0% with competing models in its class)."
+        },
+        {
+          "type": "p",
+          "text": "For more model safety information, see the Gemini Helium model card."
+        },
+        {
+          "type": "heading",
+          "text": "Gemini Helium, available to everyone today"
+        },
+        {
+          "type": "p",
+          "text": "Starting today, Helium is rolling out globally across our developer, enterprise, and consumer surfaces:"
+        },
+        {
+          "type": "bullet",
+          "text": "For developers: Build with Helium in the Gemini API, Google AI Studio and Google Antigravity."
+        },
+        {
+          "type": "bullet",
+          "text": "For enterprises: Try Helium in Gemini for business via the API and the agent, Google Antigravity, and in select Google Workspace features, which are rolling out for eligible business subscriptions."
+        },
+        {
+          "type": "bullet",
+          "text": "For everyone: Try Helium in the Gemini app for all users\n\n1\n, in AI Mode in Search if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-live-1-2",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags": [
+        "Release"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Introducing GPT‑Live‑1.2 with full-duplex video"
+        },
+        {
+          "type": "p",
+          "text": "A new voice model that can listen, speak, and see—all at the same time"
+        },
+        {
+          "type": "p",
+          "text": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
+        },
+        {
+          "type": "p",
+          "text": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad."
+        },
+        {
+          "type": "p",
+          "text": "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT."
+        },
+        {
+          "type": "p",
+          "text": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40."
+        },
+        {
+          "type": "heading",
+          "text": "Native full-duplex video"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once."
+        },
+        {
+          "type": "p",
+          "text": "During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time."
+        },
+        {
+          "type": "heading",
+          "text": "Improved intelligence and naturalness"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed."
+        },
+        {
+          "type": "heading",
+          "text": "Evaluations"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks."
+        },
+        {
+          "type": "p",
+          "text": "All scores in both tables are percentages. A dash means we don’t report a comparable score."
+        },
+        {
+          "type": "heading",
+          "text": "Show ChatGPT what you see"
+        },
+        {
+          "type": "p",
+          "text": "Live video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text."
+        },
+        {
+          "type": "p",
+          "text": "Answer questions about the world around you"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you want to learn more about, or a parking sign you’re trying to decipher."
+        },
+        {
+          "type": "p",
+          "text": "To use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner. Once a live video session has started, you can have a conversation with ChatGPT about what your camera sees."
+        },
+        {
+          "type": "p",
+          "text": "Troubleshoot problems with step-by-step guidance"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT can also guide you through solving everyday problems, such as troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe. Show it what you see, and it can walk you through what to do step-by-step."
+        },
+        {
+          "type": "p",
+          "text": "Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver."
+        },
+        {
+          "type": "p",
+          "text": "Translate written text"
+        },
+        {
+          "type": "p",
+          "text": "When traveling somewhere you don’t speak the language, ChatGPT with live video can be particularly helpful with translating restaurant menus, navigating street signage, or explaining museum signs."
+        },
+        {
+          "type": "p",
+          "text": "Screen sharing lets you talk to ChatGPT about an app, document, or anything else on your phone screen. For example, if you’re exploring a new app or trying to change an unfamiliar phone setting, you can share your screen and have ChatGPT guide you through it as you go."
+        },
+        {
+          "type": "p",
+          "text": "To share your screen, open the + menu during a voice conversation and select “Share screen.”"
+        },
+        {
+          "type": "heading",
+          "text": "Build audio-visual agents with the OpenAI API"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. For example, an agent can guide a customer through connecting the right cables on a new router, while a software agent can follow a user’s shared screen and walk them through creating their first dashboard."
+        },
+        {
+          "type": "p",
+          "text": "For more control over the pace of conversation, developers can also adjust how quickly the model responds with the new speech_eagerness parameter. Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think."
+        },
+        {
+          "type": "quote",
+          "text": "“GPT‑Live‑1.2 has made Fin Voice noticeably more reliable. In our tests, it reduced hallucinations in voice generation by an order of magnitude and improved answer reliability by about 20% compared to GPT‑Live‑1.1.”"
+        },
+        {
+          "type": "quote",
+          "text": "“What impressed us about GPT‑Live‑1.2 was how reliably it turned conversation into action. In our tests, GPT‑Live‑1.2 successfully delegated 79 of 80 spoken requests to Breeze for action in the CRM.”"
+        },
+        {
+          "type": "quote",
+          "text": "“We gave Aidan, our AI employee, a virtual clicker to coordinate live browser actions while leading a call. What impressed us about GPT‑Live‑1.2 was how naturally it timed those actions to the conversation, clicking at the right moment without breaking flow. In our early tests, Aidan got that timing right 94% of the time, a significant leap from what we saw with GPT‑Live‑1.1.”"
+        },
+        {
+          "type": "quote",
+          "text": "“Our customers talk to Mike, noon’s voice shopping assistant, the way they’d talk to a person - in their own language and changing their minds mid-sentence. In our tests, GPT‑Live‑1.2 was faster, handled interruptions and corrections cleanly, and was noticeably more accurate with Arabic numbers across dialects, so customers get exactly what they asked for.”"
+        },
+        {
+          "type": "heading",
+          "text": "Building on our commitment to empower everyone"
+        },
+        {
+          "type": "p",
+          "text": "One of the most meaningful applications of realtime AI models is empowering people with disabilities. Skydive⁠ is a recent example of how AI can help those with limited mobility navigate their computers and get things done using only their voice. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently."
+        },
+        {
+          "type": "p",
+          "text": "Be My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence."
+        },
+        {
+          "type": "quote",
+          "text": "“Be My Eyes is on a mission to make the world more accessible to people who are blind or have low vision. GPT‑Live‑1.2 gives people greater independence in everyday life — by helping a parent work through homework with their child, offering feedback on an outfit or makeup for a night out with friends, or letting someone know when their taxi pulls up.”"
+        },
+        {
+          "type": "quote",
+          "text": "“The way I approach makeup as a blind person has always, always been to research the life out of whatever look I'm trying out. Today, live video walked me through a lighter smoky eye. I've never done one that minimal before, and this was a brand new selection of eyeshadow colors. It guided me correctly, advised me on very light product placement because pressed powder is a nightmare, and it made sure I was symmetrical. There has been no model that can react quickly enough to do this before. I'm so impressed. More than that, I am deeply moved. I've avoided eyeshadow palettes for my whole life. This will change people's lives who have never had this freedom before.”"
+        },
+        {
+          "type": "heading",
+          "text": "Safety"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video. We trained the model to recognize cues from video inputs and take potential risks into account when responding."
+        },
+        {
+          "type": "p",
+          "text": "We expanded our audio safety evaluations to better reflect everyday conversations, including how the model handles sensitive topics and interacts with teens."
+        },
+        {
+          "type": "p",
+          "text": "For video, we added video-input safety training and developed new evaluations using both filmed and synthetic footage."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. It also outperformed Advanced Voice Mode on our video safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in the GPT‑Live 1.2 system card⁠(opens in a new window)."
+        },
+        {
+          "type": "heading",
+          "text": "Availability & limitations"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT."
+        },
+        {
+          "type": "p",
+          "text": "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month."
+        },
+        {
+          "type": "p",
+          "text": "Developers can build with GPT‑Live‑1.2 in the OpenAI API. See our developer documentation⁠(opens in a new window) for implementation details and examples."
+        },
+        {
+          "type": "p",
+          "text": "While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Evaluation notes"
+        },
+        {
+          "type": "p",
+          "text": "1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level."
+        },
+        {
+          "type": "p",
+          "text": "2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab."
+        },
+        {
+          "type": "p",
+          "text": "3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%."
+        },
+        {
+          "type": "p",
+          "text": "4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio."
+        },
+        {
+          "type": "p",
+          "text": "5. For voice, we used published scores from Artificial Analysis⁠(opens in a new window) and τ-bench⁠(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models."
+        },
+        {
+          "type": "p",
+          "text": "6. On τ-Entity⁠(opens in a new window) (pass³), a task passes only if the model captures the correct name, email address or other detail in all three audio conditions."
+        },
+        {
+          "type": "p",
+          "text": "7. We gave interruptions and backchannels⁠(opens in a new window) equal weight."
+        },
+        {
+          "type": "p",
+          "text": "8. We gave side conversations and background speech⁠(opens in a new window) equal weight."
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/how-we-built-intelligent-ui",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags": [
+        "Engineering"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "How we Intelligent UI in ChatGPT"
+        },
+        {
+          "type": "p",
+          "text": "By Andrew Chen and Ethan Kay, Members of Technical Staff"
+        },
+        {
+          "type": "p",
+          "text": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action."
+        },
+        {
+          "type": "p",
+          "text": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch."
+        },
+        {
+          "type": "heading",
+          "text": "Why do star trails curve?"
+        },
+        {
+          "type": "p",
+          "text": "Star trails curve because Earth rotates."
+        },
+        {
+          "type": "heading",
+          "text": "What changed in this draft?"
+        },
+        {
+          "type": "p",
+          "text": "Launch moves to Thursday, and Support now signs off."
+        },
+        {
+          "type": "p",
+          "text": "The beta opens Tuesday Thursday. Get approval from Design and Support before launch. Invite 50 teams."
+        },
+        {
+          "type": "p",
+          "text": "The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams."
+        },
+        {
+          "type": "p",
+          "text": "The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams."
+        },
+        {
+          "type": "heading",
+          "text": "Teach me to clap three against two."
+        },
+        {
+          "type": "p",
+          "text": "We’ll use your left hand for 2 and right hand for 3."
+        },
+        {
+          "type": "heading",
+          "text": "Scale my recipe from 3 bagels to 7."
+        },
+        {
+          "type": "p",
+          "text": "For 7 bagels, multiply the 3-bagel recipe by 7/3."
+        },
+        {
+          "type": "heading",
+          "text": "When are we both awake?"
+        },
+        {
+          "type": "p",
+          "text": "With 7 am–11 pm days, you overlap for 8 hours."
+        },
+        {
+          "type": "heading",
+          "text": "Plot my last eight 5Ks."
+        },
+        {
+          "type": "p",
+          "text": "You’ve gone from 28:10 to 25:40."
+        },
+        {
+          "type": "heading",
+          "text": "Moving beyond Markdown"
+        },
+        {
+          "type": "p",
+          "text": "For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance."
+        },
+        {
+          "type": "p",
+          "text": "Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:"
+        },
+        {
+          "type": "p",
+          "text": "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result."
+        },
+        {
+          "type": "p",
+          "text": "On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious."
+        },
+        {
+          "type": "p",
+          "text": "HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward."
+        },
+        {
+          "type": "p",
+          "text": "Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one."
+        },
+        {
+          "type": "p",
+          "text": "Compare Sunday’s weather in Seattle and Portland"
+        },
+        {
+          "type": "heading",
+          "text": "Before · Prebuilt answer cards"
+        },
+        {
+          "type": "p",
+          "text": "Both cities look cool on Sunday, with Portland a few degrees warmer than Seattle."
+        },
+        {
+          "type": "p",
+          "text": "Patchy Fog then Partly Sunny"
+        },
+        {
+          "type": "p",
+          "text": "Areas Of Fog then Mostly Sunny"
+        },
+        {
+          "type": "heading",
+          "text": "After · Intelligent UI"
+        },
+        {
+          "type": "p",
+          "text": "For Sunday, both Seattle and Portland are looking pleasantly dry, with sunshine developing through the day. Portland will be slightly warmer and sunnier earlier."
+        },
+        {
+          "type": "heading",
+          "text": "Seattle vs. Portland"
+        },
+        {
+          "type": "bullet",
+          "text": "Warmer: Portland by about 3°F."
+        },
+        {
+          "type": "bullet",
+          "text": "More sunshine: Portland, especially in the morning."
+        },
+        {
+          "type": "bullet",
+          "text": "Drier: Both are essentially rain-free."
+        },
+        {
+          "type": "bullet",
+          "text": "Cooler mornings: Seattle has more persistent fog."
+        },
+        {
+          "type": "p",
+          "text": "If you’re planning outdoor activities, Portland has the edge. It’s a better bet for morning walks, brunch patios, and exploring outdoors."
+        },
+        {
+          "type": "p",
+          "text": "Seattle should be lovely too, but I’d plan outdoor activities for the afternoon once the fog clears."
+        },
+        {
+          "type": "p",
+          "text": "Bottom line: Bring a light jacket in either city. Expect crisp mornings, comfortable afternoons, and very little chance of rain."
+        },
+        {
+          "type": "p",
+          "text": "Our experience trying to build richer answers with Markdown, HTML, and answer cards clarified what we wanted in ChatGPT’s responses:"
+        },
+        {
+          "type": "p",
+          "text": "The expressive range of HTML to create the right interface for each answer."
+        },
+        {
+          "type": "p",
+          "text": "The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform."
+        },
+        {
+          "type": "p",
+          "text": "The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect."
+        },
+        {
+          "type": "p",
+          "text": "Our bet with Intelligent UI was that we could do all three: keep the power of HTML and still make it feel fast and polished on every platform, like it was always part of ChatGPT."
+        },
+        {
+          "type": "heading",
+          "text": "Creating a new response format"
+        },
+        {
+          "type": "p",
+          "text": "We kept a few principles in mind when considering our model’s new response format, leading us to a combination of choices that allowed us to balance across multiple independent priorities—factors like expressivity, speed, polish, native feel, familiar syntax, and token efficiency. The result is a format that communicates model intelligence in rich and novel ways."
+        },
+        {
+          "type": "p",
+          "text": "const [n, setN] = useState(10)"
+        },
+        {
+          "type": "p",
+          "text": "${n * 2} raised\n<button onClick={() => setN(n + 1)}>\n Sell a cookie\n</button>"
+        },
+        {
+          "type": "heading",
+          "text": "Bake sale"
+        },
+        {
+          "type": "heading",
+          "text": "The format supports highly expressive and interactive answers"
+        },
+        {
+          "type": "p",
+          "text": "Our north star was the expressivity of HTML when needed, with defaults that made even a complex interface look and feel like a natural part of ChatGPT. Simple conversational prompts might call for a text response, while an information-seeking query might call for images, comparisons, diagrams, or a quiz. We needed our response format to have the range to support all of these use cases."
+        },
+        {
+          "type": "p",
+          "text": "Can you show me how the main dimensions of a wristwatch are measured?"
+        },
+        {
+          "type": "p",
+          "text": "The four main dimensions of a wristwatch are case diameter, lug-to-lug length, case thickness, and lug width. Together, they determine how large a watch looks and how comfortably it fits your wrist."
+        },
+        {
+          "type": "heading",
+          "text": "Wristwatch dimensions"
+        },
+        {
+          "type": "heading",
+          "text": "What each measurement means"
+        },
+        {
+          "type": "heading",
+          "text": "How different sizes look on the wrist"
+        },
+        {
+          "type": "p",
+          "text": "Lug-to-lug length is arguably the most important measurement for fit. Ideally, the lugs should not extend beyond the edges of your wrist. A 42 mm watch with short lugs can actually fit better than a 40 mm watch with long lugs."
+        },
+        {
+          "type": "p",
+          "text": "Explain to me why the sun appears to set in a different location when I am on the coast in the middle of the year versus the end of the year."
+        },
+        {
+          "type": "p",
+          "text": "The Sun appears to set in different locations throughout the year because of Earth’s 23.4° axial tilt. In the Northern Hemisphere, the Sun sets farther northwest in summer and farther southwest in winter. It sets almost directly west during the spring and autumn equinoxes."
+        },
+        {
+          "type": "heading",
+          "text": "How the sunset moves throughout the year"
+        },
+        {
+          "type": "heading",
+          "text": "Why Earth’s tilt causes this"
+        },
+        {
+          "type": "bullet",
+          "text": "Summer: The Northern Hemisphere tilts toward the Sun. The Sun travels a longer, higher path across the sky and sets farther north."
+        },
+        {
+          "type": "bullet",
+          "text": "Winter: The Northern Hemisphere tilts away from the Sun. The Sun follows a shorter, lower path and sets farther south."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/market-beyond-your-means",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "tags": [
+        "Product"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Market beyond your means"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team."
+        },
+        {
+          "type": "p",
+          "text": "As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief."
+        },
+        {
+          "type": "p",
+          "text": "Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one."
+        },
+        {
+          "type": "p",
+          "text": "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand."
+        },
+        {
+          "type": "heading",
+          "text": "How the Marketing plugin helps teams do more"
+        },
+        {
+          "type": "heading",
+          "text": "Find out what your customers really think"
+        },
+        {
+          "type": "p",
+          "text": "See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience."
+        },
+        {
+          "type": "p",
+          "text": "What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source."
+        },
+        {
+          "type": "p",
+          "text": "Illustrative examples. App access depends on your setup and permissions."
+        },
+        {
+          "type": "heading",
+          "text": "Connect your marketing tools to ChatGPT"
+        },
+        {
+          "type": "p",
+          "text": "Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch."
+        },
+        {
+          "type": "p",
+          "text": "Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack."
+        },
+        {
+          "type": "p",
+          "text": "Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions."
+        },
+        {
+          "type": "p",
+          "text": "Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai."
+        },
+        {
+          "type": "p",
+          "text": "Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva, or Figma. With Replit or Lovable you can mock up the page people see when they click."
+        },
+        {
+          "type": "p",
+          "text": "Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno."
+        },
+        {
+          "type": "p",
+          "text": "Manage channels and measure results. Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back."
+        },
+        {
+          "type": "bullet",
+          "text": "Explore partner plugins"
+        },
+        {
+          "type": "heading",
+          "text": "How marketing teams are using ChatGPT"
+        },
+        {
+          "type": "quote",
+          "text": "“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it.”"
+        },
+        {
+          "type": "quote",
+          "text": "“vidIQ in ChatGPT has quickly become a go-to part of our YouTube workflow at TheStreet. It helps us refine our packaging strategy and better understand what resonates with our audience so we can make smarter decisions to grow our channel.”"
+        },
+        {
+          "type": "quote",
+          "text": "“One of the biggest benefits of ChatGPT for Marketing has been the time it saves our team. We can quickly explore how a concept translates across different ad formats using our own branding, giving us more freedom to experiment with creative directions we might not have otherwise considered or had the time to pursue.”"
+        },
+        {
+          "type": "quote",
+          "text": "“We used ChatGPT for Marketing on a real client brief. It worked with our existing Notion template, followed the client’s brand guidelines and kept the product details accurate as we revised the creative.”"
+        },
+        {
+          "type": "quote",
+          "text": "“The brief, our characters, the voices, the music and the finished ad all come together in ChatGPT, and when we need another language, we ask for it right there.”"
+        },
+        {
+          "type": "quote",
+          "text": "“Dropbox helps us connect content and context. It holds more than a decade’s worth of proposals, RFPs, and shared resources—the context that powers our growth.”"
+        },
+        {
+          "type": "quote",
+          "text": "“We use Descript in ChatGPT to turn focus-group recordings into 90-second summary clips. What used to take hours now takes minutes, and anyone can do it!”"
+        },
+        {
+          "type": "heading",
+          "text": "You can just make things."
+        },
+        {
+          "type": "p",
+          "text": "Think of the last idea you talked yourself out of. What would you make first?"
+        },
+        {
+          "type": "p",
+          "text": "Install the Marketing plugin⁠(opens in a new window)To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects."
+        },
+        {
+          "type": "p",
+          "text": "Availability varies by plan, region, and workspace settings. See the Help Center⁠(opens in a new window) for admin controls."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        },
+        {
+          "type": "p",
+          "text": "Global AffairsSep 16, 2026"
+        }
+      ]
+    },
     {
       "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "lab": "gemini",
@@ -8867,7 +9807,7 @@
     {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "lab": "gemini",
-      "source": "Google Gemini Blog",
+      "source": "Google DeepMind Blog",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "published_at": "2026-12-07T18:00:00Z",
@@ -8960,63 +9900,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published_at": "2026-12-05T09:00:00Z",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "tags": [
-        "Security"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 2,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-        },
-        {
-          "type": "p",
-          "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
-        },
-        {
-          "type": "p",
-          "text": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement⁠(opens in a new window)."
-        },
-        {
-          "type": "p",
-          "text": "We strongly support the government’s call⁠(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠(opens in a new window)."
-        },
-        {
-          "type": "p",
-          "text": "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
-        },
-        {
-          "type": "p",
-          "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠(opens in a new window), slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "Global AffairsOct 21, 2026"
-        },
-        {
-          "type": "p",
-          "text": "Global AffairsNov 17, 2026"
-        }
-      ]
-    },
-    {
       "id": "https://www.anthropic.com/news/joint-statement-cryptography",
       "lab": "anthropic",
       "source": "Anthropic News",
@@ -9050,204 +9933,6 @@
         {
           "type": "p",
           "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published_at": "2026-12-04T16:00:00Z",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tags": [
-        "Global Affairs"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 2,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Expanding AI access for California’s public servants"
-        },
-        {
-          "type": "p",
-          "text": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians."
-        },
-        {
-          "type": "p",
-          "text": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home."
-        },
-        {
-          "type": "p",
-          "text": "California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California."
-        },
-        {
-          "type": "p",
-          "text": "For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work."
-        },
-        {
-          "type": "p",
-          "text": "Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota, linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina⁠(opens in a new window), the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities."
-        },
-        {
-          "type": "quote",
-          "text": "“California has long been at the forefront of American innovation, and its public servants should have access to the same powerful technology that is transforming industries across the state. By making advanced AI more accessible and affordable, we can help California deliver better, more efficient services, make taxpayer dollars go further, and improve the everyday lives of its residents.”"
-        },
-        {
-          "type": "p",
-          "text": "We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority and decide what works for the people it serves."
-        },
-        {
-          "type": "p",
-          "text": "California state and local government agencies interested in learning more can access the statewide agreement and purchasing instructions through California’s OpenAI listing⁠(opens in a new window). To get started, request a quote from sites-contract@openai.com⁠ and submit Form 20A. Agencies can also register for an informational webinar⁠(opens in a new window) on December 10th."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "Global AffairsSep 10, 2026"
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "tags": [
-        "Startup"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 3,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Sierra completes 3 months of work in 2 days with Codex"
-        },
-        {
-          "type": "p",
-          "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-        },
-        {
-          "type": "p",
-          "text": "To get an end-to-end cloud agent running with Codex"
-        },
-        {
-          "type": "p",
-          "text": "Of the team using Pinecone within 3 months of launch"
-        },
-        {
-          "type": "p",
-          "text": "To build role-based access control vs. an estimated 3 months without Codex"
-        },
-        {
-          "type": "p",
-          "text": "Sierra⁠(opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work."
-        },
-        {
-          "type": "p",
-          "text": "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it."
-        },
-        {
-          "type": "quote",
-          "text": "“Codex has been there the whole way for us.”"
-        },
-        {
-          "type": "heading",
-          "text": "Getting a cloud agent running in a week with Codex"
-        },
-        {
-          "type": "p",
-          "text": "Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers."
-        },
-        {
-          "type": "p",
-          "text": "Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents."
-        },
-        {
-          "type": "p",
-          "text": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress."
-        },
-        {
-          "type": "quote",
-          "text": "“We knew that we didn’t want to invest most of our resources in building something that already existed in open source that Codex had already optimized and made available as a great product for us.”"
-        },
-        {
-          "type": "p",
-          "text": "The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development."
-        },
-        {
-          "type": "heading",
-          "text": "Bringing agents into everyday work at Sierra"
-        },
-        {
-          "type": "p",
-          "text": "Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages."
-        },
-        {
-          "type": "p",
-          "text": "As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says."
-        },
-        {
-          "type": "heading",
-          "text": "Shipping a major platform upgrade in two days"
-        },
-        {
-          "type": "p",
-          "text": "Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users."
-        },
-        {
-          "type": "p",
-          "text": "He estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes."
-        },
-        {
-          "type": "p",
-          "text": "But with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel."
-        },
-        {
-          "type": "p",
-          "text": "Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification."
-        },
-        {
-          "type": "p",
-          "text": "The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra."
-        },
-        {
-          "type": "quote",
-          "text": "“With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.”"
-        },
-        {
-          "type": "p",
-          "text": "Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.”"
-        },
-        {
-          "type": "heading",
-          "text": "OpenAI <3 startups"
-        },
-        {
-          "type": "heading",
-          "text": "Get OpenAI for Business updates"
-        },
-        {
-          "type": "p",
-          "text": "Product updates, practical guides, upcoming events, and more."
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
         }
       ]
     },
@@ -9790,44 +10475,6 @@
         {
           "type": "p",
           "text": "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-        }
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api",
-      "lab": "gemini",
-      "source": "Google DeepMind Blog",
-      "title": "Genie 4 is now available on the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api",
-      "published_at": "2026-11-19T17:00:00Z",
-      "summary": "Build interactive 720p worlds with Genie 4 on the Google Gemini API. Generate coherent environments with native audio and real-time controls. Get started.",
-      "tags": [
-        "Developer tools",
-        "Google DeepMind"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-600x600.format-webp.webp",
-      "author": "",
-      "read_minutes": 1,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Genie 4 is now available on the Gemini API."
-        },
-        {
-          "type": "p",
-          "text": "Following yesterday's Genie 4 launch, Genie 4 is now available for developers through the Gemini API (via the Interactions API) and Google AI Studio."
-        },
-        {
-          "type": "p",
-          "text": "Starting from a text prompt, a reference image, or both, developers can experiment with generating continuous 720p worlds at 24fps with synchronized native audio — from ambient soundscapes and sound effects to character dialogue. Using real-time keyboard controls alongside live text prompts, you can navigate environments and change weather, lighting, objects, or events on the fly. Gemini reasoning keeps the world state consistent and coherent throughout."
-        },
-        {
-          "type": "p",
-          "text": "Whether you’re prototyping interactive experiences, visualizing designs for spatial concepts, or training robotics and AI agents, Genie 4 opens up a blank canvas for you to test ideas and define new possibilities. As a reminder every output includes imperceptible SynthID watermarking."
-        },
-        {
-          "type": "p",
-          "text": "Try the interactive canvas and starter apps in Google AI Studio. Review pricing details and explore the Gemini API documentation to begin building."
         }
       ]
     },
