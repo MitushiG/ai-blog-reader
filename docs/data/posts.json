@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:59:59Z",
+  "updated_at": "2026-12-18T05:13:41Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -14,7 +14,7 @@
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "published_at": "2026-12-17T17:00:00Z",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "summary": "EmbeddingGemma for Biomedicine",
       "tags": [
         "Google DeepMind",
         "AI",
