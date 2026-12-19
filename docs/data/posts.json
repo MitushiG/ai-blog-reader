@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:27:05Z",
+  "updated_at": "2026-12-19T09:06:30Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -1577,6 +1577,181 @@
       ]
     },
     {
+      "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+        },
+        {
+          "type": "p",
+          "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+        },
+        {
+          "type": "p",
+          "text": "A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors⁠(opens in a new window) aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values."
+        },
+        {
+          "type": "p",
+          "text": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans."
+        },
+        {
+          "type": "p",
+          "text": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT⁠(opens in a new window) and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all."
+        },
+        {
+          "type": "quote",
+          "text": "“The common thread with my dot is continuity. I can tell it what I’m waiting for, what is worth interrupting me about, and what should remain a draft or require my decision. It keeps the context across conversations and helps me follow through on those small, ongoing commitments.”"
+        },
+        {
+          "type": "heading",
+          "text": "Automating everyday tasks with ChatGPT"
+        },
+        {
+          "type": "p",
+          "text": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork."
+        },
+        {
+          "type": "p",
+          "text": "Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run."
+        },
+        {
+          "type": "p",
+          "text": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview."
+        },
+        {
+          "type": "p",
+          "text": "Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently."
+        },
+        {
+          "type": "p",
+          "text": "“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said."
+        },
+        {
+          "type": "p",
+          "text": "The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review."
+        },
+        {
+          "type": "quote",
+          "text": "“With ChatGPT, I’ve taken what was hours of work down to minutes of work. And the material is better. The interviews are better.”"
+        },
+        {
+          "type": "p",
+          "text": "A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records."
+        },
+        {
+          "type": "heading",
+          "text": "Catching issues proactively with dots"
+        },
+        {
+          "type": "p",
+          "text": "Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts."
+        },
+        {
+          "type": "p",
+          "text": "During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning."
+        },
+        {
+          "type": "p",
+          "text": "In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation."
+        },
+        {
+          "type": "quote",
+          "text": "“At a small firm, I’m juggling a lot. I love having my dot in my corner. It’s another set of eyes on things I haven’t even looked at yet, and it remembers what I’m waiting for. I don’t have to keep checking everything myself.”"
+        },
+        {
+          "type": "heading",
+          "text": "Managing schedules and tasks with dots"
+        },
+        {
+          "type": "p",
+          "text": "Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself."
+        },
+        {
+          "type": "p",
+          "text": "When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date."
+        },
+        {
+          "type": "p",
+          "text": "Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities."
+        },
+        {
+          "type": "p",
+          "text": "Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed."
+        },
+        {
+          "type": "p",
+          "text": "Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week."
+        },
+        {
+          "type": "heading",
+          "text": "Building tools the team can use with Codex"
+        },
+        {
+          "type": "p",
+          "text": "Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background."
+        },
+        {
+          "type": "p",
+          "text": "Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone."
+        },
+        {
+          "type": "p",
+          "text": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform."
+        },
+        {
+          "type": "p",
+          "text": "Through The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex."
+        },
+        {
+          "type": "heading",
+          "text": "Giving advisers more time to focus on clients"
+        },
+        {
+          "type": "p",
+          "text": "Ryan sees another opportunity for AI in the work that happens between client meetings."
+        },
+        {
+          "type": "p",
+          "text": "At Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship."
+        },
+        {
+          "type": "p",
+          "text": "The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare."
+        },
+        {
+          "type": "p",
+          "text": "For Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work."
+        },
+        {
+          "type": "heading",
+          "text": "Join the new era of work"
+        },
+        {
+          "type": "heading",
+          "text": "Get OpenAI for Business updates"
+        },
+        {
+          "type": "p",
+          "text": "Product updates, practical guides, upcoming events, and more."
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        }
+      ]
+    },
+    {
       "id": "https://openai.com/index/faster-inference-with-etched",
       "lab": "openai",
       "source": "OpenAI News",
@@ -1688,6 +1863,139 @@
         {
           "type": "p",
           "text": "EngineeringDec 18, 2026"
+        }
+      ]
+    },
+    {
+      "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "lab": "anthropic",
+      "source": "Anthropic News",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "tags": [
+        "News"
+      ],
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "author": "Anthropic",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer"
+        },
+        {
+          "type": "heading",
+          "text": "Overview"
+        },
+        {
+          "type": "p",
+          "text": "We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area."
+        },
+        {
+          "type": "p",
+          "text": "We aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model."
+        },
+        {
+          "type": "p",
+          "text": "AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies."
+        },
+        {
+          "type": "p",
+          "text": "We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice."
+        },
+        {
+          "type": "p",
+          "text": "Unlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts."
+        },
+        {
+          "type": "p",
+          "text": "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below."
+        },
+        {
+          "type": "heading",
+          "text": "Why we’re limiting Claude’s AI research capabilities"
+        },
+        {
+          "type": "p",
+          "text": "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume."
+        },
+        {
+          "type": "p",
+          "text": "It’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas. They can be found in cheap experiments, and can spread via published papers, leaks, or shared code—or simply by researchers changing jobs. Once shared, they cannot be recalled."
+        },
+        {
+          "type": "p",
+          "text": "Labs guard their compute multipliers closely. Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute. A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours."
+        },
+        {
+          "type": "p",
+          "text": "There would be three main risks if anyone with a Claude account could discover compute multipliers:"
+        },
+        {
+          "type": "bullet",
+          "text": "Dangerous models could spread. We try to stop people from using Claude to build bioweapons or commit cyberattacks, but those controls are of limited use if people can simply use Claude to make a powerful new model that doesn’t refuse those requests."
+        },
+        {
+          "type": "bullet",
+          "text": "Progress could outpace human control. Each compute multiplier leads to more capable models, which can themselves help find more multipliers. If this loop continues, it could soon become possible for models to build themselves without human intervention—without humans understanding what is happening. My co-founder Dario Amodei has said that it would be “dangerous and ill-advised” for any company to do this, and I agree. The more places this loop is running, the harder it will be to control."
+        },
+        {
+          "type": "bullet",
+          "text": "China could catch up. The most powerful AI should be built in democracies, where there are checks on government power. US labs are rarely more than six to 12 months ahead of the best Chinese models, and that lead rests on chips and algorithms. Export controls on chips are still important, but as I mentioned, the spread of algorithms is harder to contain. Chinese labs have tried to catch up by training models on Claude’s answers. We have defenses in place that make this harder. But if those labs can use Claude to find their own compute multipliers, they don’t need to copy from us at all."
+        },
+        {
+          "type": "p",
+          "text": "More broadly, slowing the pace of AI development gives the industry and society time to agree on shared rules, and it gives safety work time to keep up with capabilities. It’s harder to pace the frontier if Claude allows many more developers to push it forward, especially across labs and governments with different priorities and laws."
+        },
+        {
+          "type": "heading",
+          "text": "What we’re doing"
+        },
+        {
+          "type": "p",
+          "text": "Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. We’re starting here because we think these are the areas of greatest risk. Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on RL work. The blocks will be visible. Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in."
+        },
+        {
+          "type": "p",
+          "text": "The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly. If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon. That means some legitimate research will be blocked, and sometimes some unrelated work, as well. This isn’t a judgment on anyone’s work, and we’re working on making the blocks more accurate."
+        },
+        {
+          "type": "p",
+          "text": "Training changes. We’re also limiting how much each new model improves at developing pretraining methods, AI architectures, and kernels. In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as GPU code for video games. This also lets users benefit from newer models’ stronger reasoning, coding, and agentic capabilities across more areas. For the highest-risk work, we’ve found that training changes on their own aren’t enough to sufficiently reduce risk, so we also use blocks as “defense in depth.” I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that’s partly why I’m writing this post."
+        },
+        {
+          "type": "p",
+          "text": "Our training changes aren’t triggered by particular requests. They’re part of the model itself, so they’re always there. They affect capability by limiting what Claude knows; they don’t target how it acts. We’ve taken care to make sure there’s minimal impact on behaviors and capabilities outside the specific AI R&D work we discuss above. Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work."
+        },
+        {
+          "type": "p",
+          "text": "Claude can still behave in ways that we don’t intend. Sometimes it’s too cautious, and asks for approvals it doesn’t need or stops before it’s finished. We’re working to reduce these problems in future models, but our evidence doesn’t suggest that they’re caused by our safeguards for LLM research work, as these behaviors are also present in models without the changes."
+        },
+        {
+          "type": "heading",
+          "text": "What about our own work?"
+        },
+        {
+          "type": "p",
+          "text": "We also use AI to build AI, and the same risks apply to our own work. But our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves. I understand the suspicion, but we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value."
+        },
+        {
+          "type": "p",
+          "text": "The difference between released and internal models is what we can do about the risks. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that."
+        },
+        {
+          "type": "p",
+          "text": "Much of the danger comes from the risk of discoveries spreading, so we’ve been working hard to strengthen security around our models and algorithms. We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research. We also give external evaluators employee-like access to our systems, so they can check our safety and security work."
+        },
+        {
+          "type": "p",
+          "text": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases."
+        },
+        {
+          "type": "p",
+          "text": "Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks."
         }
       ]
     },
@@ -9098,283 +9406,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published_at": "2026-12-09T09:00:00Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "tags": [
-        "Global Affairs"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 7,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How much water and electricity does AI use?"
-        },
-        {
-          "type": "p",
-          "text": "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question."
-        },
-        {
-          "type": "p",
-          "text": "Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water⁠(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave⁠(opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water⁠(opens in a new window) for a typical prompt."
-        },
-        {
-          "type": "p",
-          "text": "So which is it? And why are the numbers so far apart?"
-        },
-        {
-          "type": "p",
-          "text": "The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources."
-        },
-        {
-          "type": "p",
-          "text": "That’s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them.1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries."
-        },
-        {
-          "type": "p",
-          "text": "You can read the full technical report⁠(opens in a new window) here, and we’re sharing the highlights below:"
-        },
-        {
-          "type": "heading",
-          "text": "What we found"
-        },
-        {
-          "type": "p",
-          "text": "It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice."
-        },
-        {
-          "type": "p",
-          "text": "That’s why we’re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries."
-        },
-        {
-          "type": "p",
-          "text": "A query counts as one request and everything it takes to answer it (i.e., multiple steps, web searches, images, audio) plus the cooling and spare equipment needed to serve it. And because each median is separate rather than different pieces of the same query, they shouldn't be added together."
-        },
-        {
-          "type": "p",
-          "text": "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds."
-        },
-        {
-          "type": "p",
-          "text": "Average: 2.9 watt-hours, a little over two minutes of TV."
-        },
-        {
-          "type": "p",
-          "text": "90th percentile: 2.7 watt-hours, about two minutes of TV."
-        },
-        {
-          "type": "p",
-          "text": "Water consumed at the data center:"
-        },
-        {
-          "type": "p",
-          "text": "Median: 0.002 milliliters, a drop about the size of a sesame seed."
-        },
-        {
-          "type": "p",
-          "text": "Average: 0.97 milliliters, about a fifth of a teaspoon."
-        },
-        {
-          "type": "p",
-          "text": "90th percentile: 1.0 milliliter, also about a fifth of a teaspoon."
-        },
-        {
-          "type": "p",
-          "text": "Water consumed to generate electricity (U.S. sites only):2"
-        },
-        {
-          "type": "p",
-          "text": "Median: 0.91 milliliters, about a fifth of a teaspoon."
-        },
-        {
-          "type": "p",
-          "text": "Average: 11 milliliters, a little over two teaspoons."
-        },
-        {
-          "type": "p",
-          "text": "90th percentile: 11 milliliters, a little over two teaspoons."
-        },
-        {
-          "type": "p",
-          "text": "Emissions (U.S. sites only):"
-        },
-        {
-          "type": "p",
-          "text": "Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet."
-        },
-        {
-          "type": "p",
-          "text": "Average: 1.5 grams, about 20 feet of driving."
-        },
-        {
-          "type": "p",
-          "text": "90th percentile: 1.5 grams, about 20 feet of driving."
-        },
-        {
-          "type": "p",
-          "text": "The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query. This brings the average up, in some cases even above the 90th percentile."
-        },
-        {
-          "type": "p",
-          "text": "Water use varies even more, in part because the data centers in our study use different cooling systems. Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption. Others cool through evaporation, which consumes water but can use less electricity. Our figures reflect that mix."
-        },
-        {
-          "type": "heading",
-          "text": "How it adds up"
-        },
-        {
-          "type": "p",
-          "text": "Watt-hours, milliliters, and grams of CO₂ can be hard to picture, especially when you’re talking about more than one query. So we tried to make things a little more familiar:"
-        },
-        {
-          "type": "heading",
-          "text": "Water at the data center"
-        },
-        {
-          "type": "p",
-          "text": "These comparisons are by volume and don’t include water used to generate electricity."
-        },
-        {
-          "type": "p",
-          "text": "A half-liter bottle of water: about 250,000 median queries, or 500 at the 90th percentile."
-        },
-        {
-          "type": "p",
-          "text": "A shower (about 60 liters): 30 million median queries, or 60,000 at the 90th percentile."
-        },
-        {
-          "type": "p",
-          "text": "A day of water use at home for the average American (about 310 liters): 155 million median queries, or 310,000 at the 90th percentile.3"
-        },
-        {
-          "type": "heading",
-          "text": "Electricity"
-        },
-        {
-          "type": "p",
-          "text": "Running a microwave for one minute: 51 median queries, or about 6 average ones."
-        },
-        {
-          "type": "p",
-          "text": "Brewing a pot of coffee: 364 median queries, or about 40 average ones."
-        },
-        {
-          "type": "p",
-          "text": "Drying a load of laundry in an electric dryer: 9,700 median queries, or about 1,100 average ones.4"
-        },
-        {
-          "type": "heading",
-          "text": "Emissions"
-        },
-        {
-          "type": "p",
-          "text": "The average U.S. driver travels about 22 miles a day. That drive produces about as much CO₂e as generating the electricity for 58,000 median queries, or about 5,800 average ones.5"
-        },
-        {
-          "type": "heading",
-          "text": "At scale"
-        },
-        {
-          "type": "p",
-          "text": "A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.6"
-        },
-        {
-          "type": "heading",
-          "text": "What we still don’t know"
-        },
-        {
-          "type": "p",
-          "text": "This study offers our clearest look yet at the resources used by AI, but it doesn’t answer everything."
-        },
-        {
-          "type": "p",
-          "text": "It’s a sample. Our data covers just over a quarter of our inference capacity. The data centers we studied match the rest of our fleet on the measures we checked, but there may be differences elsewhere."
-        },
-        {
-          "type": "p",
-          "text": "Grid water and emissions are U.S.-only. We didn’t have comparable grid data elsewhere."
-        },
-        {
-          "type": "p",
-          "text": "Emissions reflect the local grid, not clean-energy purchases. For Google sites, counting the renewable energy our providers buy lowers emissions by 89%."
-        },
-        {
-          "type": "p",
-          "text": "It’s a snapshot. These are figures from a single month, and models, chips, and usage all change."
-        },
-        {
-          "type": "p",
-          "text": "It’s incomplete. The headline numbers don’t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips."
-        },
-        {
-          "type": "p",
-          "text": "It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data."
-        },
-        {
-          "type": "heading",
-          "text": "How we’re improving"
-        },
-        {
-          "type": "p",
-          "text": "These numbers aren’t fixed: we’re getting more efficient all the time."
-        },
-        {
-          "type": "p",
-          "text": "From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens. Most of that came from improvements to our software. Of course total use can still grow as more people use our products and ask more of them."
-        },
-        {
-          "type": "p",
-          "text": "It also matters how we build. For every data center we design, our approach to water reflects local conditions, including closed-loop or low-water cooling where it makes sense."
-        },
-        {
-          "type": "p",
-          "text": "Those choices involve tradeoffs—cooling without water can take more electricity, which consumes water somewhere else—which is part of why we measure both direct and indirect use. On energy, we pay for the grid upgrades and electrical service our projects need, and work with utilities to support reliable power without passing the costs on to local ratepayers."
-        },
-        {
-          "type": "heading",
-          "text": "Where we’re headed"
-        },
-        {
-          "type": "p",
-          "text": "If you live near a data center, or one that’s being built, you probably have a different question: how much water and power will that one use? Under our National Community Compact⁠(opens in a new window), every future data center we own and operate will have a custom water plan, and we’ll report the actual amount of water we use publicly."
-        },
-        {
-          "type": "p",
-          "text": "At some data center campuses, the goal will be to replenish more water than they consume. In Milam County, Texas, for example, OpenAI and SB Energy are aiming to become water positive within the first five years of operations by supporting local water conservation and restoration. At Project Lighthouse in Port Washington, Wisconsin, Oracle and Vantage are trying to do the same."
-        },
-        {
-          "type": "p",
-          "text": "People are right to wonder what it takes to run AI. By measuring what we use and emit, we’ll be able to make better decisions and give users, communities, and policymakers the information they need to do the same."
-        },
-        {
-          "type": "heading",
-          "text": "Footnotes"
-        },
-        {
-          "type": "p",
-          "text": "Traffic data was anonymous inference request metadata such as token counts, plan type, and site serving the request."
-        },
-        {
-          "type": "p",
-          "text": "Indirect water and emissions are analyzed for U.S. sites only. Energy and direct water use are for a sample of global sites."
-        },
-        {
-          "type": "p",
-          "text": "Sources: Average shower (EPA 2017⁠(opens in a new window)), daily water use at home (USGS, Estimated Use of Water in the United States in 2015⁠(opens in a new window), Circular 1441, 2018, p. 22 and Table 6: 82 U.S. gallons per person per day)."
-        },
-        {
-          "type": "p",
-          "text": "Sources: 1,000 W microwave, Wirecutter’s Pick for Best Budget Microwave⁠(opens in a new window), brewing coffee Silicon Valley Power⁠(opens in a new window), electric dryer calculated from EIA RECS Survey data⁠(opens in a new window)."
-        }
-      ]
-    },
-    {
       "id": "https://www.abundant.ai/blog/frontier-rsi",
       "lab": "abundant",
       "source": "Abundant Blog",
@@ -13728,123 +13759,6 @@
         {
           "type": "p",
           "text": "Over the coming months, we’ll bring the Critical Infrastructure Defense Program to more partners and more sectors, and we’ll share what we learn along the way, including what didn’t work. We also expect other AI developers, security companies, and governments to run efforts of their own, and we’d like to collaborate with them wherever that helps defenders."
-        }
-      ]
-    },
-    {
-      "id": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "lab": "anthropic",
-      "source": "Anthropic News",
-      "title": "2026 Usage Policy update",
-      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "published_at": "2026-10-08T00:00:00Z",
-      "summary": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-      "tags": [
-        "News"
-      ],
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "author": "Anthropic",
-      "read_minutes": 5,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Each year, Anthropic updates its Usage Policy in response to the evolving capabilities of our models, and the feedback we’ve received from our customers. We're publishing a new version of the policy today. In this post, we summarize the changes we’ve made."
-        },
-        {
-          "type": "p",
-          "text": "Most of the updates in the latest version are intended to clarify existing rules. In the year since our last refresh, Claude has taken on longer, more independent work. This update provides new examples that show how our rules apply to Claude’s new capabilities. It draws on new patterns of misuse in influence operations, weapons development, and surveillance that we’ve observed in the past year (as we’ve documented in our latest threat intelligence report). We’ve also made updates to clarify our requirements for high-risk use cases in areas like health and finance, to add controls for when Claude is used to autonomously take physical actions, and to address abusive behavior toward our models."
-        },
-        {
-          "type": "p",
-          "text": "The updated policy takes effect on November 12. The full Usage Policy and Supported Regions Policy can be found on their respective pages."
-        },
-        {
-          "type": "heading",
-          "text": "A new section on deceptive activity"
-        },
-        {
-          "type": "p",
-          "text": "As we wrote about last month, we’ve seen examples of state media outlets, government propaganda offices, and commercial firms using Claude to run networks of fake accounts and fabricated news sites. Our policy already prohibited this activity, but the restrictions were scattered across our elections, fraud, privacy, and disinformation sections."
-        },
-        {
-          "type": "p",
-          "text": "We've consolidated those rules into a new section titled Do Not Engage in Deceptive Campaigns or Artificial Activity, which applies to deceptive activity of any kind (whether political or commercial). It covers efforts to obscure who is behind a message or amplify content through fake accounts or posts, along with building the tools and infrastructure for running influence operation campaigns."
-        },
-        {
-          "type": "heading",
-          "text": "Refocusing our elections section"
-        },
-        {
-          "type": "p",
-          "text": "We’ve refined our political content restrictions in each version of our Usage Policy in order to ensure that our models can be used appropriately in democratic processes. In this version, we’ve further sharpened our section on elections, focusing it specifically on disallowing the use of Claude to deceive voters or disrupt elections (for instance, by spreading false information about candidates or how to vote, impersonating candidates or election officials, or trying to suppress turnout). We’ve renamed it Do Not Undermine Democratic Processes to reflect that scope."
-        },
-        {
-          "type": "p",
-          "text": "For a similar reason, we’ve also removed our blanket prohibition on personalized vote and campaign targeting. This prohibition covered legitimate civic work, such as nonprofits using Claude to write information for voters in other languages, or election officials sending ballot cure notices. The behaviors that motivated the original rule (like voter targeting that relies on deception or the misuse of voters’ personal data) remain prohibited under our deceptive campaigns, surveillance, and privacy sections."
-        },
-        {
-          "type": "heading",
-          "text": "Clarifying our weapons prohibitions"
-        },
-        {
-          "type": "p",
-          "text": "Our Usage Policy has always prohibited using Claude to develop weapons. Recently, we’ve seen people attempt to use our models to build guidance and control software for weapons. The updated section makes clear that our prohibitions include the software and components that make weapons work, as well as actions like arming drones and other autonomous vehicles. These changes reflect how we’ve enforced our previous policy."
-        },
-        {
-          "type": "heading",
-          "text": "More precise language on surveillance and law enforcement"
-        },
-        {
-          "type": "p",
-          "text": "Our September threat intelligence report documented the growing use of AI to build surveillance systems that identify and track political dissidents. We’ve rewritten our surveillance and criminal justice section to state more precisely what we prohibit. For instance, tracking people without their consent is prohibited, whether it happens in real time or through analysis of previously collected data. Claude cannot be used to decide or recommend who to investigate, arrest, or charge in a law enforcement or criminal justice process. We also prohibit Claude from being used to build or improve tools designed for surveillance."
-        },
-        {
-          "type": "p",
-          "text": "As with the previous update to our weapons prohibitions, this update does not reflect a change in what we enforce in practice: it is just intended to make our policy more explicit. The new section also spells out which uses remain permitted, including tracking that people have agreed to (such as fraud monitoring), content moderation, journalism, and legal research."
-        },
-        {
-          "type": "heading",
-          "text": "Clearer requirements for high-risk use cases"
-        },
-        {
-          "type": "p",
-          "text": "When our products are used in ways that can affect someone's health, legal rights, finances, livelihood, or access to essential services, we require there to be a qualified “human in the loop” (that is, someone who has the authority to review and, if necessary, change Claude’s recommendations), and for the individual affected to be told that AI was used."
-        },
-        {
-          "type": "p",
-          "text": "These requirements haven’t changed with the updated version of our Usage Policy. However, users have often asked us whether a given use case has these requirements, so we've rewritten our High-risk Use Case Requirements section to answer that more directly. It now lists which kinds of recommendations are covered and which are not."
-        },
-        {
-          "type": "p",
-          "text": "Following the launch of our Model Hardware Standard, this section also adds requirements for the use of our models when they’re connected to hardware that takes autonomous physical actions and which might be capable of causing injury. A qualified operator must be able to observe the equipment and stop it if needed; the equipment must also be able to hold a safe state if Claude is disconnected."
-        },
-        {
-          "type": "heading",
-          "text": "Addressing abusive behavior toward our models"
-        },
-        {
-          "type": "p",
-          "text": "We’ve added a prohibition on sustained and needless abusive or cruel behavior toward our models. The policy update is meant to apply only in extreme cases, where users repeatedly act cruelly toward our models, with no discernible purpose. It does not apply to common versions of user frustration, pushback, dark creative themes, or model testing and research."
-        },
-        {
-          "type": "p",
-          "text": "This addition aligns with a step we've already taken, allowing Claude models to end rare conversations with persistently abusive users on Claude.ai and Claude Code. Such abuse is the main focus of this update; Claude’s ability to end these interactions will remain the primary enforcement mechanism."
-        },
-        {
-          "type": "heading",
-          "text": "Clarifying our Supported Regions Policy"
-        },
-        {
-          "type": "p",
-          "text": "Last year, we updated our Supported Regions Policy to restrict access to Claude for companies who are majority-owned by entities headquartered in our unsupported regions. We've updated our Supported Regions page to clarify how we enforce this policy. Our policy prohibits the use of Claude by people who are physically located in an unsupported region, by entities who are incorporated or headquartered in one, and by entities who are majority-owned or controlled by persons or entities in those regions."
-        },
-        {
-          "type": "heading",
-          "text": "Looking ahead"
-        },
-        {
-          "type": "p",
-          "text": "We'll keep updating our Usage Policy as Claude’s capabilities and risks change. As with this and our prior updates, we’ll seek input from across Anthropic, and from policymakers, subject matter experts, civil society, and the people who use our products."
         }
       ]
     },
