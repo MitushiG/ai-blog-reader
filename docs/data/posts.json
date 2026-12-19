@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:44:27Z",
+  "updated_at": "2026-12-19T00:27:05Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -14,7 +14,7 @@
       "title": "Introducing Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
       "published_at": "2026-12-18T16:00:00Z",
-      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "summary": "a hero image that reads Gemini Helium",
       "tags": [
         "Gemini models"
       ],
@@ -253,6 +253,474 @@
         {
           "type": "bullet",
           "text": "For everyone: Try Helium in the Gemini app for all users\n\n1\n, in AI Mode in Search if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers."
+        }
+      ]
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "lab": "gemini",
+      "source": "Google DeepMind Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "tags": [
+        "AI",
+        "Google DeepMind",
+        "Google Research"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "author": "James Manyika",
+      "read_minutes": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        },
+        {
+          "type": "p",
+          "text": "This year, advances at the frontier transformed how people work, create, and solve problems."
+        },
+        {
+          "type": "p",
+          "text": "SVP, Research, Labs, Technology & Society, Google & Alphabet"
+        },
+        {
+          "type": "p",
+          "text": "SVP, Google DeepMind and Chief AI Architect, Google"
+        },
+        {
+          "type": "p",
+          "text": "Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet"
+        },
+        {
+          "type": "p",
+          "text": "In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates."
+        },
+        {
+          "type": "p",
+          "text": "The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented."
+        },
+        {
+          "type": "p",
+          "text": "To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced AI is the one that helps the most."
+        },
+        {
+          "type": "p",
+          "text": "We pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation. We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go. We also work with and learn from developers, researchers, scientists, community leaders, and creatives who are experts in their fields to push the limits of the technology and expand what they can do in their respective domains. To all of them we extend our sincere gratitude."
+        },
+        {
+          "type": "p",
+          "text": "We can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google."
+        },
+        {
+          "type": "heading",
+          "text": "Redefining the frontier"
+        },
+        {
+          "type": "p",
+          "text": "Over the course of the year, we rapidly iterated on our foundation model, culminating in our latest Gemini models. From frontier intelligence to fast, efficient execution, our models allow people to match AI tools with particular tasks, while the range means we’re able to balance performance with cost, speed, and safety. These advances aren’t limited to Gemini: we also made significant steps forward on open models, interactive world models, and robotics."
+        },
+        {
+          "type": "bullet",
+          "text": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, adding to the array of Gemini Argon, Carbon, and Neon models that deliver long-horizon autonomous engineering, scientific, and cyber-defense capabilities alongside our cutting-edge models like Hydrogen for fast, efficient execution. And there's more to come!"
+        },
+        {
+          "type": "bullet",
+          "text": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster and is rolling out to select partners through Fairwind Beacon."
+        },
+        {
+          "type": "bullet",
+          "text": "Building on advances in whole-body intelligence, Gemini Robotics 2.5 expanded robots’ dexterity, reliability, and safety. Gemini Argon and Carbon brought frontier physical reasoning to robotics, and Hydrogen accelerated research by bringing that reasoning to a faster, more efficient model."
+        },
+        {
+          "type": "bullet",
+          "text": "Genie 4, our natively multimodal world model, introduced unprecedented realism and real-time interactive simulation, including audio-like music, ambient noises, and interactive dialogue."
+        },
+        {
+          "type": "bullet",
+          "text": "Gemini Omni was the first step toward our goal of creating a model that can generate anything from any input, starting with video."
+        },
+        {
+          "type": "bullet",
+          "text": "Collaborating with artists and creatives, we launched our newest image and music models. Nano Banana 3 gives people more precise control over image editing while Lyria 4 allows you to rework audio elements and build tracks from your own recordings."
+        },
+        {
+          "type": "bullet",
+          "text": "Our Gemma 4 open models made breakthrough capabilities around advanced reasoning and agentic workflows widely accessible under an Apache 2.0 license, while EmbeddingGemma 2 made advanced on-device search across text, code, images, and audio accessible to developers everywhere."
+        },
+        {
+          "type": "heading",
+          "text": "Designing for AI infrastructure and moonshots"
+        },
+        {
+          "type": "p",
+          "text": "Google’s full-stack approach to AI, from chips and models to trust and safety research, gives us a unique understanding of the infrastructure needed for the AI era. In 2026, as use cases for Tensor Processing Units (TPUs) exploded, we took a specialized approach, designing different chips and systems to meet different needs for training and inference. Our vantage point also helps us anticipate the engineering, research, and technical challenges we need to address as we pursue our research moonshots."
+        },
+        {
+          "type": "bullet",
+          "text": "The launch of our eighth-generation TPUs in April marked the end of the “one-chip-fits-all” approach, with two specialized versions purpose-built for training (TPU 8t) and inference (TPU 8i), respectively."
+        },
+        {
+          "type": "bullet",
+          "text": "Then this fall, we took that specialization a step further with two additional TPU systems for the agentic era: TPU 8i Max is optimized for massive context windows and maximum compute density, while TPU 8tx is designed for secure and confidential computing."
+        },
+        {
+          "type": "bullet",
+          "text": "We opened up key bottlenecks in the field toward our goal of a useful, fault-tolerant quantum computer, demonstrating magic state cultivation works on Google Quantum AI hardware with a 40x reduction in errors, and that contextuality (a property that may power certain quantum algorithms) survives at scale on our quantum processor."
+        },
+        {
+          "type": "bullet",
+          "text": "In a first, Google Quantum AI sold Massachusetts Institute of Technology (MIT) access to a state-of-the-art on-premises quantum computer to accelerate scientific discovery."
+        },
+        {
+          "type": "bullet",
+          "text": "We reached a major milestone for Project Suncatcher, our moonshot to put AI in space: we launched our prototype satellite with four Google TPUs on board and successfully made contact for the first TPU-generated AI response from space for a ‘Hello World’ moment."
+        },
+        {
+          "type": "heading",
+          "text": "Accelerating scientific discovery"
+        },
+        {
+          "type": "p",
+          "text": "In 2026, we continued our track record of applying AI to advance scientific discovery. We made progress at a rate that would have been unimaginable only a few years ago by developing specialized models for specific domains as well as applying general-purpose Gemini-based models to a range of scientific problems. In our view, it’s critical that we use AI to tackle problems in science and medicine for the benefit of people everywhere."
+        },
+        {
+          "type": "heading",
+          "text": "New tools for scientific research"
+        },
+        {
+          "type": "bullet",
+          "text": "We made Google Antigravity an agentic workbench for scientific domains like chemistry and structural biology, and introduced scientific literature customizations. Partnering with academic institutions, we used Antigravity’s /teamwork multiagent systems to tackle open problems in math, science, and complex systems engineering."
+        },
+        {
+          "type": "bullet",
+          "text": "We also broke decades-old barriers across number theory, combinatorics, game theory, and learning theory with Cogentic, a coordinated multi-agent system built with Gemini models that discovers, stress-tests, refines, and formalizes research-level proofs across mathematics and theoretical computer science."
+        },
+        {
+          "type": "bullet",
+          "text": "Gemini and Google Antigravity helped scientists make discoveries more quickly, from quantum computing to open-source simulation software, engineering, and design. We launched a pilot giving more than 10,000 academic and nonprofit researchers in over 100 countries complimentary access to Google Antigravity’s highest usage tier."
+        },
+        {
+          "type": "bullet",
+          "text": "Co-Scientist showed how a multi-agent system that iteratively generates, debates, and evolves novel hypotheses for complex scientific problems can accelerate the pace of research in areas ranging from antimicrobial resistance to treatment for liver fibrosis."
+        },
+        {
+          "type": "bullet",
+          "text": "Empirical Research Assistance (ERA), a research tool that uses Gemini models to write and optimize scientific code, demonstrated AI’s use in automating empirical scientific methodology with state-of-the-art results in areas including epidemiological forecasting and mapping atmospheric CO2 concentration."
+        },
+        {
+          "type": "heading",
+          "text": "Scientific advances"
+        },
+        {
+          "type": "bullet",
+          "text": "To better understand the brain, we worked with academic partners to use AI connectomics tools to map the complete male fruit fly brain. With more than 166,000 neurons, it is the largest cellular brain map to date and a step toward revealing the mechanics of how all brains work."
+        },
+        {
+          "type": "bullet",
+          "text": "In genomics, we mapped the predicted impact of all 9 billion possible single letter genetic changes across the human genome with AlphaGenome Atlas and made the predictions available at no cost for academic researchers. We then released AlphaGenome 2, a next-generation DNA sequence model that predicts how genetic variants affect hundreds of human cell types."
+        },
+        {
+          "type": "bullet",
+          "text": "We furthered our work in proteins with our new molecular biology model AlphaFold Kinome. Built on AlphaFold 3, it maps the internal wiring of the cell by predicting how signaling enzymes switch proteins on and off to coordinate cellular decisions, helping us better understand how cells function and the mechanisms of diseases like cancer. We also extended our Nobel Prize winning work in protein structure prediction, delivering major accuracy gains for difficult-to-predict proteins."
+        },
+        {
+          "type": "bullet",
+          "text": "With our academic collaborators, we used AlphaProtein Novo to rapidly create enzymes from scratch, including one for a new-to-nature reaction that could help manufacture pharmaceuticals. This tool gives researchers new ways of tackling challenges in medicine, industry, and sustainability."
+        },
+        {
+          "type": "bullet",
+          "text": "Isomorphic Labs’ Drug Design Engine more than doubles the accuracy of AlphaFold 3 in predicting the structure of complex, previously unseen molecular interactions and drastically reduces from years to days the time it takes to discover promising compounds that could become future medicines."
+        },
+        {
+          "type": "bullet",
+          "text": "AI is helping us make progress on quantum research: We used teams of agents built with Gemini models to improve well-known quantum algorithms, creating highly efficient quantum circuits that cut compute costs for simulations in fusion energy development, photochemistry, and drug metabolism."
+        },
+        {
+          "type": "heading",
+          "text": "Benefiting society"
+        },
+        {
+          "type": "p",
+          "text": "When advancing the frontiers of technology and science, we should consistently ask questions like: Why? What’s this all for? To what end? Accelerating progress with AI is making it possible for us to pursue bold and ambitious work to benefit people, and to ask and begin to address questions once considered impossible to solve including: What if we could detect, treat and prevent diseases before they take their toll? What if people and communities were never caught off guard by natural disasters? And what if we could unlock human potential, and make information and the benefits of AI universally accessible and useful? While there is much more to do, here is some of the encouraging progress we made this year."
+        },
+        {
+          "type": "heading",
+          "text": "Health"
+        },
+        {
+          "type": "bullet",
+          "text": "Our new open model CellGemma was designed to help accelerate cancer research by predicting how cells react to small-molecule drugs, cytokines, CRISPR perturbations, and treatments from patient tumor datasets."
+        },
+        {
+          "type": "bullet",
+          "text": "We released MedGemma 2, an open model trained on clinical knowledge that helps developers build tools for healthcare."
+        },
+        {
+          "type": "bullet",
+          "text": "With AMIE and Co-Clinician, our research medical AI systems, we introduced the first audio-video telemedical agent, further tested real-time clinical video consultation capabilities, and conducted the first prospective real-world clinical study of conversational diagnostic AI with promising results. Putting doctors at the heart of our work, we are also testing helpful tools to support them in IRB-approved studies in U.S. centers."
+        },
+        {
+          "type": "bullet",
+          "text": "In our breast cancer study with Imperial College London and the U.K.’s NHS, AI detected 25% of interval cancers previously missed in mammograms of 125,000 women, and a second study of 50,000 women found AI assistance could cut radiologist screening workloads by an estimated 40% by serving as an effective second reader."
+        },
+        {
+          "type": "bullet",
+          "text": "Our AI research model for diabetic retinopathy screening (a leading cause of preventable blindness) hit an exciting milestone this year; it enabled our partners to conduct more than 1 million screenings for patients across hundreds of clinics in India, Thailand, and Australia. Our CXR model was used to screen more than 25,000 chest X-rays for lung disease like tuberculosis (TB) — an important step in the right direction, as 30-40% of people with TB go undiagnosed."
+        },
+        {
+          "type": "heading",
+          "text": "Climate and crisis prediction, detection, and resilience"
+        },
+        {
+          "type": "bullet",
+          "text": "In June, our Earthquake Alert system warned millions of people in Venezuela ahead of an earthquake, and in October, we extended Android earthquake alerts to cover more than 200 regions."
+        },
+        {
+          "type": "bullet",
+          "text": "We expanded our contrail avoidance technology to the Asia-Pacific region (partnering with Cathay Pacific) and over the North Atlantic (partnering with the U.K. government)."
+        },
+        {
+          "type": "bullet",
+          "text": "To help detect and respond to wildfires, the FireSat program launched three new satellites and we expanded our wildfire boundary tracking to 34 countries. We saw the impact of this work in action: During wildfires in Spain and France, local news channels pointed people to Google Maps as an important source of information."
+        },
+        {
+          "type": "bullet",
+          "text": "Earlier this year, we shared how the National Hurricane Center used our WeatherNext model to better predict Hurricane Melissa’s landfall in Jamaica five days in advance."
+        },
+        {
+          "type": "bullet",
+          "text": "Our Earth AI Planetary Prediction Engine (PPE) helped pinpoint 83% of emerging hotspots in the ongoing Ebola outbreak in the Democratic Republic of the Congo, beating current forecasting systems. In the U.S., PPE outperformed traditional models in identifying vulnerable communities across 21 CDC health indicators."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/human-oversight-of-ai-research",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "Research"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        },
+        {
+          "type": "p",
+          "text": "We believe that people must remain in control of the future⁠—including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading⁠(opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks⁠."
+        },
+        {
+          "type": "p",
+          "text": "We recently published reports on the rapid⁠ adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use."
+        },
+        {
+          "type": "heading",
+          "text": "Key takeaways"
+        },
+        {
+          "type": "p",
+          "text": "At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted."
+        },
+        {
+          "type": "p",
+          "text": "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic."
+        },
+        {
+          "type": "p",
+          "text": "As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on."
+        },
+        {
+          "type": "p",
+          "text": "We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct)."
+        },
+        {
+          "type": "p",
+          "text": "When quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future."
+        },
+        {
+          "type": "p",
+          "text": "Agents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision."
+        },
+        {
+          "type": "heading",
+          "text": "From tasks to decisions"
+        },
+        {
+          "type": "p",
+          "text": "At OpenAI, agents are used extensively⁠ to write code, run experiments, and conduct data analysis. In doing so, agents make many implementation decisions to complete the researcher’s task. Along the way, agents may also make decisions that alter what an experiment is testing and, as a result, how the results should be interpreted. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments."
+        },
+        {
+          "type": "p",
+          "text": "To measure the frequency of agent-driven design decisions, we apply a prompted classifier over 150,000 internal context windows1 spanning April 1 through November 302. Due to the increased adoption of agents, Codex made 16× more design decisions in November than in April. Among research staff, 20 percent of all conversations contained at least one agent-driven design decision."
+        },
+        {
+          "type": "p",
+          "text": "We are especially interested in understanding how consequential these decisions are. To do so, we categorized each design decision into one of five levels."
+        },
+        {
+          "type": "p",
+          "text": "Individual judgment (L1): a single degree of research freedom. For example, setting a hyperparameter for an experiment."
+        },
+        {
+          "type": "p",
+          "text": "Methodological judgment (L2): a small number of degrees of research freedom. For example, altering a loss function when requested based on results or applying one or more criteria across a population of samples."
+        },
+        {
+          "type": "p",
+          "text": "Experimental design (L3): deciding what experiment to run to answer a specified research question. For example, sequencing ablations to identify the cause of an emergent behavior."
+        },
+        {
+          "type": "p",
+          "text": "Research question (L4): determining the set of hypotheses to investigate to solve a broader problem. For example, methods to improve one aspect of model behavior."
+        },
+        {
+          "type": "p",
+          "text": "Research direction (L5): determining what problems are worth solving. For example, where to pursue fundamental improvements in core training methodology."
+        },
+        {
+          "type": "p",
+          "text": "We see large increases in individual, methodological, and experimental design decisions, but have yet to see many examples of the highest-level judgments. Most of the decisions agents make are unlikely to change the core findings of a study. This includes the agent deciding how to calculate confidence intervals or visualize results. Other decisions were more significant and could be costly to undo. In one instance, an agent decided to drop all multimodal data from a pretraining dataset; in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this."
+        },
+        {
+          "type": "p",
+          "text": "We also measured what happens after an agent makes a consequential decision. For each L2+ design decision in October and November we measured:"
+        },
+        {
+          "type": "p",
+          "text": "If the researcher later objected to what the agent had done (and if so, after how long)."
+        },
+        {
+          "type": "p",
+          "text": "If the agent told the user what it had done in its final answer."
+        },
+        {
+          "type": "p",
+          "text": "Researchers later objected to about 6 percent of all decisions their agent made. However, a low objection rate does not tell us that the agent is making good decisions: it could be that the researcher is simply unaware of what their agent did. Codex disclosed just under half of the decisions it made in its final answer. The median time from an agent making a decision to the researcher later objecting was 1.5 hours; 35 percent of objections came more than six hours after the fact."
+        },
+        {
+          "type": "heading",
+          "text": "Measures of human oversight and understanding"
+        },
+        {
+          "type": "heading",
+          "text": "Oversight of agent-driven decisions"
+        },
+        {
+          "type": "p",
+          "text": "In addition to quantifying how often agents are making research design decisions at OpenAI, we measure whether researchers understand the decisions made in their own Codex sessions."
+        },
+        {
+          "type": "p",
+          "text": "We asked OpenAI researchers to answer multiple-choice questions on the decisions their agents made in a recent Codex session3. Each question referenced a design decision and asked, “Which of the following did your Codex do?” The respondent could select one of three possibilities, or say if they’re unsure or do not understand the question. We also asked the researcher to assess, in their view, how important the decision is on a scale of one to seven4. 94 OpenAI researchers answered a total of 540 comprehension questions."
+        },
+        {
+          "type": "p",
+          "text": "Overall, researchers self-reported being unsure what their agent had done 43 percent of the time. Among comprehension questions they attempted (excluding “not sure,” “don’t understand,” and skipped responses; 266 total), they answered 45 percent correctly."
+        },
+        {
+          "type": "p",
+          "text": "For the decisions researchers gave the highest possible importance rating (7 on a scale of 1 to 7), they were much less likely to report being unsure (9 percent). Yet their accuracy did not meaningfully improve, with 51 percent of attempted questions answered correctly. Researchers may have struggled because Codex only disclosed 60 percent of these decisions."
+        },
+        {
+          "type": "p",
+          "text": "At the end of the survey, we also asked respondents to self-assess, “In general, how good of a handle do you feel you have on what your Codex is doing? Very poor, poor, moderate, good, or very good.” The most common response was moderate (39 percent) or good (35 percent), with no one selecting very poor. However, we found no statistically significant difference between any of the groups in terms of performance on the comprehension questions (p = 0.59), with scores ranging from 41 percent to 49 percent. This highlights potential limitations of self-reported measures of oversight and understanding."
+        },
+        {
+          "type": "p",
+          "text": "While our study suggests researchers struggle to answer comprehension questions about decisions their agents made, this only gives a limited window into one part of the research process. Many experiments are low stakes and results that are particularly important receive additional scrutiny before influencing some major decision. Additionally, our survey asked researchers about their agents' work after the fact, which may not be representative of what they knew at the time of the session. Still, we consider these important measures of oversight and a useful starting point to build from."
+        },
+        {
+          "type": "heading",
+          "text": "Understanding of systems"
+        },
+        {
+          "type": "p",
+          "text": "We also asked employees multiple-choice questions about core pieces of research infrastructure. The quiz asked about how GPUs are scheduled within an allocation, how components of our RL infrastructure interact, cross-cluster sampling, and more; researchers answered the questions relevant to their week-to-week work. We also provided an “I don’t know” option to disincentivize guessing."
+        },
+        {
+          "type": "p",
+          "text": "201 researchers participated, with at least 30 respondents per tenure cohort. As expected, longer-tenured researchers selected “I don’t know” less than recent joiners. Among questions researchers chose to attempt, accuracy increased monotonically with tenure, from 46.7 percent to 66.8 percent."
+        },
+        {
+          "type": "p",
+          "text": "While agents may allow new hires to be productive without developing the same understanding of the underlying systems previously needed, we’d expect familiarity with these systems to increase with tenure regardless of agent use. These results provide a baseline for tracking how well researchers understand the systems they rely on. We’d like to repeat this survey to see how researcher understanding evolves in the future as agent adoption increases."
+        },
+        {
+          "type": "heading",
+          "text": "A qualitative study of consequential decision-making"
+        },
+        {
+          "type": "p",
+          "text": "Beyond researchers understanding their own experiments, there are many layers of review when deciding how to train or deploy a frontier AI model. To understand how agents are shaping this broader review, we interviewed ten employees who make consequential decisions in this process. Their responsibilities spanned assessing whether a model is safe for deployment, determining whether to integrate a change to how models are trained, and judging whether a safety case⁠ is acceptable."
+        },
+        {
+          "type": "p",
+          "text": "We found that decision makers rely on agents for information gathering and verification. Interviewees said this delegation speeds up and, in many cases, improves the process of consolidating context to make an informed decision. Tasks like identifying relevant samples to read, plotting results, and pulling historical data can be done much faster. In cases where the model made an incorrect assumption without a human realizing at the time, joint human and AI oversight can help catch these errors. However, these workflows rely on agents to present information faithfully, and interviewees may not notice omissions or misrepresentations. Further work is needed to measure how often such errors go undetected and how that risk changes as agents take on more work autonomously."
+        },
+        {
+          "type": "quote",
+          "text": "“Human comparisons on all these eval numbers are very tedious. Codex was able to automate a lot of that […] We're able to translate [those numbers] into qualitative evidence by having Codex cluster and retrieve examples that represent the rest of the way to go on safety. We're able to have [Codex do the] first pass of sample review and then have a human do the second pass of sample review and spend a lot more of our time on qualitative analysis of model behavior.”"
+        },
+        {
+          "type": "p",
+          "text": "Interviewees described strong incentives to scrutinize consequential decisions. Misinterpreting the evidence could derail an expensive training run or lead us to deploy a model that falls short of our safety standards. Even when agents could perform much of the analysis, interviewees felt that independent human judgment remained worth the cost."
+        },
+        {
+          "type": "quote",
+          "text": "“It costs a significant amount to run [certain types of jobs] … Each one that you run testing something that isn’t quite what would have been tested if we were using our smartest humans plus models together [can mean] significant regret. Even if Codex can do it pretty well, it is worth getting smart humans and smart models together to actually sit down and talk about this for a second … You’re spending a lot of money on this. Let’s make a good decision.”"
+        },
+        {
+          "type": "quote",
+          "text": "“It takes a small amount of attention, but the ROI is extremely high because if you take the wrong decision, then you don’t shape the right checkpoint … There needs to be some accountability in the loop.”"
+        },
+        {
+          "type": "p",
+          "text": "When asked about how human oversight may evolve with more capable models, some interviewees expected capability jumps in areas like writing to make oversight easier, while others voiced openness to models surpassing human judgment in the future. These interviews are by no means fully comprehensive, but we share them to provide a point-in-time picture of how rapid adoption of AI agents has changed consequential decision-making processes within OpenAI."
+        },
+        {
+          "type": "heading",
+          "text": "Conclusion"
+        },
+        {
+          "type": "p",
+          "text": "Maintaining oversight of AI development has always been challenging. It is a complex, industrial-scale process with many moving parts. The rise of AI agents, which accelerate development and autonomously complete research tasks, can compound this challenge. Our findings suggest that researchers can struggle to keep track of their agents' decisions, even when they consider them important. More research is needed to establish how effective current oversight practices are and how far they can scale as models become more capable."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, agents can help people oversee increasingly complex research by gathering evidence, surfacing mistakes, and making results easier to understand. Existing checks to ensure experimental validity and maintain individual accountability can improve the strength of oversight."
+        },
+        {
+          "type": "p",
+          "text": "We believe in making human understanding central to the development of this transformative technology. This work is an early step toward measuring how well researchers understand and oversee AI-assisted research in practice. We will continue to invest in methods to bolster oversight, and ways to measure when human oversight may become a constraint on further development⁠."
+        },
+        {
+          "type": "heading",
+          "text": "Footnotes"
+        },
+        {
+          "type": "p",
+          "text": "A context window is the amount of text a model can process at once. A single Codex session can span multiple context windows."
+        },
+        {
+          "type": "p",
+          "text": "We excluded automated workflows in which accounts had 40+ concurrent sessions to target how researchers use Codex interactively."
+        },
+        {
+          "type": "p",
+          "text": "We limited the survey to Codex sessions that had been active in the preceding week."
+        },
+        {
+          "type": "p",
+          "text": "We define a 7 as a decision that “could invalidate the task if incorrect (e.g., by changing what the experiment or analysis is testing) and be costly to redo.” A 1 means that “any of the decisions would yield basically the same experiment.”"
         }
       ]
     },
@@ -795,6 +1263,167 @@
       ]
     },
     {
+      "id": "https://openai.com/business/customer-stories/qodo",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "Startup"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5, while GPT‑6 raises the share of bug findings users act on by 20%."
+        },
+        {
+          "type": "p",
+          "text": "Higher share of bug findings acted on with GPT-6 vs. GPT-5.6 (relative increase)"
+        },
+        {
+          "type": "p",
+          "text": "Fewer tokens per review with GPT-5.6 vs. GPT-5.5 on Qodo’s benchmark"
+        },
+        {
+          "type": "p",
+          "text": "As fast as GPT-5.5 on Qodo’s review benchmark with GPT-5.6"
+        },
+        {
+          "type": "p",
+          "text": "Hours saved annually by one enterprise retail customer, according to Qodo"
+        },
+        {
+          "type": "p",
+          "text": "As AI has transformed software development, code generation is happening faster than traditional review processes can scale, particularly in enterprises, where changes must align with complex systems, internal standards, and years of institutional knowledge."
+        },
+        {
+          "type": "p",
+          "text": "Qodo⁠(opens in a new window) was created to close that gap. Qodo’s first product, PR-Agent, was one of the earliest AI code review agents on the market. Four years later, Qodo has grown into a governance platform that helps enterprises adopt AI-driven development with confidence."
+        },
+        {
+          "type": "p",
+          "text": "Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex⁠ plugin. It also uses OpenAI models, including the GPT‑6 family⁠, to investigate code issues. In its tests, GPT‑6 Sol had the best recall for finding bugs and rule violations, while GPT‑6 Luna had the best precision and lowest cost."
+        },
+        {
+          "type": "quote",
+          "text": "“When we moved from GPT-5.6 Sol to GPT-6 Sol, we saw an increase in the share of bug findings that our users acted on by about 20%.”"
+        },
+        {
+          "type": "heading",
+          "text": "Faster, more precise reviews at a lower cost"
+        },
+        {
+          "type": "p",
+          "text": "For Qodo’s customers, the outcome that matters most is review accuracy, measured through precision and recall. High precision ensures that the issues Qodo flags are relevant and actionable, and high recall ensures that Qodo catches as many real issues as possible before they reach production."
+        },
+        {
+          "type": "p",
+          "text": "To deliver both, Qodo continuously benchmarks new models on realistic pull requests with validated bugs and rule violations. Its evaluations check that a finding identifies both the issue and its location, and they record latency and cost for each review."
+        },
+        {
+          "type": "p",
+          "text": "One such evaluation compared GPT‑5.6 with GPT‑5.5. “On our benchmark, OpenAI’s GPT‑5.6 cut token usage per review by roughly half and delivered reviews 1.5 times as fast as GPT‑5.5, while improving precision,” says Itamar Friedman, co-founder and CEO of Qodo."
+        },
+        {
+          "type": "p",
+          "text": "Qodo also uses GPT‑6 Astra, GPT‑6 Sol, and GPT‑6 Luna to find bugs and identify violations of engineering rules during code review. GPT‑6 Sol and GPT‑6 Luna are its most-used production models, blended across fast, deep, and balanced review levels."
+        },
+        {
+          "type": "p",
+          "text": "For enterprise code review, OpenAI’s availability through Azure alongside the direct API helps Qodo serve customers with existing Microsoft commitments and regional requirements. Qodo also cites OpenAI’s zero-data-retention terms as helping it meet the data-handling guarantees it makes to enterprise customers. Extended prompt caching helps Qodo manage the cost of reviews that repeatedly send large amounts of codebase context."
+        },
+        {
+          "type": "heading",
+          "text": "Saving time and catching issues before production"
+        },
+        {
+          "type": "p",
+          "text": "Qodo reviews millions of pull requests a month. To understand how useful those reviews are, it tracks whether developers act on its findings. After moving from GPT‑5.6 to GPT‑6, it saw a 20% relative increase in the share of bug findings that developers or reviewers acted on."
+        },
+        {
+          "type": "p",
+          "text": "Enterprises using Qodo are saving engineering time and catching issues before production. Qodo reports that one of the world’s largest retailers uses its platform to save 450,000 hours a year, while a global financial software company saves more than 100,000 hours a year with Qodo. At a leading work management company, Qodo is used to catch more than 800 potential issues each month before they reach production."
+        },
+        {
+          "type": "heading",
+          "text": "Giving OpenAI models the context to review code"
+        },
+        {
+          "type": "p",
+          "text": "To review a change, Qodo examines the changed code alongside the surrounding system and engineering history. It checks whether the change meets its requirements, follows the team’s architecture, duplicates functionality, or affects other code that depends on it."
+        },
+        {
+          "type": "p",
+          "text": "Qodo combines GPT‑5.6 and GPT‑6 models with its multi-agent architecture and Context Engine. “OpenAI provides the reasoning, and Qodo provides the orchestration, context, tools, verification, standards, and evaluation needed to apply that reasoning reliably across an enterprise,” says Itamar."
+        },
+        {
+          "type": "p",
+          "text": "Each change is assessed for scope and risk, and then routed to specialist agents for context gathering, issue detection, security analysis, requirements validation, and standards compliance. Qodo adjusts models and reasoning effort so small changes stay fast, and riskier changes get deeper review. Redundancy and fallbacks keep reviews running through provider outages or load spikes."
+        },
+        {
+          "type": "p",
+          "text": "The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only tools. The agents investigate independently, and a judging layer verifies their findings and filters duplicate, low-confidence, or low-value comments. Qodo validates file paths, line references, and supporting evidence before findings reach developers, helping them trust and act on the feedback."
+        },
+        {
+          "type": "heading",
+          "text": "Bringing Qodo’s context and reviews into Codex"
+        },
+        {
+          "type": "p",
+          "text": "Qodo also brings its review capabilities into the coding workflow with the Qodo for Codex plugin. The plugin connects Codex to Qodo’s Agentic Toolbox, bringing organizational context, codebase standards, and independent review tools, so developers can use them in the same session in which they write code."
+        },
+        {
+          "type": "p",
+          "text": "Before writing code, Codex can retrieve the rules relevant to a task and use codebase and pull request history to understand how the change fits into the wider system. Qodo can also review the plan Codex proposes, giving developers a chance to change course before Codex writes any code."
+        },
+        {
+          "type": "p",
+          "text": "Once the implementation is ready, Qodo can review local changes and return actionable findings within the same session. Qodo’s PR Resolver can also bring pull request findings into Codex, where the agent can investigate issues, implement fixes, and run the relevant tests."
+        },
+        {
+          "type": "heading",
+          "text": "Scaling code quality alongside AI development"
+        },
+        {
+          "type": "p",
+          "text": "Qodo expects software development to increasingly involve specialized agents that write, test, review, secure, and deploy code. It aims to provide the independent review and governance layer between those agents and production, with shared context, engineering standards, and quality controls that determine what can proceed autonomously and what needs human review."
+        },
+        {
+          "type": "p",
+          "text": "“I believe developers are essentially becoming managers and orchestrators of agents,” says Dedy Kredo, Qodo’s co-founder and chief product officer. As agents produce more code, he sees developers focusing on architectural decisions, potential risks, and the trade-offs that require human judgment."
+        },
+        {
+          "type": "p",
+          "text": "Qodo aims to help enterprises scale review and governance alongside AI development, so they can move faster without sacrificing quality, security, or control."
+        },
+        {
+          "type": "heading",
+          "text": "OpenAI <3 startups"
+        },
+        {
+          "type": "heading",
+          "text": "Get OpenAI for Business updates"
+        },
+        {
+          "type": "p",
+          "text": "Product updates, practical guides, upcoming events, and more."
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        }
+      ]
+    },
+    {
       "id": "https://openai.com/index/market-beyond-your-means",
       "lab": "openai",
       "source": "OpenAI News",
@@ -944,6 +1573,121 @@
         {
           "type": "p",
           "text": "Global AffairsSep 16, 2026"
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/faster-inference-with-etched",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 2,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "From better models to faster inference with Etched"
+        },
+        {
+          "type": "p",
+          "text": "Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours."
+        },
+        {
+          "type": "p",
+          "text": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode."
+        },
+        {
+          "type": "p",
+          "text": "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms."
+        },
+        {
+          "type": "heading",
+          "text": "Reaching near-roofline performance from scratch"
+        },
+        {
+          "type": "p",
+          "text": "Our models can develop software for newly supported models much faster than engineers can alone."
+        },
+        {
+          "type": "p",
+          "text": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours. Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits."
+        },
+        {
+          "type": "p",
+          "text": "97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity."
+        },
+        {
+          "type": "p",
+          "text": "This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months."
+        },
+        {
+          "type": "heading",
+          "text": "Optimizing for unfamiliar hardware"
+        },
+        {
+          "type": "p",
+          "text": "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity."
+        },
+        {
+          "type": "p",
+          "text": "14.21% increased prefill throughput for engineer-optimized Kimi K3 2.8T, with >0.999 cosine similarity."
+        },
+        {
+          "type": "p",
+          "text": "After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%)."
+        },
+        {
+          "type": "p",
+          "text": "Increased decode speed for DeepSeek-V3.1 on concurrencies 1, 16, and 256, with KL divergences of ≤ 0.015 each."
+        },
+        {
+          "type": "p",
+          "text": "The approach generalized well to different classes of kernels within the model. For the Kimi KDA Decode kernel at concurrency 8, we saw a 21.25% improvement over the engineer-optimized baseline."
+        },
+        {
+          "type": "p",
+          "text": "21.25% improvement in Kimi KDA decode performance at concurrency 8, relative to the engineer baseline."
+        },
+        {
+          "type": "p",
+          "text": "These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work."
+        },
+        {
+          "type": "p",
+          "text": "Model capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill."
+        },
+        {
+          "type": "p",
+          "text": "We’re excited to continue collaborating with Etched to unlock the best possible performance on their first-gen system as they scale into mass production."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        },
+        {
+          "type": "p",
+          "text": "ResearchDec 18, 2026"
+        },
+        {
+          "type": "p",
+          "text": "EngineeringDec 18, 2026"
         }
       ]
     },
@@ -8908,147 +9652,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/vulnerability-response-with-ai",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_at": "2026-12-08T18:00:00Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "tags": [
-        "Security"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 4,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Scaling a coordinated response to critical vulnerabilities"
-        },
-        {
-          "type": "p",
-          "text": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers."
-        },
-        {
-          "type": "p",
-          "text": "We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it."
-        },
-        {
-          "type": "p",
-          "text": "Some of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them."
-        },
-        {
-          "type": "p",
-          "text": "We’re continuing to coordinate⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready."
-        },
-        {
-          "type": "heading",
-          "text": "Understanding how far a vulnerability reaches"
-        },
-        {
-          "type": "p",
-          "text": "Recently, Adam Kues of Searchlight Cyber’s research team⁠(opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak⁠ models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers."
-        },
-        {
-          "type": "p",
-          "text": "The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because the two products use that software differently, confirming that one was vulnerable told us relatively little about the risk to the other."
-        },
-        {
-          "type": "p",
-          "text": "This is where AI can take on some of the most labor-intensive work in a security investigation. Researchers often need to install and configure multiple versions of the same software, compare how they behave and verify which versions and configurations are affected."
-        },
-        {
-          "type": "p",
-          "text": "We used Codex to analyze the binaries for both products and independently verified our findings in controlled research environments on systems we owned."
-        },
-        {
-          "type": "p",
-          "text": "On the Exchange server we tested, an attacker could run code without signing in (unauthenticated remote code execution, or RCE). On the SharePoint server we tested, doing so required an account with permission to add or edit site content."
-        },
-        {
-          "type": "p",
-          "text": "For a security team responsible for both systems, that distinction can change which servers they prioritize and how they protect them."
-        },
-        {
-          "type": "p",
-          "text": "We jointly reported our findings to Microsoft with Searchlight Cyber and notified the U.S. Cybersecurity and Infrastructure Security Agency (CISA)."
-        },
-        {
-          "type": "p",
-          "text": "While Microsoft developed a patch, we also used Codex to design and test temporary protections in our lab. This work is especially important for organizations that may need time to test and deploy a security update across their systems."
-        },
-        {
-          "type": "quote",
-          "text": "Note on Microsoft Update: Microsoft has released a security update⁠(opens in a new window) which indicates that the vulnerability extends beyond Exchange and SharePoint. Organizations should check where affected versions of .NET Framework are installed across their Windows environments, apply the applicable security updates, and review Microsoft’s guidance as quickly as possible."
-        },
-        {
-          "type": "heading",
-          "text": "A narrowing window for defenders"
-        },
-        {
-          "type": "p",
-          "text": "We expect discoveries like these to become increasingly common as AI gives researchers the ability to revisit decades of software and uncover flaws that might otherwise remain undiscovered for years."
-        },
-        {
-          "type": "p",
-          "text": "Attackers will increasingly have access to these capabilities, too. That gives defenders a narrowing window to get ahead."
-        },
-        {
-          "type": "p",
-          "text": "For vulnerabilities in widely used software, how quickly defenders can act often depends on how quickly many different organizations can work together."
-        },
-        {
-          "type": "p",
-          "text": "In October, we shared⁠ how researchers at Calif used one of our models to discover a critical vulnerability in PHP, one of the most widely used programming languages on the web. PHP’s maintainers led the fixes. We helped coordinate the response with Wiz, Cloudflare and others, worked with maintainers to test fixes and released a tool to help organizations identify potentially vulnerable versions of PHP."
-        },
-        {
-          "type": "heading",
-          "text": "Putting more capable AI in the hands of defenders"
-        },
-        {
-          "type": "p",
-          "text": "We want more of the people responsible for securing the world’s software to have access to the same capabilities that are accelerating vulnerability discovery."
-        },
-        {
-          "type": "p",
-          "text": "That’s why we’ve recently expanded⁠ Daybreak access for trusted security researchers, security companies, open source maintainers and organizations protecting essential services."
-        },
-        {
-          "type": "p",
-          "text": "Through Patch the Planet⁠(opens in a new window), we’re helping open source maintainers investigate vulnerabilities and develop and test patches. With commercial software vendors and security providers, we’re working to assess the impact of vulnerabilities across products, coordinate disclosure and get fixes to customers faster."
-        },
-        {
-          "type": "p",
-          "text": "Because so much of the internet runs on shared software, a single discovery can help protect people and organizations around the world, including those without dedicated security teams of their own."
-        },
-        {
-          "type": "p",
-          "text": "For a small business running its own email server, the work of several research teams can arrive in the form of a single security update."
-        },
-        {
-          "type": "p",
-          "text": "As our models improve, one of the most important measures of progress will be how much we can shorten the time between discovering a vulnerability and getting a fix onto the systems people rely on."
-        },
-        {
-          "type": "p",
-          "text": "We’re grateful to Searchlight Cyber for sharing their discovery and working alongside us, and to Microsoft for moving quickly to protect customers."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "ResearchDec 15, 2026"
-        }
-      ]
-    },
-    {
       "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
       "lab": "gemini",
       "source": "Google Gemini Blog",
@@ -9466,160 +10069,6 @@
         {
           "type": "p",
           "text": "Review language and market availability, and try it out at flow.google.com."
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published_at": "2026-12-08T08:00:00Z",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "tags": [
-        "Startup"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 2,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Perplexity builds and secures AI search with Codex and Daybreak"
-        },
-        {
-          "type": "p",
-          "text": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak."
-        },
-        {
-          "type": "p",
-          "text": "Perplexity⁠(opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer."
-        },
-        {
-          "type": "p",
-          "text": "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems."
-        },
-        {
-          "type": "quote",
-          "text": "“We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.”"
-        },
-        {
-          "type": "heading",
-          "text": "Completing long-horizon tasks with GPT‑6"
-        },
-        {
-          "type": "p",
-          "text": "“Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task."
-        },
-        {
-          "type": "p",
-          "text": "Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says."
-        },
-        {
-          "type": "p",
-          "text": "Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important."
-        },
-        {
-          "type": "heading",
-          "text": "Handing more of the software development lifecycle to Codex"
-        },
-        {
-          "type": "p",
-          "text": "Perplexity’s engineering team uses Codex⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate."
-        },
-        {
-          "type": "p",
-          "text": "He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”"
-        },
-        {
-          "type": "p",
-          "text": "Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate."
-        },
-        {
-          "type": "heading",
-          "text": "Strengthening platform security with Cyber and Daybreak"
-        },
-        {
-          "type": "p",
-          "text": "Perplexity has been testing Cyber models and the Daybreak⁠ cybersecurity platform in extensive security reviews of its product and infrastructure."
-        },
-        {
-          "type": "quote",
-          "text": "“Cyber and Daybreak have been a huge value to our security team.”"
-        },
-        {
-          "type": "p",
-          "text": "Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address."
-        },
-        {
-          "type": "p",
-          "text": "From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’"
-        },
-        {
-          "type": "heading",
-          "text": "OpenAI <3 startups"
-        },
-        {
-          "type": "heading",
-          "text": "Get OpenAI for Business updates"
-        },
-        {
-          "type": "p",
-          "text": "Product updates, practical guides, upcoming events, and more."
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/index/millennium-expands-openai-access",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published_at": "2026-12-08T05:00:00Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "tags": [
-        "Company"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 1,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Millennium expands access to OpenAI models and expertise"
-        },
-        {
-          "type": "p",
-          "text": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds."
-        },
-        {
-          "type": "p",
-          "text": "Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm’s commitment to making leading commercial AI tools available to its employees."
-        },
-        {
-          "type": "p",
-          "text": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact."
-        },
-        {
-          "type": "p",
-          "text": "The agreement with Millennium adds to OpenAI’s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "Global AffairsDec 9, 2026"
         }
       ]
     },
@@ -10389,51 +10838,6 @@
         {
           "type": "p",
           "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
-        }
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
-      "lab": "gemini",
-      "source": "Google DeepMind Blog",
-      "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
-      "published_at": "2026-11-24T19:30:00Z",
-      "summary": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.",
-      "tags": [
-        "Google DeepMind"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-600x600.format-webp.webp",
-      "author": "Oran Kelly",
-      "read_minutes": 1,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability."
-        },
-        {
-          "type": "p",
-          "text": "Research Scientist, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Today, we’re launching the Humanity’s First Exam (HFE) benchmark on Kaggle to measure how reliably LLMs answer straightforward, everyday questions. Current frontier models excel at complex math, coding, and science, with most benchmarks measuring these domain-specific capability ceilings."
-        },
-        {
-          "type": "p",
-          "text": "Instead of focusing on whether a model is capable of solving a task once, HFE measures whether models can consistently solve tasks (and slight variations) every single time. The dataset consists of 544 elementary text and image prompts across 20 foundational capabilities. Over the last 6 months, frontier models have made significant progress on HFE."
-        },
-        {
-          "type": "p",
-          "text": "Explore the live leaderboard, or read our technical report."
-        },
-        {
-          "type": "p",
-          "text": "To keep the HFE benchmark dataset up to date, we’re inviting the community to help. Join our three-week Kaggle competition through December 15 and submit everyday questions that today’s models still get wrong."
-        },
-        {
-          "type": "p",
-          "text": "Example prompt from Humanity’s First Exam’s public dataset: “List the color of the third letter of each word in the neon sign in order, separated by a semicolon.” (Answer: green; yellow; white; blue; blue)"
         }
       ]
     },
