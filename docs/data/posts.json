@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:29:33Z",
+  "updated_at": "2026-12-21T15:03:22Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -7,6 +7,637 @@
     "abundant": 11
   },
   "posts": [
+    {
+      "id": "https://openai.com/index/voyager",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "Release"
+      ],
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "author": "",
+      "read_minutes": 10,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select\nthe next square."
+        },
+        {
+          "type": "p",
+          "text": "Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run."
+        },
+        {
+          "type": "p",
+          "text": "“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”"
+        },
+        {
+          "type": "p",
+          "text": "“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”"
+        },
+        {
+          "type": "p",
+          "text": "“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”"
+        },
+        {
+          "type": "p",
+          "text": "“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”"
+        },
+        {
+          "type": "p",
+          "text": "“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”"
+        },
+        {
+          "type": "p",
+          "text": "If your organization is interested in being part of OpenAI Voyager, please get in touch⁠."
+        },
+        {
+          "type": "p",
+          "text": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can."
+        },
+        {
+          "type": "p",
+          "text": "The first model we’re making available through Voyager is GPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production."
+        },
+        {
+          "type": "p",
+          "text": "To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch⁠."
+        },
+        {
+          "type": "heading",
+          "text": "What can Voyager models do?"
+        },
+        {
+          "type": "heading",
+          "text": "Chip design"
+        },
+        {
+          "type": "heading",
+          "text": "Kernel optimization"
+        },
+        {
+          "type": "heading",
+          "text": "Animation and game development"
+        },
+        {
+          "type": "heading",
+          "text": "Robotics"
+        },
+        {
+          "type": "heading",
+          "text": "Physical engineering"
+        },
+        {
+          "type": "heading",
+          "text": "Forecasting"
+        },
+        {
+          "type": "heading",
+          "text": "Software engineering"
+        },
+        {
+          "type": "p",
+          "text": "Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch."
+        },
+        {
+          "type": "heading",
+          "text": "Designing an out-of-order RISC-V CPU core from scratch"
+        },
+        {
+          "type": "p",
+          "text": "In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it."
+        },
+        {
+          "type": "p",
+          "text": "We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload."
+        },
+        {
+          "type": "p",
+          "text": "In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test."
+        },
+        {
+          "type": "p",
+          "text": "To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×."
+        },
+        {
+          "type": "p",
+          "text": "We averaged estimated throughput across passing designs and weighted token counts across all attempts with available usage data."
+        },
+        {
+          "type": "heading",
+          "text": "GDPx Benchmark"
+        },
+        {
+          "type": "p",
+          "text": "We also evaluated our model on the chip design portion of GDPx⁠(opens in a new window), a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout."
+        },
+        {
+          "type": "p",
+          "text": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended."
+        },
+        {
+          "type": "p",
+          "text": "GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning."
+        },
+        {
+          "type": "p",
+          "text": "Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented how GPT‑5.6 Sol⁠ helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency."
+        },
+        {
+          "type": "p",
+          "text": "To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro."
+        },
+        {
+          "type": "p",
+          "text": "For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs."
+        },
+        {
+          "type": "p",
+          "text": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed."
+        },
+        {
+          "type": "p",
+          "text": "Source: SemiAnalysis"
+        },
+        {
+          "type": "p",
+          "text": "On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user."
+        },
+        {
+          "type": "p",
+          "text": "We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform."
+        },
+        {
+          "type": "p",
+          "text": "Models in the Voyager program can create increasingly realistic, fully editable 3D worlds."
+        },
+        {
+          "type": "p",
+          "text": "They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible."
+        },
+        {
+          "type": "p",
+          "text": "Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount."
+        },
+        {
+          "type": "p",
+          "text": "The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from the very same droplets you see the wipers sweep aside."
+        },
+        {
+          "type": "p",
+          "text": "And because the underlying scene is fully editable, an animator could change the weather outside while leaving the rest of the scene intact."
+        },
+        {
+          "type": "p",
+          "text": "The 3D wireframe and finished animation of a rally car on a wet forest road."
+        },
+        {
+          "type": "p",
+          "text": "We’re also seeing what these capabilities could mean for the scale of creative work a small team can take on and the iteration speed of larger teams."
+        },
+        {
+          "type": "p",
+          "text": "Over the course of a short sprint, a small team at OpenAI, working alongside the CRITTERZ⁠(opens in a new window) team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine."
+        },
+        {
+          "type": "p",
+          "text": "Game developers are often limited on what ideas they can try due to development cost and time tradeoffs. For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas and focus on the creative tasks of bringing CRITTERZ Island to life. Everything in the demo below, excluding the music, was generated by the model."
+        },
+        {
+          "type": "p",
+          "text": "For film and production studios, this makes it practical to turn more of the worlds and characters audiences love into games. For game developers, faster prototyping leads to more creative freedom to explore different ideas in parallel and ultimately better experiences in their games. Read more about the model’s game development capabilities here⁠."
+        },
+        {
+          "type": "p",
+          "text": "GPT-Ada sets a new high on Higgsfield’s new code-to-video benchmark⁠(opens in a new window):"
+        },
+        {
+          "type": "p",
+          "text": "For decades, one of the hardest challenges in robotics has been the trade-off between performance and generality. With GPT-Ada, we’re seeing a step change in our ability to overcome it."
+        },
+        {
+          "type": "p",
+          "text": "As our models have become more intelligent, more efficient, and better at understanding their surroundings, they’ve also become remarkably good at operating robots. Our internal robotics evaluations measure how well a single model can perform a wide range of tasks common in homes and factories. We’ve been particularly surprised by how well the model handles tasks and objects it’s never encountered during training. As the range of tasks it can perform has grown, it’s also gotten faster and more proficient at individual tasks."
+        },
+        {
+          "type": "p",
+          "text": "The video below shows a few of the tasks we tested. On the left, the model controls a virtual robot in a 3D physics simulation. An AI model built each scene to closely match the real-world setting, and the simulator calculates how objects respond to the robot’s movements. On the right, GPT-Ada performs those tasks with a real robot in our lab."
+        },
+        {
+          "type": "p",
+          "text": "The multiplier indicates how much the video is sped up in that moment."
+        },
+        {
+          "type": "p",
+          "text": "Our internal benchmarks test how well models can control a robot across the same 50 tasks, from opening a padlock with a key to sorting blocks on a moving conveyor belt. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation."
+        },
+        {
+          "type": "p",
+          "text": "In one experiment, we asked GPT-Ada to operate a robot to open a 3D printer, remove a freshly printed vase, and close the door. As the robot lifted the vase out, the model noticed it was tilted. It raised the robot’s free hand to get a side view through the camera on its wrist, then used that view to guide the other hand as it straightened the vase and set it down beside the printer."
+        },
+        {
+          "type": "p",
+          "text": "The video condenses approximately 73 minutes across four sessions into 58 seconds. The total time includes interruptions due to connectivity issues."
+        },
+        {
+          "type": "p",
+          "text": "We’ve also been surprised by how well GPT-Ada responds to feedback. In the video below, one of our researchers helped a robot practice Tchaikovsky’s Dance of the Sugar Plum Fairy, giving it feedback much like a piano teacher might give a student."
+        },
+        {
+          "type": "p",
+          "text": "Between takes, the model tested different hand movements in simulation before trying them on the piano. In one passage, the robot went from missing 12 of 59 notes to playing all 59 correctly in less than 20 minutes."
+        },
+        {
+          "type": "p",
+          "text": "We’re particularly excited about what this ability to learn from feedback and experiment in the physical world could mean for science and engineering. So much of what we learn comes from building things, taking them apart, or trying them out. Just as Voyager models help our engineers develop and test ideas in software, it’s also helping them iterate on physical products, including our own robots. Soon, Voyager models will help scientists design and carry out experiments from start to finish. By bringing general intelligence into the physical world, we hope to fundamentally change the bottlenecks that limit what humanity can build, produce, and provide."
+        },
+        {
+          "type": "p",
+          "text": "Through the Voyager program, we’re looking to partner with organizations that build or use robots. Whether you want to automate a task more reliably, get complex systems up and running faster, or use our real-time robotics API to control your robots as they encounter unfamiliar objects or situations, we’d like to work with you."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/gpt-ada-physics",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "Science"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "GPT‑Ada helps physicists make progress on decades-old problems"
+        },
+        {
+          "type": "p",
+          "text": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager⁠ program, to make progress on problems that physicists have pursued for decades."
+        },
+        {
+          "type": "p",
+          "text": "One paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision."
+        },
+        {
+          "type": "p",
+          "text": "The other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact."
+        },
+        {
+          "type": "heading",
+          "text": "A simpler model of an accelerating universe"
+        },
+        {
+          "type": "p",
+          "text": "In a new preprint⁠(opens in a new window), physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before."
+        },
+        {
+          "type": "p",
+          "text": "In 1998, astronomers studying distant exploding stars⁠(opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together."
+        },
+        {
+          "type": "p",
+          "text": "One leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal."
+        },
+        {
+          "type": "p",
+          "text": "In earlier work⁠(opens in a new window), physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance."
+        },
+        {
+          "type": "p",
+          "text": "For the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski⁠(opens in a new window); Horava and Witten⁠(opens in a new window); and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory."
+        },
+        {
+          "type": "p",
+          "text": "This simplicity, along with the gentle spacetime curvature of the model, enables relatively precise calculations of its behavior."
+        },
+        {
+          "type": "p",
+          "text": "The three physicists worked with the model to devise a series of checks on the model’s stability and carry out the numerical calculations. If one of the extra dimensions stretched slightly, for example, would it return to its original size or keep growing?"
+        },
+        {
+          "type": "p",
+          "text": "The result gives physicists a more precise way to study the phenomenon of accelerated expansion within a theory of quantum gravity. The goal is to move closer to a model that explains the accelerating expansion of our own universe."
+        },
+        {
+          "type": "p",
+          "text": "The surface shows how potential energy varies with two of the many variables in our cosmological model. The bright spot and waves are an artist’s impression of the Casimir force, which helps stabilize the system at the bottom of the basin, where the energy is positive and drives accelerated expansion."
+        },
+        {
+          "type": "heading",
+          "text": "A step towards fully simulating fundamental forces"
+        },
+        {
+          "type": "p",
+          "text": "In a new preprint⁠(opens in a new window), physicist Nathaniel Craig describes how he worked with GPT‑Ada to construct a way to simulate the full Standard Model over time."
+        },
+        {
+          "type": "p",
+          "text": "The Standard Model describes the fundamental particles that make up matter and three of the four forces that act on them. For more than 50 years, physicists have worked to express the full theory on a grid of space and time, called a lattice. On it, they can calculate what theory predicts even when their usual approximations break down."
+        },
+        {
+          "type": "p",
+          "text": "Some particles have a property called handedness, left- or right-handed, much like a left-handed glove looks like a right-handed glove in a mirror. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted right-handed partner. The weak force, which is responsible for some kinds of radioactive decay, treats the two differently, limiting physicists’ ability to fully simulate the Standard Model on a lattice."
+        },
+        {
+          "type": "p",
+          "text": "There are two ways to put the theory on a lattice: by turning all of space and time into a four-dimensional grid, or by turning space into a grid while keeping time as a continuous parameter. The former yields something akin to a photograph of the physics while the latter produces a movie. In a November post on our science blog, Craig described how he and GPT‑6 Astra tackled the challenge of creating the photograph of the Standard Model. Physicists already had a way to remove unwanted particle partners but still needed a consistent rule for how to add up different quantum contributions. Craig found the rule by comparing the same forces on a series of finer and finer grids. Astra helped him turn that idea into a proposed definition of the full Standard Model on a lattice, but could not simulate real-time physics."
+        },
+        {
+          "type": "p",
+          "text": "The new work constructs the theory on a spatial lattice with continuous time. It presents a proof of principle that carefully designed interactions can prevent unwanted partners from appearing while preserving the required force laws. GPT‑Ada produced a proof that this could be done in principle while keeping the unwanted partners out of the calculation at low energies. Craig then worked with OpenAI models to put the method into practice."
+        },
+        {
+          "type": "p",
+          "text": "This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        },
+        {
+          "type": "p",
+          "text": "ResearchNov 20, 2026"
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/next-generation-game-development",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "Publication"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The next generation of game development"
+        },
+        {
+          "type": "p",
+          "text": "The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play."
+        },
+        {
+          "type": "p",
+          "text": "Through OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room."
+        },
+        {
+          "type": "p",
+          "text": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games."
+        },
+        {
+          "type": "p",
+          "text": "Alongside filmmakers at Native Foreign⁠(opens in a new window) and Amersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations."
+        },
+        {
+          "type": "p",
+          "text": "At OpenAI, a small team built an original game from scratch in Unreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects."
+        },
+        {
+          "type": "p",
+          "text": "For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves."
+        },
+        {
+          "type": "p",
+          "text": "Here’s what we learned while building two games in two weeks."
+        },
+        {
+          "type": "heading",
+          "text": "Bringing an animation to life as a game"
+        },
+        {
+          "type": "bullet",
+          "text": "Download CRITTERZ for Mac(opens in a new window)"
+        },
+        {
+          "type": "bullet",
+          "text": "Download CRITTERZ for Windows(opens in a new window)"
+        },
+        {
+          "type": "p",
+          "text": "Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB."
+        },
+        {
+          "type": "p",
+          "text": "Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada."
+        },
+        {
+          "type": "p",
+          "text": "Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film."
+        },
+        {
+          "type": "heading",
+          "text": "Skye and the island"
+        },
+        {
+          "type": "p",
+          "text": "We wanted players to recognize Skye, the film’s main character, from her first few steps."
+        },
+        {
+          "type": "p",
+          "text": "Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen."
+        },
+        {
+          "type": "p",
+          "text": "To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it."
+        },
+        {
+          "type": "p",
+          "text": "It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her."
+        },
+        {
+          "type": "heading",
+          "text": "Turning the island into a game"
+        },
+        {
+          "type": "p",
+          "text": "Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall."
+        },
+        {
+          "type": "p",
+          "text": "We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest."
+        },
+        {
+          "type": "p",
+          "text": "A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve."
+        },
+        {
+          "type": "heading",
+          "text": "Building an original game in Unreal Engine"
+        },
+        {
+          "type": "p",
+          "text": "Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later."
+        },
+        {
+          "type": "p",
+          "text": "For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games."
+        },
+        {
+          "type": "p",
+          "text": "To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development."
+        },
+        {
+          "type": "heading",
+          "text": "Game ideation"
+        },
+        {
+          "type": "p",
+          "text": "When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6."
+        },
+        {
+          "type": "p",
+          "text": "Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon."
+        },
+        {
+          "type": "p",
+          "text": "After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws."
+        },
+        {
+          "type": "heading",
+          "text": "Asset creation, scaling, and physics"
+        },
+        {
+          "type": "p",
+          "text": "The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two."
+        },
+        {
+          "type": "p",
+          "text": "Take the wooden helmet and duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours."
+        },
+        {
+          "type": "p",
+          "text": "To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart."
+        },
+        {
+          "type": "p",
+          "text": "Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood."
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion."
+        },
+        {
+          "type": "p",
+          "text": "Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns."
+        },
+        {
+          "type": "p",
+          "text": "Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them."
+        },
+        {
+          "type": "quote",
+          "text": "“Building a scene has long been one of the biggest challenges for AI in game development, and OpenAI’s latest models are a major leap forward in spatial reasoning. They unlock significant advancements for game development in Unity, from procedural 3D generation and scene layout to fine-tuned editing. By representing 3D scenes as intermediate code, they make it easy to iterate on quality and consistency while shaping a world to your exact vision. Creators can take a blank scene in Unity and build cohesive 3D spaces from scratch, up to a city scale, so anyone with an idea can get to the fun part sooner: playing the game, seeing what works, and making it their own.”"
+        },
+        {
+          "type": "quote",
+          "text": "“Game development will never be the same. Working with this generation of models has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try. GPT‑Ada allows us to horizontally scale our game development efforts in ways that simply weren’t practical before. A single developer can explore multiple implementations of a gameplay mechanic in parallel. An entire team can simultaneously explore wildly different creative directions, learn from each other’s experiments and build on the best ideas. And do it all over again the next day. We’re getting to a point where there are no more crazy ideas. There are only ideas we haven’t tried yet.”"
+        },
+        {
+          "type": "quote",
+          "text": "“While building the world of CRITTERZ, developing the film and game at the same time felt out of reach. But working with OpenAI and these latest models has made us imagine something bigger: film and game evolving side by side, each sparking ideas that deepen the other and expand the world without simply doubling the cost of creating every new asset.”"
+        },
+        {
+          "type": "quote",
+          "text": "“One of the unexpected joys of seeing the CRITTERZ game come together is how much it's inspired me as a filmmaker. Seeing our characters in new situations and exploring the world from a player's perspective has sparked ideas that are making their way back into the film itself. We're discovering new things about a world we created, and that's an incredibly rewarding creative experience.”"
+        },
+        {
+          "type": "heading",
+          "text": "From concept art to animated characters"
+        },
+        {
+          "type": "p",
+          "text": "Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life."
+        },
+        {
+          "type": "p",
+          "text": "Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built in Unity⁠(opens in a new window) with the Unity CLI⁠(opens in a new window), Unreal Engine⁠(opens in a new window), and Blender⁠(opens in a new window)."
+        },
+        {
+          "type": "heading",
+          "text": "3D characters"
+        },
+        {
+          "type": "p",
+          "text": "To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model."
+        },
+        {
+          "type": "heading",
+          "text": "Animations"
+        },
+        {
+          "type": "p",
+          "text": "For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation."
+        },
+        {
+          "type": "heading",
+          "text": "Visual effects"
+        },
+        {
+          "type": "p",
+          "text": "Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create."
+        },
+        {
+          "type": "p",
+          "text": "Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue."
+        },
+        {
+          "type": "p",
+          "text": "If your studio would like to try these models in Codex, register your interest in OpenAI Voyager⁠."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        },
+        {
+          "type": "p",
+          "text": "ResearchDec 18, 2026"
+        },
+        {
+          "type": "p",
+          "text": "ResearchDec 10, 2026"
+        }
+      ]
+    },
     {
       "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
       "lab": "gemini",
@@ -5807,6 +6438,151 @@
       ]
     },
     {
+      "id": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "lab": "anthropic",
+      "source": "Anthropic Research",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "tags": [
+        "Research"
+      ],
+      "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+      "author": "Anthropic",
+      "read_minutes": 10,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory"
+        },
+        {
+          "type": "heading",
+          "text": "Key findings"
+        },
+        {
+          "type": "p",
+          "text": "In this report, we take stock of key indicators of the economic impacts of AI. We find the following:"
+        },
+        {
+          "type": "bullet",
+          "text": "Labor productivity is growing faster in AI-exposed industries. Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause."
+        },
+        {
+          "type": "bullet",
+          "text": "AI has not visibly affected unemployment or wages. Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys."
+        },
+        {
+          "type": "bullet",
+          "text": "Claude users report that AI is increasingly valuable at work. Among workers we interviewed in both April and October, the share in more AI-exposed jobs who said that AI raises their productivity “a lot” or “enormously” rose from 73% to 84%. Across all jobs, workers report that AI could do 44% of their work tasks entirely on its own, up from 36% in April."
+        },
+        {
+          "type": "bullet",
+          "text": "Career plans are changing, and tasks within firms are shifting. Enrollment in computing majors at four-year US colleges has fallen almost 20% since 2024 after years of growth. On average, majors with more exposure to AI have seen weaker enrollment growth. In our interviews with customers, firms have described broader roles for workers who adopt AI."
+        },
+        {
+          "type": "p",
+          "text": "The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface—other than in investment and, likely, productivity. With more intelligent models on the horizon and products continuing to evolve rapidly, the coming year will test how far these technology-driven shifts spread through the broader economy."
+        },
+        {
+          "type": "heading",
+          "text": "Introduction"
+        },
+        {
+          "type": "p",
+          "text": "Ever since large language models first captured public attention four years ago, observers have been closely watching how AI might be affecting jobs and the economy. Although model capabilities have advanced faster than many expected, AI’s economic impacts have remained unclear. In this report, we draw on public sources and our own data and research to assess the impact of AI on the US labor market today.1"
+        },
+        {
+          "type": "p",
+          "text": "We tracked three headline indicators: productivity, unemployment, and earnings. To understand the effect of AI, we grouped occupations and industries according to how much of their work is exposed to AI, then compared trends in these indicators."
+        },
+        {
+          "type": "p",
+          "text": "We find that unemployment and pay seem to be unaffected by AI exposure so far. Labor productivity has accelerated in AI-exposed industries—up more than 20% since late 2022, compared with 3% in less exposed industries—but, as we explain below, economic forces besides AI may play a role in these trends."
+        },
+        {
+          "type": "p",
+          "text": "Although the headline indicators show few signs of AI’s impact beyond a possible increase in productivity, more granular data provides suggestive evidence that AI is changing economic expectations and outcomes. In the US, junior employment has fallen disproportionately in AI-exposed occupations, job loss concerns are up in national surveys, and college enrollment in computing majors has dropped. Globally, Claude users report large productivity gains from AI and believe it can handle more of their tasks than it could just in April. Moreover, in interviews with our own customers, we’ve seen evidence of reduced hiring and shifts in the tasks people perform in roles affected by AI."
+        },
+        {
+          "type": "heading",
+          "text": "Labor productivity"
+        },
+        {
+          "type": "p",
+          "text": "AI has changed the way that many people work, diffusing faster than computers or the internet did.2 Computer programmers, scientists, and accountants enlist AI for a variety of tasks. Changes in the nature of work are especially visible at Anthropic. According to Census estimates, 25% of firms in the US report using AI for work, up from 17% one year ago. In the information sector, reported adoption is notably higher, at 46%."
+        },
+        {
+          "type": "p",
+          "text": "Has this made workers more productive? Labor productivity in the US has certainly grown quickly, at 2.8% per year since 2023—more than twice the 1.3% rate recorded between 2012 and 2019."
+        },
+        {
+          "type": "p",
+          "text": "To gauge whether AI might have accelerated this growth, we compared labor productivity trends across industries with different levels of AI exposure. We measured an industry’s exposure to AI by calculating how often Claude is used for tasks typically performed by workers in that industry. Specifically, we averaged our observed exposure measure across occupations in an industry, weighting occupations by employment and wages in that industry.3 Data processing, insurance, and publishing are highly exposed to AI; trucking, movies, and fabricated metals are not. We linked an industry’s AI exposure to quarterly measures of its labor productivity, calculated using a method adapted from Hobijn et al. (2025).4"
+        },
+        {
+          "type": "p",
+          "text": "Productivity has grown faster in more AI-exposed industries than in others, especially since 2025. The top panel of Figure 1 splits industries by whether they have above- or below-average exposure to AI, and shows a weighted average of productivity growth in each group since 2012.5 By this measure, workers in AI-exposed industries produce over 20% more per hour than they did before the release of ChatGPT (in November 2022), compared with just 3% more for those in less exposed industries. However, AI cannot explain all of this divergence: labor productivity in technology and finance, as in other AI-exposed industries, was growing faster than in other parts of the economy long before ChatGPT. The bottom panel of Figure 1 plots the difference in productivity growth between the more and less AI-exposed groups."
+        },
+        {
+          "type": "p",
+          "text": "Even so, since 2025, productivity in AI-exposed industries has grown faster than it did either from 2020 to 2024 or before the pandemic. The 2020–2024 trend implies that productivity in AI-exposed industries would have grown 5 percentage points more than in other industries since 2025; in fact, it grew 13 points more. The difference in productivity between more and less AI-exposed industries grew almost as much in just the past year and a half as it did from 2012 to 2019."
+        },
+        {
+          "type": "p",
+          "text": "Where has this productivity growth come from? In Figure 2, we subtract each industry’s 2020–2024 productivity growth rate from its rate since 2025 and plot the result against AI exposure. This lets us compare recent productivity speedups between more and less AI-exposed industries using a difference-in-differences framework. One caveat with this analysis is that we chose to focus on growth since 2025 in part by looking at the data; earlier start dates show smaller breaks from trend (Appendix A)."
+        },
+        {
+          "type": "p",
+          "text": "Productivity has grown especially fast in the most AI-exposed quarter of industries—a group that includes computer systems, data processing, banks, and software (which is counted as part of the publishing industry).6 Productivity in less exposed industries, like retail and trucking, has grown more slowly than its past trend, on average. By our measures, an industry is more exposed when its workers use AI more, but that might not capture another kind of AI exposure: demand for computer chips and related physical goods. Figure 2 shows strong productivity growth in electrical equipment, fabricated metals, and computer manufacturing despite modest AI exposure.7"
+        },
+        {
+          "type": "p",
+          "text": "These speedups are large enough to require an explanation, but too large to be driven solely by AI. Across industries, greater AI exposure predicts faster productivity growth: a 10 percentage point increase in observed exposure is associated with an increase in labor productivity growth of 2.4 percentage points per year, with a 95% confidence interval of 1.2–3.5. Extrapolating this relationship between exposure and productivity would mean that since 2025, annual US labor productivity growth has been 4.4 percentage points higher due to AI. This estimate is hard to square with other data points. Workers describe AI time savings that imply a total labor productivity uplift of around 0.4 percentage points per year.8 Surveys of firms similarly suggest real but modest productivity gains.9"
+        },
+        {
+          "type": "p",
+          "text": "We might question whether AI is behind any of the increase in productivity growth. AI’s rise has overlapped with other changes to the economy—most notably remote work and shocks to interest rates and trade. Work-from-home rates have been flat or slowly declining since 2021, which doesn’t fit the flat-then-fast pattern of relative productivity growth from 2023 to today.10 Moreover, studies of remote work don’t consistently show productivity gains for workers and firms, whereas studies of AI do. When we adjusted for exposure to interest rates and trade, the excess labor productivity growth across industries persisted (Appendix A.3). The faster growth in the most exposed quarter of industries held up even after accounting for a bevy of other factors. Since 2025, annual productivity growth has sped up 6 percentage points more in these industries than in others. Counting just this difference implies that AI has added around 1.5 percentage points per year to total productivity growth—somewhere between the extrapolation mentioned above and workers’ and firms’ own estimates."
+        },
+        {
+          "type": "p",
+          "text": "We still suspect that this overstates the contribution of AI so far. Another key productivity indicator, total factor productivity (TFP), shows elevated but less pronounced growth. TFP, which excludes the contributions of capital and worker skills to labor productivity and is often used to measure technological progress, has grown around twice as quickly since 2024 as before the pandemic. But it has not clearly picked up since 2025. A popular variant known as utilization-adjusted TFP has barely grown in the past two years, though this seems largely due to changes in industries with little relation to AI. Appendix A.4 discusses these indicators in more detail."
+        },
+        {
+          "type": "p",
+          "text": "Weighing the evidence, we arrive at a cautious estimate of 0.3–1 percentage points per year in additional US labor productivity growth due to AI since 2025 (see Appendix A). This estimate builds in our uncertainty about how best to measure AI’s effect on productivity, given that the various sources of data so far do not all clearly point to a single number. If productivity continues to grow quickly in AI-exposed industries but not in others, we will become more confident that AI is having a sizable effect on productivity."
+        },
+        {
+          "type": "heading",
+          "text": "Evidence from survey respondents"
+        },
+        {
+          "type": "p",
+          "text": "Each month since April 2026, the Anthropic Economic Index Survey has invited a new random sample of Claude users on personal subscription plans to answer questions about how AI is affecting their work and what effects they expect it to have in the future (see Appendix C for more details)."
+        },
+        {
+          "type": "p",
+          "text": "Respondents report large perceived gains in productivity. In every month of the survey so far, more than two-thirds of respondents have said that AI raises their productivity at work “a lot” or “enormously.” These gains are larger in more AI-exposed jobs: among people interviewed in both April and October, the share answering “a lot” or “enormously” rose from 73% to 84% for those in more exposed jobs, and from 61% to 67% for those in less exposed jobs (Figure 3). Thus, the increase was about 5 percentage points larger for those in more exposed jobs, though our sample is too small to rule out an equal increase in both groups.11"
+        },
+        {
+          "type": "p",
+          "text": "To explore where these gains are coming from, we linked respondents to anonymized clusters of their Claude conversations from October and November 2026 (see Appendix C) and studied how their Claude usage varied by self-reported occupation (Figure 4). For people in computing occupations (such as software developers, data scientists, network and system administrators, or information security analysts), 49% of work conversations are about computing. For both legal and education workers, about 30% of work conversations match their occupations. For all other occupation groups, however, workers are more likely to be using Claude for computing-related tasks than for their specific job responsibilities. For example, 34% of sales workers’ work conversations pertain to computing tasks, whereas just 6% involve actual sales tasks. Across occupations, the most common tasks after computing are office and administrative tasks (12% of work conversations on average); arts and media tasks, such as writing and editing (10%); and education tasks (8%). Thus, it appears the productivity gains from Claude don’t come only from speeding up people’s core job tasks. Instead, Claude is often recruited for tasks that can be sped up with software, even when this work is far outside the traditional domain of the occupation."
+        },
+        {
+          "type": "p",
+          "text": "Two features of our data might be causing the share of occupation-specific tasks to appear lower than it really is. First, it only includes conversations on personal plans (Free, Pro, or Max), not employer-provided accounts. Lawyers, for example, might not be allowed to use a personal account for client work. Second, some of these classifications reflect judgment calls: if a sales representative makes a bot for responding to inbound inquiries, is that a sales or a computing task? Our classifier focuses on the work Claude is doing for the user, not the end goal of the activity, so the bot work would likely be classified as coding. Either way, the workers in sales, food service, and construction who show up in our data are likely at the frontier of AI adoption, using AI to expand the scope of their roles."
+        },
+        {
+          "type": "p",
+          "text": "Respondents also expect AI to take on more of their work over time. In April, the people we later re-interviewed estimated that AI could do about 36% of their work tasks entirely on its own, and expected that share to grow to 51% in a year. Halfway through that year, they estimated that AI could do about 44% of their work tasks autonomously, in line with the trajectory they originally predicted (Figure 5)."
+        },
+        {
+          "type": "heading",
+          "text": "Unemployment and pay"
+        }
+      ]
+    },
+    {
       "id": "https://openai.com/index/norad-tracks-santa-2026",
       "lab": "openai",
       "source": "OpenAI News",
@@ -8356,179 +9132,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published_at": "2026-12-10T08:00:00Z",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "tags": [
-        "Research"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 7,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Reconstructing molecular structures with AI"
-        },
-        {
-          "type": "p",
-          "text": "Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts."
-        },
-        {
-          "type": "p",
-          "text": "Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster."
-        },
-        {
-          "type": "p",
-          "text": "Benchmarks are critical to understanding where AI can contribute and where further improvements are needed."
-        },
-        {
-          "type": "p",
-          "text": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility."
-        },
-        {
-          "type": "heading",
-          "text": "Introducing CryoAnalysisBench"
-        },
-        {
-          "type": "p",
-          "text": "Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding."
-        },
-        {
-          "type": "p",
-          "text": "In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data."
-        },
-        {
-          "type": "p",
-          "text": "Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours."
-        },
-        {
-          "type": "p",
-          "text": "To assess these capabilities systematically, we built CryoAnalysisBench with Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes."
-        },
-        {
-          "type": "heading",
-          "text": "Agentic cryo-EM analysis with GPT‑6.2 Astra"
-        },
-        {
-          "type": "p",
-          "text": "Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work."
-        },
-        {
-          "type": "p",
-          "text": "One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step."
-        },
-        {
-          "type": "p",
-          "text": "We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves."
-        },
-        {
-          "type": "p",
-          "text": "Astra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry."
-        },
-        {
-          "type": "p",
-          "text": "These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results."
-        },
-        {
-          "type": "heading",
-          "text": "Inside CryoAnalysisBench"
-        },
-        {
-          "type": "p",
-          "text": "CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context."
-        },
-        {
-          "type": "p",
-          "text": "For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure."
-        },
-        {
-          "type": "p",
-          "text": "The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement."
-        },
-        {
-          "type": "p",
-          "text": "The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex."
-        },
-        {
-          "type": "heading",
-          "text": "Results"
-        },
-        {
-          "type": "p",
-          "text": "We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase."
-        },
-        {
-          "type": "p",
-          "text": "On atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures."
-        },
-        {
-          "type": "p",
-          "text": "Astra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours."
-        },
-        {
-          "type": "p",
-          "text": "In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable."
-        },
-        {
-          "type": "p",
-          "text": "Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution."
-        },
-        {
-          "type": "p",
-          "text": "Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed."
-        },
-        {
-          "type": "p",
-          "text": "The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task."
-        },
-        {
-          "type": "heading",
-          "text": "Continuing the exponential growth in cryo-EM"
-        },
-        {
-          "type": "p",
-          "text": "Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention."
-        },
-        {
-          "type": "p",
-          "text": "As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them."
-        },
-        {
-          "type": "p",
-          "text": "Total entries released through each year, 2000–2025. Source: RCSB PDB."
-        },
-        {
-          "type": "p",
-          "text": "The number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset."
-        },
-        {
-          "type": "p",
-          "text": "Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "PublicationNov 6, 2026"
-        },
-        {
-          "type": "p",
-          "text": "ResearchNov 16, 2026"
-        }
-      ]
-    },
-    {
       "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
       "lab": "gemini",
       "source": "Google DeepMind Blog",
@@ -8872,151 +9475,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published_at": "2026-12-09T18:00:00Z",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "tags": [
-        "Safety and Alignment"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 6,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-        },
-        {
-          "type": "p",
-          "text": "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access."
-        },
-        {
-          "type": "p",
-          "text": "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and work alongside our existing safeguards, including model refusals, account deactivation, and referrals to law enforcement."
-        },
-        {
-          "type": "p",
-          "text": "We developed these interventions in partnership with Moonshot⁠(opens in a new window), an organization focused on online safety and violence prevention, drawing on internal expertise in violence threat assessment and input from outside specialists."
-        },
-        {
-          "type": "quote",
-          "text": "“In violence prevention, reaching people earlier increases the chances of changing their course. Setting a clear boundary while encouraging someone to seek help is an important first step, and through our AI Safety Lab we’ll continue to bring leading clinicians and threat assessment specialists to shape these approaches with OpenAI.”"
-        },
-        {
-          "type": "heading",
-          "text": "New product interventions when risk escalates"
-        },
-        {
-          "type": "p",
-          "text": "We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. These warnings can complement the model’s refusals and give the person a chance to change course."
-        },
-        {
-          "type": "p",
-          "text": "When a conversation raises concerns about the safety of others, ChatGPT may end the exchange and display a message explaining why. The conversation is then no longer accessible to the user. The message also encourages the person to reach out to a crisis support service, a professional, or someone they trust. For teens, it will suggest reaching out to a parent, guardian, counselor, teacher, or another trusted adult."
-        },
-        {
-          "type": "p",
-          "text": "Discussing violence is not, by itself, a reason to end a chat. For example, people may ask about violence in the news or how to avoid it. These interventions are designed for a specific kind of risk: conversations that show persistent and concerning interest in violence. They allow us to respond to potential safety risks even when there’s no policy violation serious enough to warrant deactivating an account."
-        },
-        {
-          "type": "heading",
-          "text": "Restricting account access"
-        },
-        {
-          "type": "p",
-          "text": "When concerning use continues across conversations, we may temporarily pause access to the account for 24 hours. Once that period ends, the person can sign back in unless we’ve taken separate action on the account. The conversation that prompted the pause remains unavailable to the user. For the most serious violations of our Usage Policies, we may permanently deactivate an account."
-        },
-        {
-          "type": "p",
-          "text": "In July, we expanded safety notifications to include cases where a linked teen account has been deactivated for violating our usage policies on violent threats or acts of violence online. As these new interventions gradually roll out, parents or guardians with linked accounts may receive a safety notification if their teen’s conversation is closed or if the account is paused because of serious concerns about violence."
-        },
-        {
-          "type": "heading",
-          "text": "What we’re seeing so far"
-        },
-        {
-          "type": "p",
-          "text": "We’re evaluating how these new protections can help us intervene in different ways to reduce potentially harmful exchanges. Our initial findings suggest:"
-        },
-        {
-          "type": "p",
-          "text": "The new protections could help us intervene sooner. Looking back at accounts that qualified for review by our safety experts, we estimate that about 60% would have received a warning, had a conversation ended, or had access to ChatGPT temporarily paused before that review."
-        },
-        {
-          "type": "p",
-          "text": "The new protections can also help reduce requests for help with violence. During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
-        },
-        {
-          "type": "p",
-          "text": "As these interventions roll out, we’ll continue to evaluate their performance and refine our approach."
-        },
-        {
-          "type": "heading",
-          "text": "Our partnership with Moonshot"
-        },
-        {
-          "type": "p",
-          "text": "Effective violence prevention requires understanding the complex pathways to violence and how to intervene. This is why we have partnered with Moonshot⁠(opens in a new window), a global leader in online safety and violence prevention, with more than a decade of experience reaching people at risk of violence and connecting them with support. This partnership builds on our work with violence prevention experts in our Global Physicians Network and with independent consultants. Through its AI Safety Lab⁠(opens in a new window), Moonshot brings this expertise to AI developers to help strengthen how AI systems recognize and respond to signs of potential harm."
-        },
-        {
-          "type": "p",
-          "text": "Over the past several months, Moonshot has brought together clinicians, threat assessment specialists and violence prevention practitioners from around the world to work with us. They’ve helped test model responses against real-world cases and refine how ChatGPT responds to concerning conversations."
-        },
-        {
-          "type": "p",
-          "text": "The interventions we’re introducing today are the first public result of this partnership. Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused. For teens, the guidance includes encouragement to reach out to a trusted adult. We’ll continue working with Moonshot to evaluate how ChatGPT responds in difficult situations and refine these interventions as our protections scale and evolve."
-        },
-        {
-          "type": "quote",
-          "text": "“This intervention draws on more than a decade of our work with people at risk of violence, and approaches like this need to be rigorously tested. Working with OpenAI gives us a chance to keep improving how and when ChatGPT offers help, and to build the evidence on how frontier labs can keep the public safer.”"
-        },
-        {
-          "type": "heading",
-          "text": "A layered approach to violence prevention"
-        },
-        {
-          "type": "p",
-          "text": "Our approach to violence prevention combines model training, safeguards built into ChatGPT, and account enforcements. We train our models to set clear boundaries around harmful assistance. When a conversation moves in a concerning direction, additional safeguards can reinforce those boundaries by redirecting or ending the interaction. We can also take action on accounts that violate our Usage Policies. Where appropriate, we may refer imminent threats to law enforcement."
-        },
-        {
-          "type": "p",
-          "text": "Our Model Spec⁠(opens in a new window) explains how ChatGPT should respond to requests involving violence. We train our models to refuse help that may facilitate harm and, when someone expresses thoughts of harming others, to encourage safer next steps. In October, we outlined plans to broaden how our models use safety-relevant context from potential warning signs to guide more cautious responses in later conversations."
-        },
-        {
-          "type": "p",
-          "text": "We’ve also implemented additional safeguards for conversations related to mass attacks. ChatGPT can provide high-level, factual information about past attacks, but limits details about how attacks unfolded, which weapons were used, and how the scale of harm compares across attacks. For teens, ChatGPT also limits practical information about weapons and security systems that could help someone carry out violence, even when there’s no sign of violent intent. Teens can still turn to ChatGPT for help preventing violence, de-escalating a situation, finding support, or reaching out to a trusted adult."
-        },
-        {
-          "type": "heading",
-          "text": "How we’ll keep improving"
-        },
-        {
-          "type": "p",
-          "text": "No single technology can reliably predict who will harm someone or prevent every act of violence. Earlier support, clearer product boundaries, specialist review, and account enforcement each give us a different opportunity to help reduce risk. We’ll keep learning from those measures and from experts like Moonshot. As previously shared, we plan to publish our first Community Safety Report in early 2027. We’ll keep refining these safeguards as we learn what helps people change course and reach real-world support."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "Safety and AlignmentDec 3, 2026"
-        },
-        {
-          "type": "p",
-          "text": "ResearchNov 22, 2026"
-        }
-      ]
-    },
-    {
       "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
       "lab": "gemini",
       "source": "Google DeepMind Blog",
@@ -9189,219 +9647,6 @@
         {
           "type": "p",
           "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published_at": "2026-12-09T16:00:00Z",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "tags": [
-        "AI Adoption"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 8,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How Mazda and OpenAI are rethinking automotive design with Astra"
-        },
-        {
-          "type": "p",
-          "text": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda."
-        },
-        {
-          "type": "heading",
-          "text": "Inside Mazda’s design process"
-        },
-        {
-          "type": "p",
-          "text": "Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints."
-        },
-        {
-          "type": "p",
-          "text": "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit."
-        },
-        {
-          "type": "p",
-          "text": "We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force."
-        },
-        {
-          "type": "p",
-          "text": "Astra autonomously designs and meshes a crash can, then simulates an impact. It analyzes how the part crumples and uses what it learns to iterate on the design to absorb more energy."
-        },
-        {
-          "type": "p",
-          "text": "We applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper, a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle."
-        },
-        {
-          "type": "p",
-          "text": "We worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose."
-        },
-        {
-          "type": "p",
-          "text": "Astra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others."
-        },
-        {
-          "type": "quote",
-          "text": "“‘Does it have to look like that?’ Our designers often ask us when we find a shape that improves airflow. By exploring and simulating dozens of variations, Astra in Codex helps us understand which features matter for aerodynamics and where designers have room to explore. That’s why the value of Astra and collaborating with OpenAI goes beyond task automation and shortening development cycles: it is helping us bring together Mazda’s distinctive design and aerodynamic performance without treating either as a compromise.”"
-        },
-        {
-          "type": "p",
-          "text": "Mazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team."
-        },
-        {
-          "type": "p",
-          "text": "Astra reshapes the panel between the grille and the hood to help reduce airflow separation, a major contributor to drag, at the nose. After each simulation, Astra analyzes where the airflow loses energy to decide what to change next."
-        },
-        {
-          "type": "heading",
-          "text": "Optimizing designs with teams of agents"
-        },
-        {
-          "type": "p",
-          "text": "The challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend."
-        },
-        {
-          "type": "p",
-          "text": "Optimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions."
-        },
-        {
-          "type": "p",
-          "text": "We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car."
-        },
-        {
-          "type": "p",
-          "text": "Teams worked in parallel, with agents able to:"
-        },
-        {
-          "type": "p",
-          "text": "Explore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams."
-        },
-        {
-          "type": "p",
-          "text": "Evaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs."
-        },
-        {
-          "type": "p",
-          "text": "Share findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries."
-        },
-        {
-          "type": "p",
-          "text": "When one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design."
-        },
-        {
-          "type": "p",
-          "text": "As agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations."
-        },
-        {
-          "type": "p",
-          "text": "Teams of AI agents work together to explore aerodynamic changes to a Mazda CX-5. One team finds a favorable rear spoiler and corner change, and communicates it to other teams on a shared message board. Another team then combines it with a nose and wheel configuration it was working on."
-        },
-        {
-          "type": "heading",
-          "text": "Accelerating optimization with surrogates"
-        },
-        {
-          "type": "p",
-          "text": "With AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data."
-        },
-        {
-          "type": "p",
-          "text": "We used the open-source DrivAerML dataset (Ashton et al., 2024⁠(opens in a new window)) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:"
-        },
-        {
-          "type": "p",
-          "text": "Zero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples."
-        },
-        {
-          "type": "p",
-          "text": "Build a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars."
-        },
-        {
-          "type": "p",
-          "text": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA DoMINO⁠(opens in a new window) surrogate model trained on this dataset."
-        },
-        {
-          "type": "p",
-          "text": "Astra can predict the flow fields around vehicles directly, and it can leverage past simulation data to build state-of-the-art surrogate models."
-        },
-        {
-          "type": "p",
-          "text": "Using the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline."
-        },
-        {
-          "type": "p",
-          "text": "With access to a trained surrogate, Astra can rapidly optimize car geometry without being bottlenecked by simulation times. The accuracy and domain of validity of the surrogate become the bottleneck."
-        },
-        {
-          "type": "p",
-          "text": "Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs."
-        },
-        {
-          "type": "heading",
-          "text": "Turning workflows into training tasks"
-        },
-        {
-          "type": "p",
-          "text": "Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model."
-        },
-        {
-          "type": "p",
-          "text": "We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models."
-        },
-        {
-          "type": "heading",
-          "text": "Looking ahead"
-        },
-        {
-          "type": "p",
-          "text": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works."
-        },
-        {
-          "type": "p",
-          "text": "As our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models."
-        },
-        {
-          "type": "quote",
-          "text": "“At Mazda, we’re always looking for ways to build better cars for our customers, testing even the smallest changes to a part’s shape to improve performance. Even a single component has countless design possibilities, and when you put all those components together into a car, there are far more combinations than we could ever test. Working with AI agents can open up a much wider range of designs for us to explore and ultimately help us deliver cars with a level of performance we couldn’t have achieved before. As an engineer, I find that prospect thrilling.”"
-        },
-        {
-          "type": "heading",
-          "text": "Footnotes"
-        },
-        {
-          "type": "p",
-          "text": "This offering is not approved or endorsed by OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com, and owner of the OPENFOAM® and OpenCFD® trade marks. OPENFOAM® is a registered trade mark of OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com."
-        },
-        {
-          "type": "p",
-          "text": "Mazda materials in this article are used with the consent of Mazda Motor Corporation. Any republication of these materials elsewhere or use for other purposes is strictly prohibited."
-        },
-        {
-          "type": "heading",
-          "text": "Authors"
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        },
-        {
-          "type": "p",
-          "text": "AI AdoptionOct 22, 2026"
-        },
-        {
-          "type": "p",
-          "text": "AI AdoptionSep 1, 2026"
-        },
-        {
-          "type": "p",
-          "text": "AI AdoptionAug 25, 2026"
         }
       ]
     },
@@ -10100,187 +10345,6 @@
         {
           "type": "p",
           "text": "Review language and market availability, and try it out at flow.google.com."
-        }
-      ]
-    },
-    {
-      "id": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "lab": "anthropic",
-      "source": "Anthropic Research",
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "published_at": "2026-12-08T00:00:00Z",
-      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "tags": [
-        "Research"
-      ],
-      "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
-      "author": "Anthropic",
-      "read_minutes": 9,
-      "blocks": [
-        {
-          "type": "quote",
-          "text": "Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet. Below, he describes how he found one."
-        },
-        {
-          "type": "p",
-          "text": "Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare."
-        },
-        {
-          "type": "p",
-          "text": "In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies."
-        },
-        {
-          "type": "p",
-          "text": "With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4"
-        },
-        {
-          "type": "p",
-          "text": "Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate."
-        },
-        {
-          "type": "heading",
-          "text": "Two searches in parallel"
-        },
-        {
-          "type": "p",
-          "text": "In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths."
-        },
-        {
-          "type": "p",
-          "text": "Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring."
-        },
-        {
-          "type": "p",
-          "text": "When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:"
-        },
-        {
-          "type": "quote",
-          "text": "Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8"
-        },
-        {
-          "type": "quote",
-          "text": "This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this."
-        },
-        {
-          "type": "quote",
-          "text": "I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106"
-        },
-        {
-          "type": "p",
-          "text": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates."
-        },
-        {
-          "type": "heading",
-          "text": "How Claude searched"
-        },
-        {
-          "type": "p",
-          "text": "After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images."
-        },
-        {
-          "type": "p",
-          "text": "From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths."
-        },
-        {
-          "type": "p",
-          "text": "The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014."
-        },
-        {
-          "type": "p",
-          "text": "Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries."
-        },
-        {
-          "type": "p",
-          "text": "From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto."
-        },
-        {
-          "type": "heading",
-          "text": "One paper, two independent discoveries"
-        },
-        {
-          "type": "p",
-          "text": "On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!"
-        },
-        {
-          "type": "p",
-          "text": "Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search."
-        },
-        {
-          "type": "p",
-          "text": "When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author."
-        },
-        {
-          "type": "heading",
-          "text": "What else is in the archives?"
-        },
-        {
-          "type": "p",
-          "text": "My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate."
-        },
-        {
-          "type": "p",
-          "text": "In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago."
-        },
-        {
-          "type": "p",
-          "text": "It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives."
-        },
-        {
-          "type": "heading",
-          "text": "Footnotes"
-        },
-        {
-          "type": "p",
-          "text": "01The animation uses three Pan-STARRS1 exposures taken on December 3, 2014. The Pluto image is by NASA and the Hygiea image is by ESO."
-        },
-        {
-          "type": "p",
-          "text": "02NASA’s account of the discovery of Eris"
-        },
-        {
-          "type": "p",
-          "text": "03The five are Ceres, Pluto, Haumea, Makemake, and Eris. The four are Gonggong, Quaoar, Sedna, and Orcus. Candidate counts follow Mike Brown’s tally of November 2026."
-        },
-        {
-          "type": "p",
-          "text": "04Absolute magnitude brighter than four, counted by designation year from the list of possible dwarf planets."
-        },
-        {
-          "type": "p",
-          "text": "05Brown et al.’s survey of the outer solar system"
-        },
-        {
-          "type": "p",
-          "text": "06Pan-STARRS data-release announcement"
-        },
-        {
-          "type": "p",
-          "text": "07Rubin Solar System team’s announcement"
-        },
-        {
-          "type": "p",
-          "text": "08H is brightness at a standard distance, and smaller means brighter. H = 4.5 corresponds to about 500 kilometers, roughly where an icy body becomes a likely dwarf planet."
-        },
-        {
-          "type": "p",
-          "text": "09We estimate about 700 kilometers for an albedo of 0.11. The MIT team quotes about 910 kilometers for 0.08."
-        },
-        {
-          "type": "p",
-          "text": "10Holman et al., 2026"
-        },
-        {
-          "type": "heading",
-          "text": "Acknowledgments"
-        },
-        {
-          "type": "heading",
-          "text": "Contributors"
-        },
-        {
-          "type": "p",
-          "text": "Thanks to Jo Bovy for the helpful advice and discussions. This search was possible because the teams behind TESS, Pan-STARRS1, the Zwicky Transient Facility, Subaru’s Hyper Suprime-Cam, and the Isaac Newton Telescope’s Galactic Plane Surveys made their observations public. I used MAST and NASA/IPAC’s Infrared Science Archive to search the TESS, Pan-STARRS1, and ZTF data. The Canadian Astronomy Data Centre helped me find the Subaru and Isaac Newton Telescope observations, which I accessed through the HSC Legacy Archive and IGAPS.I would also like to thank Caitlin Love, Xander Balwit, Brice Menard, and Siddharth Mishra-Sharma for editorial assistance on the piece."
         }
       ]
     },
