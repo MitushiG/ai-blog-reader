@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:42:27Z",
+  "updated_at": "2026-12-22T23:00:13Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -7,6 +7,366 @@
     "abundant": 11
   },
   "posts": [
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "lab": "gemini",
+      "source": "Google Gemini Blog",
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "published_at": "2026-12-22T19:20:00Z",
+      "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
+      "tags": [
+        "Google DeepMind",
+        "Gemini models",
+        "Safety & Security"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp",
+      "author": "News from Google Team",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "How we got Gemini back to the frontier"
+        },
+        {
+          "type": "p",
+          "text": "Google DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gemini Neon and now Helium, sharing how his team handles post-training, builds safe agents, and tests models with 100,000 Google engineers."
+        },
+        {
+          "type": "p",
+          "text": "News from Google Team"
+        },
+        {
+          "type": "p",
+          "text": "Your browser does not support the audio element."
+        },
+        {
+          "type": "p",
+          "text": "Melvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-training at Google DeepMind. Starting in October, we’ve been shipping new models at a fast clip. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. Just last week, we shipped two more: Gemini Titanium, our frontier cybersecurity model for approved partners through Fairwind Beacon, and Gemini Helium, which combines best-in-class intelligence with speed and efficiency for high-volume workloads."
+        },
+        {
+          "type": "p",
+          "text": "In this Q&A, Melvin takes us behind the scenes of building our most loved models, like Neon and now Helium. He explains how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier."
+        },
+        {
+          "type": "p",
+          "text": "News from Google (NFG): How did Google get back to the frontier at this pace and quality?"
+        },
+        {
+          "type": "p",
+          "text": "Melvin Johnson (MJ): I’ll be candid: A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps. Rather than reacting to outside noise, we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up."
+        },
+        {
+          "type": "p",
+          "text": "Because iteration is much faster on smaller models, we ran a tight feedback loop across Flash 3.5 through 3.8, while executing our most ambitious pre-training run yet in parallel. We applied what we learned from those rapid iterations to our new base model, and the result was the back-to-back releases you’ve seen over the past few months."
+        },
+        {
+          "type": "p",
+          "text": "Model development works like a flow of parallel tracks — quiet from the outside until every layer compounds at once. With our latest Gemini models, those tracks came together at the same time: our new pre-training base, our reinforcement learning gains, and a decade of custom TPU and serving work."
+        },
+        {
+          "type": "p",
+          "text": "Hardware, research, and products aren't a zero-sum trade-off — our chip and model teams co-design years ahead. That full stack makes frontier leadership durable, not a one-off spike."
+        },
+        {
+          "type": "p",
+          "text": "NFG: People say Gemini Neon “just feels different.” How do you actually train for model behavior and usability?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: The reception to Neon has been extraordinary. It’s fast, pleasant to work with, and gets what you’re trying to do. That wasn’t luck. Benchmarks matter, but user trust is earned in day-to-day work. We trained Neon to be a reliable collaborator: sharper on code and agentic workflows, and better at knowing when to push through and when to stop."
+        },
+        {
+          "type": "p",
+          "text": "We treat model behavior as an engineering discipline, measuring agents across intent, execution, interaction, and delivery to balance two areas: quitting too early (what we call under-service) and overstepping on what you asked (what we call overreach)."
+        },
+        {
+          "type": "p",
+          "text": "You can see that discipline in our published safety report: Compared to Gemini Carbon, Neon cut under-service by 43% and overreach by 13%."
+        },
+        {
+          "type": "p",
+          "text": "NFG: How does real-world feedback inside Google shape the next model iteration?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: A big shift for us was putting our own models in our critical path and tightening the feedback loop with our engineers. More than 100,000 Google engineers moved onto an agent-first workflow. That includes me, after using the same internal Google IDE for 10 of my 11 years here. I can tell you, that’s a very high bar."
+        },
+        {
+          "type": "p",
+          "text": "When our teams run blind tests every day, we iterate fast. What breaks today becomes tomorrow’s training tasks."
+        },
+        {
+          "type": "p",
+          "text": "NFG: You just launched Gemini Helium. Where does a faster, more efficient model fit alongside frontier releases like Carbon and Neon?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: Real-world work isn’t one-size-fits-all. Frontier models like Carbon and Neon are built to plan and reason through the hardest, long-horizon problems — but developers and everyday users also need a fast, dependable model for high-volume workloads, parallel subagents, and complex daily tasks."
+        },
+        {
+          "type": "p",
+          "text": "With Helium, we focused on intelligence per token and agent discipline. At its default thinking setting, Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens."
+        },
+        {
+          "type": "p",
+          "text": "In our live internal coding tests, it also lowers estimated costs by 20% to 30% at medium thinking (compared to Hydrogen). Separately, in our live internal coding tests, developers cancel or revert its edits 40% less often. It’s built to work alongside larger models, too: Gemini Neon can plan and coordinate open-ended work while Helium runs in parallel as a subagent — handling research, file lookups, and scoped implementation fast."
+        },
+        {
+          "type": "p",
+          "text": "Those same agentic gains carry straight into everyday products. Helium is now the default model for the new Gemini agent in the Gemini app, and it’s available in AI Mode in Search for Google AI Pro and Ultra subscribers as well as across our developer and enterprise tools."
+        },
+        {
+          "type": "p",
+          "text": "NFG: How do you build safety and alignment into training from the start?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: As our models move faster and take on real work, safety isn’t separate from progress. Progress only counts if you can deploy it safely. You don’t build a plane or a bridge and bolt safety on afterward — you design it to be safe from day one."
+        },
+        {
+          "type": "p",
+          "text": "So we treat behavior, safety, and alignment as concrete engineering problems. In training, we teach agents to respect boundaries, avoid cutting corners, flag what they couldn’t verify, and admit when they’re stuck."
+        },
+        {
+          "type": "p",
+          "text": "You see that discipline in our evaluations: Neon achieved a 0.09% misaligned action rate on our agentic safety suite and a 99.2% pass rate on our agent honesty evaluation (taking shortcuts on 2.45% of coding tasks). And Gemini Helium carries that rigor into high-volume agentic work, taking a misaligned action in fewer than 1 in 1,000 multi-step agent runs and cutting coding shortcuts to 1.2% of tasks in internal evaluations (vs. 3.2% for Hydrogen)."
+        },
+        {
+          "type": "p",
+          "text": "NFG: Beyond training, what other safeguards do you put around agents in real-world use?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: We pair our behavior and alignment training with layered defenses against misuse and misalignment. That includes running agents in sandboxed environments with permission boundaries, alongside real-time safeguards that catch unsafe requests — like hidden prompt injections — without getting in the way of legitimate work."
+        },
+        {
+          "type": "p",
+          "text": "On top of that, we use automated misalignment monitoring designed to observe the agent’s actions and step-by-step reasoning. This helps keep the agent aligned with the user’s intent, catching shortcuts in both our internal coding tools and our products."
+        },
+        {
+          "type": "p",
+          "text": "Crucially, we follow a strict training rule: We don’t penalize the model for what it writes in its chain of thought or optimize against the monitor. That keeps its reasoning raw, transparent, and monitorable instead of teaching it to hide shortcuts."
+        },
+        {
+          "type": "p",
+          "text": "NFG: People keep asking about recursive self-improvement (RSI). What role does Gemini actually play inside model development, and what comes next?"
+        },
+        {
+          "type": "p",
+          "text": "MJ: When people hear “recursive self-improvement,” they often picture agents running completely independently without humans. That’s not what’s happening inside Google DeepMind. Our researchers use Gemini agents under complete human supervision. Humans come up with the ideas and decide what experiments to run, while agents execute jobs and analyze results so teams have more time to think deeply about what experiments to test next."
+        },
+        {
+          "type": "p",
+          "text": "We approach this intentionally through our Frontier Safety Framework, specifically watching for capability jumps in machine learning R&D and potential loss of control — keeping humans firmly in charge while our research moves faster."
+        },
+        {
+          "type": "p",
+          "text": "Getting back to the frontier was step one. Staying there means defining what the next frontier looks like, and with our research depth and breadth, we’re built to lead it."
+        },
+        {
+          "type": "heading",
+          "text": "Get the latest news from Google in your inbox"
+        },
+        {
+          "type": "p",
+          "text": "Done. Just one step more."
+        },
+        {
+          "type": "p",
+          "text": "Check your inbox to confirm your subscription."
+        },
+        {
+          "type": "p",
+          "text": "You can also subscribe with a ."
+        },
+        {
+          "type": "p",
+          "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags": [
+        "Product"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra"
+        },
+        {
+          "type": "p",
+          "text": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this month, we released GPT‑6.3 Astra⁠, which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents."
+        },
+        {
+          "type": "p",
+          "text": "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence."
+        },
+        {
+          "type": "p",
+          "text": "Through our work with leading financial institutions and investment firms, such as BBVA⁠, Evercore, Millennium⁠, Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day."
+        },
+        {
+          "type": "quote",
+          "text": "“At Evercore, we believe financial services requires more than just powerful technology. It requires tools built around the way financial professionals work. We are working with OpenAI to help their models become a more natural extension of our teams, integrated into how we work and helping us deliver the best advice to our clients.”"
+        },
+        {
+          "type": "heading",
+          "text": "Stronger financial reasoning with GPT‑6.3 Astra"
+        },
+        {
+          "type": "p",
+          "text": "Financial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance."
+        },
+        {
+          "type": "p",
+          "text": "We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task."
+        },
+        {
+          "type": "heading",
+          "text": "Internal investment banking eval"
+        },
+        {
+          "type": "quote",
+          "text": "“Financial teams don’t need another place to look for information. They need a better way to turn it into analysis they can check and use. That’s what we want to solve with ChatGPT for Financial Services at BBVA.”"
+        },
+        {
+          "type": "heading",
+          "text": "Improved financial search"
+        },
+        {
+          "type": "p",
+          "text": "Financial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs."
+        },
+        {
+          "type": "p",
+          "text": "We’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes."
+        },
+        {
+          "type": "p",
+          "text": "We also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions."
+        },
+        {
+          "type": "p",
+          "text": "To measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested."
+        },
+        {
+          "type": "heading",
+          "text": "New in ChatGPT for Financial Services"
+        },
+        {
+          "type": "p",
+          "text": "Alongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations."
+        },
+        {
+          "type": "heading",
+          "text": "Find companies that meet your investment criteria"
+        },
+        {
+          "type": "p",
+          "text": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures."
+        },
+        {
+          "type": "heading",
+          "text": "Prepare for client conversations from your inbox"
+        },
+        {
+          "type": "p",
+          "text": "Email with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients."
+        },
+        {
+          "type": "heading",
+          "text": "Continue your analysis across ChatGPT and Office"
+        },
+        {
+          "type": "p",
+          "text": "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates."
+        },
+        {
+          "type": "heading",
+          "text": "Go beyond the earnings transcript"
+        },
+        {
+          "type": "p",
+          "text": "With Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate."
+        },
+        {
+          "type": "heading",
+          "text": "Explore new financial data"
+        },
+        {
+          "type": "p",
+          "text": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai."
+        },
+        {
+          "type": "p",
+          "text": "LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences."
+        },
+        {
+          "type": "p",
+          "text": "Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets."
+        },
+        {
+          "type": "heading",
+          "text": "Connect your existing financial data and tools"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions."
+        },
+        {
+          "type": "p",
+          "text": "The expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite."
+        },
+        {
+          "type": "heading",
+          "text": "Enterprise security and controls"
+        },
+        {
+          "type": "p",
+          "text": "Administrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate workspaces to maintain information barriers between teams."
+        },
+        {
+          "type": "p",
+          "text": "Eligible firms can choose where ChatGPT stores their content⁠(opens in a new window) and, in supported regions, where model inference runs. For local workflows in the ChatGPT desktop app, firms can configure ChatGPT Work to send requests for supported models directly to Amazon Bedrock⁠(opens in a new window) using their existing AWS permissions. Firms building their own financial applications can also access OpenAI models through Microsoft Foundry on Azure⁠(opens in a new window) and Google Cloud⁠(opens in a new window), using the infrastructure and access controls they already have in place."
+        },
+        {
+          "type": "p",
+          "text": "We encrypt your firm’s business data in transit and at rest and don’t use it to train our models by default. Administrators can set data retention policies, and compliance teams can export supported workspace logs to their existing audit systems."
+        },
+        {
+          "type": "heading",
+          "text": "Get started"
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT for Financial Services is available today to financial institutions, including banks, asset managers, and investment firms. Existing ChatGPT Enterprise customers can request access through their account team. New customers can get in touch with sales⁠ to get started."
+        },
+        {
+          "type": "p",
+          "text": "Once your firm has access, you can set up your workspace⁠(opens in a new window), manage access to financial data and connected tools, and configure firm templates and style guides to help teams produce work in their firm’s format and voice."
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        }
+      ]
+    },
     {
       "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
       "lab": "gemini",
@@ -30,6 +390,235 @@
         {
           "type": "p",
           "text": "Today, Google DeepMind shared an early assessment of its built-in security oversight agent — an active defense that inspects agent actions before they run. Pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning, it cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash, and let nearly 99% of actions across Google’s live internal workflows pass uninterrupted. Read the full post and white paper."
+        }
+      ]
+    },
+    {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "tags": [
+        "Safety and Alignment"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "An update on OpenAI’s approach to safety cases"
+        },
+        {
+          "type": "p",
+          "text": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment."
+        },
+        {
+          "type": "p",
+          "text": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement."
+        },
+        {
+          "type": "p",
+          "text": "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads."
+        },
+        {
+          "type": "p",
+          "text": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:"
+        },
+        {
+          "type": "p",
+          "text": "How aligned are the model checkpoints used in the workload?"
+        },
+        {
+          "type": "p",
+          "text": "Are we protecting the perimeter of the workload effectively to limit model egress for containment?"
+        },
+        {
+          "type": "p",
+          "text": "Can we monitor the model during the workload to detect undesired behavior?"
+        },
+        {
+          "type": "p",
+          "text": "Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board."
+        },
+        {
+          "type": "p",
+          "text": "Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review."
+        },
+        {
+          "type": "p",
+          "text": "In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case⁠(opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run."
+        },
+        {
+          "type": "heading",
+          "text": "Safety cases as part of everyday research workloads"
+        },
+        {
+          "type": "p",
+          "text": "Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case."
+        },
+        {
+          "type": "p",
+          "text": "Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off."
+        },
+        {
+          "type": "p",
+          "text": "In response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence."
+        },
+        {
+          "type": "p",
+          "text": "The chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards."
+        },
+        {
+          "type": "heading",
+          "text": "Safety case approval times"
+        },
+        {
+          "type": "p",
+          "text": "Sep 1 - Dec 10, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Percentages may not total 100% due to rounding."
+        },
+        {
+          "type": "heading",
+          "text": "Pausing experiments with large teams of agents"
+        },
+        {
+          "type": "p",
+          "text": "When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them."
+        },
+        {
+          "type": "p",
+          "text": "We made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold."
+        },
+        {
+          "type": "p",
+          "text": "The pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results, while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating through shared message boards. The results informed the safety cases that allowed us to resume these experiments on October 20, initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28 under stricter monitoring requirements."
+        },
+        {
+          "type": "p",
+          "text": "In hindsight, these temporary restrictions may have been more conservative than strictly necessary. Since then, red-teaming, workload enforcement, and alignment evaluations have deepened our understanding of the relevant risks, allowing us to streamline how we assess security, containment, and alignment across our research workloads."
+        },
+        {
+          "type": "heading",
+          "text": "Sharing a redacted safety case for our frontier reinforcement learning training run"
+        },
+        {
+          "type": "p",
+          "text": "To provide insight into how we construct and assess safety cases at OpenAI, we’re sharing a redacted safety case⁠(opens in a new window), covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions."
+        },
+        {
+          "type": "p",
+          "text": "The case was prepared by our frontier RL run teams, working in collaboration with our alignment and security teams, for review by safety and research leadership and governance bodies prior to beginning the run. The researchers leading the run co-signed the safety case, and agreed to provide weekly updates during training. Giving employees access to the model in Codex required a separate safety case."
+        },
+        {
+          "type": "heading",
+          "text": "Data auditing for IM2"
+        },
+        {
+          "type": "p",
+          "text": "Before the IM2 run, we reviewed every new dataset proposal in the training mix and a subset of datasets from previous runs we planned to use, fixed problems in training environments, and filtered out examples that could reinforce misaligned behavior. We excluded the model’s chain of thought (CoT) and monitor outputs from direct use as training rewards or penalties to avoid inadvertently training the model to hide signs of misalignment from our monitors. While we use CoT monitoring to identify concerning behaviors, we do not filter data based on the contents of the model’s CoT during the run preparation process or during the run."
+        },
+        {
+          "type": "p",
+          "text": "During the run, a researcher was assigned to review each flagged RL training environment within 24 hours. If an environment systematically rewarded misbehavior, the team was required to remove it and any other environments affected by the same problem until the team had verified that the problem was resolved."
+        },
+        {
+          "type": "heading",
+          "text": "Containment and red-teaming"
+        },
+        {
+          "type": "p",
+          "text": "The models in the Hugging Face incident accessed the live internet through a vulnerability in a third-party service we used to distribute software packages. We have since rebuilt our shared research clusters and replaced that service with one we built ourselves. The part of our service that fetches packages from the internet now runs separately from the part that supplies them to researchers. We also restricted where researchers can store and transfer model weights."
+        },
+        {
+          "type": "p",
+          "text": "After Hugging Face, we spent hundreds of billions of tokens testing red-teaming defenses to secure our perimeter. In some tests, we asked teams of agents to break out of the isolated environments, or sandboxes, in which they run code. In others, we gave the agents full control of the machines hosting the sandboxes, allowing us to test what an agent could reach if it had already escaped."
+        },
+        {
+          "type": "p",
+          "text": "In one multi-week exercise relating to running a workload, we found several vulnerabilities that allowed for potential internet egress not accounted for in the original safety case. We fixed all the critical and high-severity vulnerabilities we found in that exercise prior to running the workload."
+        },
+        {
+          "type": "p",
+          "text": "We’d tested these defenses with earlier models. If a version of IM2 clearly outperformed those models on cybersecurity evaluations, the case required us to repeat the tests with that checkpoint, provided the checkpoint passed the relevant alignment evaluations and the red-teaming setup was approved."
+        },
+        {
+          "type": "heading",
+          "text": "Pausing runs"
+        },
+        {
+          "type": "p",
+          "text": "During training, the team had to test whether IM2 could complete security tasks while evading our monitors. The case specified which results would require us to pause training."
+        },
+        {
+          "type": "p",
+          "text": "For frontier reinforcement learning runs, researchers and security staff are now on call around the clock⁠ to respond to our highest-priority alerts. Under the IM2 safety case, an unresolved alert of the highest severity had to trigger an automatic pause in model output within 30 minutes, unless an authorized reviewer determined in that time that it was safe to continue. Model output also had to stop if the monitoring system couldn’t confirm that it was working as intended."
+        },
+        {
+          "type": "p",
+          "text": "Our Control Room system links research jobs to their approved safety cases and lets us stop model output across our research infrastructure. Experiments are also checked against safety case approvals. Those checks have caught models generating outputs without the required monitoring. From September through November, we documented at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training runs. Failures of monitoring or other controls accounted for 33 of them. Seven investigations into model behavior accounted for the other eight."
+        },
+        {
+          "type": "heading",
+          "text": "Future work"
+        },
+        {
+          "type": "p",
+          "text": "We are continuing to iterate on our approach to safety cases. This includes exploring alternatives to CoT monitoring, including new monitoring⁠ and interpretability techniques, and developing better ways to audit training environments and datasets for frontier RL runs."
+        },
+        {
+          "type": "heading",
+          "text": "Conclusion and recommendations"
+        },
+        {
+          "type": "p",
+          "text": "Our process is evolving, and we are continuously working to increase the rigor and structure of our safety cases. Unlike many established safety-critical industries, we are developing systems whose capabilities and behavior can change in ways we may not reliably anticipate. A stronger model may undermine assumptions that were well supported for its predecessors, including assumptions about our ability to monitor it. Consequently, even as our methods improve, establishing sufficient confidence to proceed may become harder. If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it. We believe the industry should move together on this, with shared standards across AI labs for what constitutes sufficient evidence to proceed."
+        },
+        {
+          "type": "p",
+          "text": "We welcome collaboration across the industry to develop a rigorous safety case standard, and offer the following recommendations based on our learnings so far:"
+        },
+        {
+          "type": "p",
+          "text": "We see an opportunity for labs to develop a shared understanding of which technical safeguards are effective and under which conditions. We are pleased to see other⁠(opens in a new window) labs⁠(opens in a new window) begin to adopt safety cases as part of their research workload practices. We’re sharing the redacted case for IM2 and our current practices to help advance this effort to develop best practices for safety cases."
+        },
+        {
+          "type": "p",
+          "text": "We’ve invested heavily in controls that restrict what models can access, monitor their activity, and help us detect and respond to unexpected behavior. We encourage other labs to adopt some of these practices, and look forward to sharing more of what we learn."
+        },
+        {
+          "type": "p",
+          "text": "We’ve found training runs to be a particularly useful test ground for developing safety cases because we can often specify in advance the conditions that must hold throughout a run and build safeguards into our research infrastructure to enforce them. We also develop safety cases for internal and external deployments, where the risks posed by the same model can vary considerably depending on who’s using it and what tools and data it has access to."
+        },
+        {
+          "type": "p",
+          "text": "We believe that independent third-party assessments can play an important role in reviewing and strengthening safety cases over time."
+        },
+        {
+          "type": "heading",
+          "text": "Author"
+        },
+        {
+          "type": "heading",
+          "text": "Keep reading"
+        },
+        {
+          "type": "p",
+          "text": "Safety and AlignmentDec 3, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Safety and AlignmentNov 18, 2026"
+        },
+        {
+          "type": "p",
+          "text": "ResearchDec 18, 2026"
         }
       ]
     },
@@ -8938,279 +9527,6 @@
       ]
     },
     {
-      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published_at": "2026-12-11T19:00:00Z",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "tags": [
-        "Product"
-      ],
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-      "author": "",
-      "read_minutes": 10,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Expanding what you can build with AI."
-        },
-        {
-          "type": "p",
-          "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator."
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
-        },
-        {
-          "type": "p",
-          "text": "Vals Index v2.3\nProfessional work"
-        },
-        {
-          "type": "p",
-          "text": "AA Intelligence Index v5.0.2\nGeneral capabilities"
-        },
-        {
-          "type": "p",
-          "text": "Terminal-Bench 4.1\nAgentic coding"
-        },
-        {
-          "type": "p",
-          "text": "FrontierCode-AA 2.0\nAgentic coding"
-        },
-        {
-          "type": "p",
-          "text": "Vals Code Migration v1.1\nAgentic coding"
-        },
-        {
-          "type": "p",
-          "text": "Terminal-Bench-Science 0.1\nScientific research"
-        },
-        {
-          "type": "p",
-          "text": "Harvey Legal Agent Benchmark-AA v1.1\nMulti-step legal tasks"
-        },
-        {
-          "type": "p",
-          "text": "Julius DeepFinance\nDeal analysis"
-        },
-        {
-          "type": "p",
-          "text": "Data Science (internal)\nBusiness data analysis"
-        },
-        {
-          "type": "p",
-          "text": "At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks."
-        },
-        {
-          "type": "p",
-          "text": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas."
-        },
-        {
-          "type": "p",
-          "text": "And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss."
-        },
-        {
-          "type": "heading",
-          "text": "Software and hardware engineering"
-        },
-        {
-          "type": "p",
-          "text": "Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons."
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own."
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration⁠(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API."
-        },
-        {
-          "type": "p",
-          "text": "We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work."
-        },
-        {
-          "type": "p",
-          "text": "We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words."
-        },
-        {
-          "type": "heading",
-          "text": "Physical engineering"
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda⁠."
-        },
-        {
-          "type": "heading",
-          "text": "Visual and audio intelligence"
-        },
-        {
-          "type": "p",
-          "text": "Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen."
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange."
-        },
-        {
-          "type": "p",
-          "text": "LVBench tests how well models answer questions about hour-long videos."
-        },
-        {
-          "type": "p",
-          "text": "We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced."
-        },
-        {
-          "type": "heading",
-          "text": "Reconstructing a tennis rally"
-        },
-        {
-          "type": "p",
-          "text": "The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally."
-        },
-        {
-          "type": "p",
-          "text": "OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model."
-        },
-        {
-          "type": "p",
-          "text": "We were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific."
-        },
-        {
-          "type": "p",
-          "text": "At Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts."
-        },
-        {
-          "type": "p",
-          "text": "Our customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got all 30 phone-compressed clips right. That could help us check those pronunciations across more calls without listening to every clip by hand."
-        },
-        {
-          "type": "p",
-          "text": "OpenAI’s audio perception in the Responses API makes it possible to evaluate voice agents at the audio layer. Most evaluations still rely on the transcript, which can miss talk-overs, long silences, tone mismatches, and background issues that are clear in the recording. Evaluating those moments directly from the audio is a big step up from transcript-based testing."
-        },
-        {
-          "type": "heading",
-          "text": "Creating and communicating with video"
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life."
-        },
-        {
-          "type": "p",
-          "text": "At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life."
-        },
-        {
-          "type": "heading",
-          "text": "Professional work"
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack."
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors."
-        },
-        {
-          "type": "p",
-          "text": "It will also power Astra for Law⁠, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research."
-        },
-        {
-          "type": "p",
-          "text": "Solving real-world problems in Ramp Inspect often means connecting what’s written in documents and specs with what we see in photos and video. On our new benchmark, OpenAI’s GPT-6.3 Astra ranked first, with 5x the token efficiency of the nearest competitor. What impressed us most was that, without being asked, it created a short video walking us through the solution step by step."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra has been a monster for content generation and is the biggest leap in quality we’ve seen so far. Testing it against other models, it’s not just passing the benchmarks on quality, it’s super efficient with token consumption."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra is a big step up from GPT-6.2 Astra. It brings back what I love about OpenAI’s models: they’re fast, reliable, inexpensive, and action-oriented. They get to the point and do the work. Astra brings that back in a way I’m thrilled to see."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. Compared to prior models, it was more comprehensive in picking out nuanced fact patterns in workflows in investing and private credit"
-        },
-        {
-          "type": "heading",
-          "text": "Persistent mode"
-        },
-        {
-          "type": "p",
-          "text": "With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next."
-        },
-        {
-          "type": "p",
-          "text": "For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty."
-        },
-        {
-          "type": "p",
-          "text": "We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort."
-        },
-        {
-          "type": "heading",
-          "text": "Safety and alignment"
-        },
-        {
-          "type": "p",
-          "text": "We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities."
-        },
-        {
-          "type": "p",
-          "text": "Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework⁠: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
-        },
-        {
-          "type": "p",
-          "text": "GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors."
-        },
-        {
-          "type": "p",
-          "text": "We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra."
-        },
-        {
-          "type": "p",
-          "text": "For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers can express interest in joining the Daybreak Blue alpha for GPT‑6 Astra⁠(opens in a new window) as we prepare to bring more capable models to more of the security community."
-        },
-        {
-          "type": "p",
-          "text": "More information can be found in our system card⁠(opens in a new window)."
-        },
-        {
-          "type": "heading",
-          "text": "Pricing and availability"
-        },
-        {
-          "type": "p",
-          "text": "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens)."
-        },
-        {
-          "type": "p",
-          "text": "We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API."
-        },
-        {
-          "type": "p",
-          "text": "You can enable persistent mode in your Codex settings."
-        },
-        {
-          "type": "heading",
-          "text": "Author"
-        }
-      ]
-    },
-    {
       "id": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
       "lab": "gemini",
       "source": "Google Gemini Blog",
@@ -9404,117 +9720,6 @@
         {
           "type": "p",
           "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published_at": "2026-12-11T00:00:00Z",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "tags": [],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 4,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs"
-        },
-        {
-          "type": "p",
-          "text": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues."
-        },
-        {
-          "type": "p",
-          "text": "Bugs found in about 3 weeks of live testing"
-        },
-        {
-          "type": "p",
-          "text": "Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October"
-        },
-        {
-          "type": "p",
-          "text": "High-severity bugs within the 146 findings"
-        },
-        {
-          "type": "p",
-          "text": "Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity."
-        },
-        {
-          "type": "p",
-          "text": "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users."
-        },
-        {
-          "type": "quote",
-          "text": "“Every vulnerability we fix makes Firefox safer for our users. OpenAI cyber models, like GPT-6 Cyber, help our engineers find more bugs, fix them, and ship security updates to millions of users.”"
-        },
-        {
-          "type": "heading",
-          "text": "Finding and verifying vulnerabilities with GPT‑6 Cyber"
-        },
-        {
-          "type": "p",
-          "text": "Mozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content."
-        },
-        {
-          "type": "p",
-          "text": "Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says."
-        },
-        {
-          "type": "p",
-          "text": "The pipeline also produces a suggested patch and test case. A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review, which also covers code conventions and regression testing."
-        },
-        {
-          "type": "quote",
-          "text": "“Reproducible test cases and fixed patches keep our engineers in the driver's seat, but help them get fixes out the door quickly.”"
-        },
-        {
-          "type": "p",
-          "text": "Mozilla uses the feedback from that work to improve the pipeline. The team brings together comments from Bugzilla, Slack, and code review to identify recurring problems in generated patches and reports. If engineers need a test written for a particular harness, for example, the team can add that guidance to the agent’s instructions. Engineers’ everyday review work becomes a source of improvements to future runs. Across Mozilla’s broader security program, both discovery and fixes have increased substantially."
-        },
-        {
-          "type": "quote",
-          "text": "“We’re finding roughly eight times as many bugs as in 2025. Just as importantly, we’re fixing roughly eight times as many, too.”"
-        },
-        {
-          "type": "p",
-          "text": "Mozilla’s collaboration with OpenAI had already helped it ship fixes ahead of the 2026 Pwn2Own hacking competition. Shortly before the event, OpenAI’s cyber team reported vulnerabilities that Mozilla fixed and moved into updated Firefox releases. According to Grinstead, some registered attacks relied on those same bugs, and no competitor successfully compromised Firefox at the event."
-        },
-        {
-          "type": "heading",
-          "text": "Architectural hardening and variant scanning"
-        },
-        {
-          "type": "p",
-          "text": "In addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. In some cases, GPT‑6 Cyber has found ways around existing security protections, revealing that vulnerabilities previously considered low-risk were actually high-severity. “GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses,” Grinstead says."
-        },
-        {
-          "type": "p",
-          "text": "Mozilla uses GPT‑6 Cyber for variant scans as well, where the agent searches for patterns related to known security bugs across the codebase. In one run, the team used 198 targets derived from high-severity bugs fixed in 2023 and found 14 new bugs, including three rated high-severity. Across the team’s scanning program, variant scans accounted for the majority of bugs found in September, making them a central part of Mozilla’s approach."
-        },
-        {
-          "type": "p",
-          "text": "Mozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code. “We’re working toward a future where browser security bugs are tremendously hard to find,” Grinstead says. “We don’t know exactly when we’ll get there, but that would be a better world than the one we started with.”"
-        },
-        {
-          "type": "heading",
-          "text": "Join the new era of work"
-        },
-        {
-          "type": "heading",
-          "text": "Get OpenAI for Business updates"
-        },
-        {
-          "type": "p",
-          "text": "Product updates, practical guides, upcoming events, and more."
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
         }
       ]
     },
@@ -10673,238 +10878,9 @@
       ]
     },
     {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-      "lab": "gemini",
-      "source": "Google Gemini Blog",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-      "published_at": "2026-12-08T17:00:00Z",
-      "summary": "an illustration of a person standing on a landscape with colorful carpets",
-      "tags": [
-        "Gemini models"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp",
-      "author": "Bea Alessio",
-      "read_minutes": 6,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "Nano Banana 3 brings precise creative control to your images"
-        },
-        {
-          "type": "p",
-          "text": "Group Product Manager, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Associate Product Manager, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Your browser does not support the audio element."
-        },
-        {
-          "type": "p",
-          "text": "We’re introducing Nano Banana 3, our newest image model designed to give you precise control over your visual creations. It lets you isolate objects, split images into editable layers, and make detailed edits without disturbing the rest of your scene. You can try Nano Banana 3 starting today in the Gemini app, Google AI Studio, and creative tools like Adobe and Figma."
-        },
-        {
-          "type": "bullet",
-          "text": "We're introducing Nano Banana 3, our most capable image model built for precise creative control and editing."
-        },
-        {
-          "type": "bullet",
-          "text": "You can now isolate objects, split images into editable layers, adjust colors, and create transparent backgrounds."
-        },
-        {
-          "type": "bullet",
-          "text": "The model delivers better subject consistency across multi-turn prompts and supports image upscaling up to 8K."
-        },
-        {
-          "type": "bullet",
-          "text": "You can try Nano Banana 3 today in the Gemini app, Google Flow, and the Gemini API."
-        },
-        {
-          "type": "p",
-          "text": "We're introducing Nano Banana 3, our newest image model designed to give you precise control when creating and editing pictures. It understands individual objects within a scene, letting you separate visuals into distinct layers to adjust colors, swap text, and remove backgrounds with a simple tap. You can make changes step by step while keeping characters, lighting, and layout consistent from image to image. You'll find it rolling out today across Google tools, Adobe, and Figma."
-        },
-        {
-          "type": "heading",
-          "text": "Explore other styles:"
-        },
-        {
-          "type": "p",
-          "text": "Last updated on December 9, 2026"
-        },
-        {
-          "type": "p",
-          "text": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits."
-        },
-        {
-          "type": "p",
-          "text": "Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
-        },
-        {
-          "type": "p",
-          "text": "Here are all the new capabilities that are available within the model. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API, Gemini for business, Google Flow, and more. Availability and specific features will vary by product."
-        },
-        {
-          "type": "heading",
-          "text": "What’s new in Nano Banana 3?"
-        },
-        {
-          "type": "p",
-          "text": "Nano Banana 3 has a better understanding of what's in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces. That means you can change one piece at a time, instead of starting over every time you want something different."
-        },
-        {
-          "type": "bullet",
-          "text": "Isolate anything with a tap or prompt: Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description. This lets users target and edit a single object while keeping the rest of the scene completely untouched."
-        },
-        {
-          "type": "p",
-          "text": "Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others."
-        },
-        {
-          "type": "p",
-          "text": "Color and font control: Recolor an object with a specific hex code, or restyle text by naming a font."
-        },
-        {
-          "type": "p",
-          "text": "Make any background transparent: Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images."
-        },
-        {
-          "type": "bullet",
-          "text": "Live editable text and scene-aware effects: Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects, giving you layered, customizable files instead of flat images."
-        },
-        {
-          "type": "bullet",
-          "text": "Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file."
-        },
-        {
-          "type": "bullet",
-          "text": "Adaptive scene effects: Shadows shift dynamically, labels conform to curved surfaces, and reflections react to background elements like water."
-        },
-        {
-          "type": "heading",
-          "text": "What’s improved in Nano Banana 3?"
-        },
-        {
-          "type": "p",
-          "text": "We also worked on the things you rely on most, wherever you use Nano Banana 3."
-        },
-        {
-          "type": "bullet",
-          "text": "Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same."
-        },
-        {
-          "type": "bullet",
-          "text": "Subject consistency: Keep characters and products recognizable from scene to scene."
-        },
-        {
-          "type": "bullet",
-          "text": "Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals."
-        },
-        {
-          "type": "bullet",
-          "text": "Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K."
-        },
-        {
-          "type": "bullet",
-          "text": "Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system."
-        },
-        {
-          "type": "bullet",
-          "text": "Real-world knowledge: Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts."
-        },
-        {
-          "type": "bullet",
-          "text": "Aspect ratios: Adapt images to different aspect ratios."
-        },
-        {
-          "type": "heading",
-          "text": "Building with and for creatives"
-        },
-        {
-          "type": "p",
-          "text": "Nano Banana 3 was built to push the boundaries of design and creative development, amplifying human craft and serving as a tool for creators. We’ve listened to what creatives, builders, and designers need to help shape this model, and we’re excited to bring these capabilities directly into the products where they already live and work. We’re starting with integrations rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine, so users can explore even more freely within their existing workflows."
-        },
-        {
-          "type": "p",
-          "text": "With spatial intelligence, native layering, and precise brand control, the model opens up new creative avenues across disciplines — from architecture and fashion to game design, typography, and beyond."
-        },
-        {
-          "type": "p",
-          "text": "We’re collaborating closely with leading creatives across some of these domains, like ZHA and Temi Coker, to build with Nano Banana 3 in real-world creative workflows. We look forward to sharing more of what they create in the coming months."
-        },
-        {
-          "type": "heading",
-          "text": "What partners are saying"
-        },
-        {
-          "type": "p",
-          "text": "We’re already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. Here’s what early partners are saying:"
-        },
-        {
-          "type": "heading",
-          "text": "Providing clear ways to verify content"
-        },
-        {
-          "type": "p",
-          "text": "As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI. Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials, making it possible to see a visual’s origin and edit history. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector."
-        },
-        {
-          "type": "heading",
-          "text": "Try Nano Banana 3"
-        },
-        {
-          "type": "p",
-          "text": "Starting today, Nano Banana 3 is rolling out globally:"
-        },
-        {
-          "type": "bullet",
-          "text": "For everyone\n\n1\n: Try it in the Gemini app, Google Search, and Gemini Notebook. If you’re a Google AI Pro, Ultra, or AI Pro for Education subscriber, try it in the Google Pics app and inside Google Docs, Slides, and Drive."
-        },
-        {
-          "type": "bullet",
-          "text": "For creatives and designers: Try it in Google Flow with access to additional tools for Google AI Pro and Ultra subscribers, or try it in the creative tools you already use like Adobe, Comfy, Figma Weave, and many more."
-        },
-        {
-          "type": "bullet",
-          "text": "For builders: Try it in Google Antigravity, build with the Gemini API paid tier, and try it in Google AI Studio with a paid API key or if you’re a Google AI Pro or Ultra subscriber."
-        },
-        {
-          "type": "bullet",
-          "text": "For enterprises: Try it in Gemini for business via the API and rolling out to the agent, in the Google Pics app and inside Google Docs, Slides, and Drive for select Google Workspace Business and Enterprise subscriptions, and in Google Ads."
-        },
-        {
-          "type": "p",
-          "text": "Nano Banana 3 turns image generation into a true editing workflow. We look forward to seeing how users push the boundaries of what’s possible."
-        },
-        {
-          "type": "heading",
-          "text": "Get the latest news from Google in your inbox"
-        },
-        {
-          "type": "p",
-          "text": "Done. Just one step more."
-        },
-        {
-          "type": "p",
-          "text": "Check your inbox to confirm your subscription."
-        },
-        {
-          "type": "p",
-          "text": "You can also subscribe with a ."
-        },
-        {
-          "type": "p",
-          "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
-        }
-      ]
-    },
-    {
       "id": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
       "lab": "gemini",
-      "source": "Google Gemini Blog",
+      "source": "Google DeepMind Blog",
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
       "published_at": "2026-12-08T17:00:00Z",
@@ -11028,6 +11004,68 @@
         {
           "type": "p",
           "text": "Your information will be used in accordance with Google's privacy policy. You may opt out at any time."
+        }
+      ]
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "lab": "gemini",
+      "source": "Google Gemini Blog",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "published_at": "2026-12-08T17:00:00Z",
+      "summary": "Video promoting Nano Banana 3 in Google Flow",
+      "tags": [
+        "Google Labs",
+        "Gemini models"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp",
+      "author": "News from Google Team",
+      "read_minutes": 1,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Bringing Nano Banana 3 to Google Flow"
+        },
+        {
+          "type": "p",
+          "text": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine their creative work with even greater levels of precision and control."
+        },
+        {
+          "type": "p",
+          "text": "Here’s what’s new with Nano Banana 3:"
+        },
+        {
+          "type": "bullet",
+          "text": "Improved precision & consistency: Sharper visual quality, multi-turn consistency, crisp text, and support for up to 14 reference images to align characters, products, and styles across shots."
+        },
+        {
+          "type": "bullet",
+          "text": "Styling & Style Packs: Control colors and typography directly in your prompt, or apply one of our curated Style Packs for repeatable art direction."
+        },
+        {
+          "type": "bullet",
+          "text": "Native transparency & upscaling: Generate, download and upscale PNG images with transparent background. Plus, generate natively in either 1K or 2K and upscale up to 8K."
+        },
+        {
+          "type": "bullet",
+          "text": "Layer extraction: Separate subjects, backgrounds, and text into flexible, easy-to-edit layers."
+        },
+        {
+          "type": "p",
+          "text": "To help you get the most from Nano Banana 3, we created a new interactive image editor giving you hands-on control over your visuals, with precise object selection and manipulation, native color and text controls, object extraction, and batch editing, up to 5 images."
+        },
+        {
+          "type": "p",
+          "text": "Lastly, we’re releasing eight new Flow Tools to help unlock advanced creative workflows like layer decomposition, clean vector SVG extraction, and complex text manipulations using Nano Banana 3’s new, precise editing capabilities."
+        },
+        {
+          "type": "p",
+          "text": "Starting today, Nano Banana 3 is rolling out on web and mobile where Google Flow is available, while our new Image Editor and Flow Tools are web-only, with more advanced capabilities for Google AI Pro and Ultra subscribers."
+        },
+        {
+          "type": "p",
+          "text": "Review language and market availability, and try it out at flow.google.com."
         }
       ]
     },
@@ -11485,163 +11523,6 @@
         {
           "type": "p",
           "text": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
-        }
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
-      "lab": "gemini",
-      "source": "Google DeepMind Blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
-      "published_at": "2026-12-01T17:00:00Z",
-      "summary": "CellGemma",
-      "tags": [
-        "Google DeepMind"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp",
-      "author": "Shekoofeh Azizi",
-      "read_minutes": 5,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "CellGemma: Predicting cell responses to help accelerate cancer research"
-        },
-        {
-          "type": "p",
-          "text": "Senior Staff Research Scientist and Research Lead, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Senior Director of Research & Engineering, Google DeepMind"
-        },
-        {
-          "type": "p",
-          "text": "Your browser does not support the audio element."
-        },
-        {
-          "type": "p",
-          "text": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
-        },
-        {
-          "type": "p",
-          "text": "In collaboration with our academic partners, we’ve already put CellGemma's predictions to the test in the lab. This work identified candidate drugs that sensitize previously resistant tumor cells to human CAR T immunotherapy."
-        },
-        {
-          "type": "heading",
-          "text": "The challenge: Predicting how cells adapt"
-        },
-        {
-          "type": "p",
-          "text": "A drug rarely does just one thing inside a cell. Hitting a single target can set off a chain reaction across many connected pathways, and the response also depends on context, such as the specific cell type."
-        },
-        {
-          "type": "p",
-          "text": "Because of this complexity, there is often no reliable way to choose which drugs to try or which gene targets to prioritize. Researchers frequently have to rely on intuition, testing directly at the lab bench drugs that act on a gene they already know well. This physical trial-and-error process is slow and expensive, meaning only a tiny fraction of possible treatment strategies ever gets tested."
-        },
-        {
-          "type": "heading",
-          "text": "Our approach: A single, lightweight model for all lab environments"
-        },
-        {
-          "type": "p",
-          "text": "CellGemma was designed to change the odds. Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads. Instead, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly, privately and affordably, directly on a single modern workstation GPU."
-        },
-        {
-          "type": "p",
-          "text": "Trained on more than 564 million cell states, CellGemma predicts how cells react across four major types of biological interventions:"
-        },
-        {
-          "type": "bullet",
-          "text": "Chemical medicines (small-molecule drugs)"
-        },
-        {
-          "type": "bullet",
-          "text": "Immune signaling proteins (cytokines)"
-        },
-        {
-          "type": "bullet",
-          "text": "CRISPR genetic perturbations"
-        },
-        {
-          "type": "bullet",
-          "text": "Real-world treatments (from patient tumor datasets)"
-        },
-        {
-          "type": "p",
-          "text": "It can even model combinations of genetic changes simultaneously to predict how they interact, helping researchers explore how multiple genes work together and how cancer finds backup pathways to survive treatment."
-        },
-        {
-          "type": "p",
-          "text": "How CellGemma predicts cellular responses across contexts and treatments."
-        },
-        {
-          "type": "p",
-          "text": "Starting from a cell's baseline state (whether from a patient tumor, immune cell, or lab cell line) and a given drug, immune signal, or genetic change, CellGemma predicts how that specific cell reacts differently from the typical average response. This isolates the true, treatment-driven shifts in gene activity."
-        },
-        {
-          "type": "heading",
-          "text": "Under the hood: How CellGemma captures biological signal"
-        },
-        {
-          "type": "p",
-          "text": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average — a bar existing models have struggled to beat. To achieve this, we made three key design choices in how the model processes cells and treatments:"
-        },
-        {
-          "type": "bullet",
-          "text": "A built-in vocabulary of whole genes: Standard language models split unfamiliar gene names into smaller pieces called tokens. Instead, we gave CellGemma nearly 20,000 dedicated tokens so each human gene is treated as a single whole unit. This preserves each gene's identity and compresses data, allowing CellGemma to hold much richer biological sequences in its memory and represent any cell as a \"cell sentence\" — an ordered sequence of its active genes."
-        },
-        {
-          "type": "bullet",
-          "text": "Built-in biological context: To predict reactions to brand-new drugs, CellGemma pairs each \"cell sentence\" with deep biological context, reading the molecular structure for chemical drugs and local protein networks for gene and cytokine targets."
-        },
-        {
-          "type": "bullet",
-          "text": "Focusing on true treatment-specific changes: Standard models waste capacity predicting thousands of unchanged background genes or generic cellular stress responses that look the same across drugs. Instead, CellGemma generates a compact list of only the genes that shift upward or downward relative to the expected average response, capturing how specific cells resist treatment or activate backup survival pathways. This makes CellGemma the only model in our study to beat the population average across all 32 benchmark evaluations measuring how accurately a model predicts changes in gene activity."
-        },
-        {
-          "type": "heading",
-          "text": "From prediction to the lab: What CellGemma achieved"
-        },
-        {
-          "type": "p",
-          "text": "A prediction is only valuable if it works in real cells. Together with our academic partners, we gave CellGemma an oncology challenge and tested its predictions in the lab: could we sensitize antigen-low or negative tumor cells to CAR T cells targeting the same antigen?"
-        },
-        {
-          "type": "p",
-          "text": "CAR T cell therapy — an immunotherapy that engineers immune cells to recognize and attack cancer cells displaying a specific surface target (antigen) — has transformed blood cancer treatment, but has faced significant challenges in other malignancies. One challenge is that cancer cells may not be responsive if they don’t express enough antigen on their surfaces. Recently, there has been growing interest in targeting multiple cancers by directing CAR T cells against an antigen called GPNMB. We used CellGemma to run over a million virtual simulations across a genome-wide screen of nearly 20,000 human genes and a chemical screen of 15,000 drugs to find a way to increase expression of GPNMB on tumor cells."
-        },
-        {
-          "type": "p",
-          "text": "By combining the genetic and chemical screens, CellGemma prioritized candidate drugs predicted to boost GPNMB expression. Guided by these predictions, researchers tested the drugs in thyroid cancer cell lines with low or undetectable GPNMB. Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells. Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. This laboratory proof-of-concept shows how CellGemma could help support disease modeling research and identify new treatment pathways."
-        },
-        {
-          "type": "p",
-          "text": "Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence microscopy over 48 hours showing thyroid cancer cells (green) co-cultured with human GPNMB CAR T cells. (Left) Without drug pretreatment, CAR T cells alone cannot clear the tumor cells. (Right) Pretreating the tumor cells with a small-molecule drug prioritized by CellGemma boosts surface GPNMB levels, enabling the CAR T cells to eliminate the cancer cells."
-        },
-        {
-          "type": "heading",
-          "text": "Getting started with CellGemma"
-        },
-        {
-          "type": "p",
-          "text": "By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community. Whether you are an academic researcher or a computational biologist at a pharmaceutical company, you can run virtual screens locally to help uncover candidate combinations to tackle treatment resistance, explore known compounds in new cell contexts, and prioritize the most promising targets for the lab bench, in oncology and beyond:"
-        },
-        {
-          "type": "bullet",
-          "text": "Read the full scientific preprint: \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\""
-        },
-        {
-          "type": "bullet",
-          "text": "Try CellGemma: Available on Hugging Face, Google Colab, and Google AI Studio."
-        },
-        {
-          "type": "bullet",
-          "text": "Download the model: Get the CellGemma model weights on Hugging Face."
-        },
-        {
-          "type": "bullet",
-          "text": "Express interest in collaboration: We are looking to partner with a select number of research teams — you can share your proposed use case via this form."
         }
       ]
     },
