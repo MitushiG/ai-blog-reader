@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:40:38Z",
+  "updated_at": "2026-12-23T20:38:41Z",
   "counts": {
     "gemini": 30,
     "openai": 30,
@@ -7,6 +7,283 @@
     "abundant": 11
   },
   "posts": [
+    {
+      "id": "https://openai.com/index/animating-worlds",
+      "lab": "openai",
+      "source": "OpenAI News",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tags": [
+        "Research"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "author": "",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What you are about to see was created by humans using one of our Voyager models."
+        },
+        {
+          "type": "p",
+          "text": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+        },
+        {
+          "type": "p",
+          "text": "We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile."
+        },
+        {
+          "type": "p",
+          "text": "Through OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities."
+        },
+        {
+          "type": "p",
+          "text": "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep."
+        },
+        {
+          "type": "heading",
+          "text": "Animation studies"
+        },
+        {
+          "type": "p",
+          "text": "The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement."
+        },
+        {
+          "type": "heading",
+          "text": "From code to screen"
+        },
+        {
+          "type": "p",
+          "text": "Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions."
+        },
+        {
+          "type": "p",
+          "text": "The same underlying 3D world can be adapted for other creative projects. In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story."
+        },
+        {
+          "type": "p",
+          "text": "The film couldn’t load."
+        },
+        {
+          "type": "p",
+          "text": "Carry a red scarf from a market stall to a mountain goat’s horns."
+        },
+        {
+          "type": "p",
+          "text": "26def draw(s,times):\n27 p,q = map(cloth,times)\n28 n,m = normals(p),normals(q)\n29 s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)"
+        },
+        {
+          "type": "p",
+          "text": "208def eye(t):\n210 at = _boom(t)\n211 az, el = np.radians(_head(t))\n215 focal = _zoom(t) / 36."
+        },
+        {
+          "type": "p",
+          "text": "9def scarf(s):\n10 color, feature = ikat.swatch()"
+        },
+        {
+          "type": "bullet",
+          "text": "Drapescarf/costume.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Ikat patternscarf/costume.py"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation."
+        },
+        {
+          "type": "p",
+          "text": "Follow a handrail down to a city beneath the ice."
+        },
+        {
+          "type": "p",
+          "text": "440barrier(r,in);\n441barrier(r,out);"
+        },
+        {
+          "type": "p",
+          "text": "395Station kit(s);\n396kit.build(Build(a),portSign(s));\n397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));"
+        },
+        {
+          "type": "p",
+          "text": "196lens = zoom_at(t) * breathing\n200return Camera(track(t), rotation,\n201 lens=lens, aperture=lens/5., inv_focus=focus)"
+        },
+        {
+          "type": "p",
+          "text": "15return scene.add(Material{\n16 .inside=Medium::ice, .shader=Shader::wall\n17});"
+        },
+        {
+          "type": "bullet",
+          "text": "Handrailsshot/rail.cpp"
+        },
+        {
+          "type": "bullet",
+          "text": "Platformshot/station.cpp"
+        },
+        {
+          "type": "bullet",
+          "text": "Ice wallsshot/ice.cpp"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window."
+        },
+        {
+          "type": "p",
+          "text": "Start with a drop of dew and pull back to reveal a city in the clouds."
+        },
+        {
+          "type": "p",
+          "text": "27hem.tailor(leaf,mark)\n28v = Varnish(leaf,mark)\n29p,rel,n,tris = blade.mesh(leaf)"
+        },
+        {
+          "type": "p",
+          "text": "117def camera(t):\n119 D = focus(t)\n123 return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)"
+        },
+        {
+          "type": "p",
+          "text": "202M = poise.matrix(poise.times)\n203for i,s in enumerate(take):\n204 s.place(B,f'meniscus{i}',M,poise.times)"
+        },
+        {
+          "type": "bullet",
+          "text": "Leaf bladedew/macro.py"
+        },
+        {
+          "type": "p",
+          "text": "To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend."
+        },
+        {
+          "type": "p",
+          "text": "Give two birds a place to nest inside a rusting machine."
+        },
+        {
+          "type": "p",
+          "text": "80# The cassette. Hard plane underneath to mount to\n84case = g.plate(body, .171, .019, rounding=.038,pitch=.060)"
+        },
+        {
+          "type": "p",
+          "text": "128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore')\n129foot.bolts([[0,0,.039]], .026, \"zinc\")"
+        },
+        {
+          "type": "p",
+          "text": "23Bolt = np.array([-.61755, -.89157, .5585])\n84def _center(h, x, y):\n85 return Bolt + np.array([x, y, -h])*.001"
+        },
+        {
+          "type": "bullet",
+          "text": "Housingrefuge/mech/collar.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Fastenerrefuge/mech/collar.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Raindroprefuge/rain.py"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance."
+        },
+        {
+          "type": "p",
+          "text": "Send a space station falling through Jupiter’s clouds."
+        },
+        {
+          "type": "p",
+          "text": "35b = Builder(stock)\n36b.install(wheel.ring)\n37self.hoop = b.group()"
+        },
+        {
+          "type": "p",
+          "text": "39b = Builder(stock)\n40b.install(hub.rotor)\n41self.spokes = bend.spokes(b.group())"
+        },
+        {
+          "type": "p",
+          "text": "68self.chassis.add(g,t0,t1)\n69for i in range(3):\n70 g.place(self.sails.wing(i,t0,t1))"
+        },
+        {
+          "type": "p",
+          "text": "80self.station = station.Station()\n82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)"
+        },
+        {
+          "type": "bullet",
+          "text": "Station wheelfall/station.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Spokesfall/station.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Sailsfall/station.py"
+        },
+        {
+          "type": "bullet",
+          "text": "Atmospherefall/production.py"
+        },
+        {
+          "type": "p",
+          "text": "GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble."
+        },
+        {
+          "type": "heading",
+          "text": "Making a scene your own"
+        },
+        {
+          "type": "p",
+          "text": "Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts."
+        },
+        {
+          "type": "p",
+          "text": "In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand."
+        },
+        {
+          "type": "p",
+          "text": "Light the valley at sunset."
+        },
+        {
+          "type": "p",
+          "text": "Fill the valley with trees."
+        },
+        {
+          "type": "p",
+          "text": "Bring in a rainstorm."
+        },
+        {
+          "type": "p",
+          "text": "Sweep red dust across the dunes."
+        },
+        {
+          "type": "p",
+          "text": "Add snow and a feathered crest."
+        },
+        {
+          "type": "p",
+          "text": "Add copper spines to the crest."
+        },
+        {
+          "type": "p",
+          "text": "Give the dinosaur three horns."
+        },
+        {
+          "type": "p",
+          "text": "Give it a curved horn and a frill."
+        },
+        {
+          "type": "p",
+          "text": "Paint the markings blue."
+        },
+        {
+          "type": "p",
+          "text": "Make the dinosaur mechanical."
+        },
+        {
+          "type": "p",
+          "text": "Salt approaches Bell as the landscape changes. Salt becomes a Triceratops, grows a single curved horn and finally appears as a machine."
+        }
+      ]
+    },
     {
       "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
       "lab": "gemini",
@@ -9205,165 +9482,6 @@
         {
           "type": "heading",
           "text": "OpenAI <3 startups"
-        },
-        {
-          "type": "heading",
-          "text": "Get OpenAI for Business updates"
-        },
-        {
-          "type": "p",
-          "text": "Product updates, practical guides, upcoming events, and more."
-        },
-        {
-          "type": "heading",
-          "text": "Keep reading"
-        }
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/mixi-codex",
-      "lab": "openai",
-      "source": "OpenAI News",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "tags": [],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
-      "author": "",
-      "read_minutes": 5,
-      "blocks": [
-        {
-          "type": "heading",
-          "text": "How teams across MIXI build software with Codex"
-        },
-        {
-          "type": "p",
-          "text": "MIXI uses Codex to play-test mobile games. One employee who’d never coded built a software prototype for a robot in a day."
-        },
-        {
-          "type": "p",
-          "text": "for a first-time coder to get Romi’s sensor setup ready to test"
-        },
-        {
-          "type": "p",
-          "text": "MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot."
-        },
-        {
-          "type": "p",
-          "text": "MIXI rolled out ChatGPT Enterprise companywide⁠, and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software."
-        },
-        {
-          "type": "heading",
-          "text": "From asking questions to building together"
-        },
-        {
-          "type": "p",
-          "text": "MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams."
-        },
-        {
-          "type": "p",
-          "text": "For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”"
-        },
-        {
-          "type": "quote",
-          "text": "“We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”"
-        },
-        {
-          "type": "p",
-          "text": "For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly."
-        },
-        {
-          "type": "heading",
-          "text": "Watching Codex play to see where players get stuck"
-        },
-        {
-          "type": "p",
-          "text": "Every new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players."
-        },
-        {
-          "type": "p",
-          "text": "The QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions."
-        },
-        {
-          "type": "p",
-          "text": "“When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.”"
-        },
-        {
-          "type": "p",
-          "text": "As Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players."
-        },
-        {
-          "type": "heading",
-          "text": "Prototyping software for a robot in a day"
-        },
-        {
-          "type": "p",
-          "text": "Some older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning."
-        },
-        {
-          "type": "p",
-          "text": "The MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use."
-        },
-        {
-          "type": "p",
-          "text": "With guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”"
-        },
-        {
-          "type": "quote",
-          "text": "“Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”"
-        },
-        {
-          "type": "heading",
-          "text": "How MIXI makes room for experimentation"
-        },
-        {
-          "type": "p",
-          "text": "As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market."
-        },
-        {
-          "type": "p",
-          "text": "MIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks."
-        },
-        {
-          "type": "p",
-          "text": "MIXI reports the following results across its teams."
-        },
-        {
-          "type": "p",
-          "text": "AI assists with at least 80% of MIXI’s coding work.*"
-        },
-        {
-          "type": "p",
-          "text": "An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week."
-        },
-        {
-          "type": "p",
-          "text": "Teams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier."
-        },
-        {
-          "type": "heading",
-          "text": "Small teams try out new services in months"
-        },
-        {
-          "type": "p",
-          "text": "MIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas."
-        },
-        {
-          "type": "p",
-          "text": "Murase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region."
-        },
-        {
-          "type": "p",
-          "text": "MIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more."
-        },
-        {
-          "type": "p",
-          "text": "“Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”"
-        },
-        {
-          "type": "heading",
-          "text": "Join the new era of work"
         },
         {
           "type": "heading",
